@@ -1,0 +1,8001 @@
+track_id,album_id,title,duration_seconds
+1,491,Heart,287
+2,47,Shadow Pt. II,202
+3,982,Edge,121
+4,1469,Edge,295
+5,1965,Drive,375
+6,357,Gold Pt. II,337
+7,306,Storm (Reprise),365
+8,160,Dust Pt. II,194
+9,311,Waves (Live),162
+10,1500,Ocean (Live),122
+11,419,Edge Pt. II,178
+12,391,River,342
+13,89,Drive,195
+14,263,Dust,147
+15,284,Night,313
+16,1715,Night,144
+17,65,Storm (Reprise),121
+18,846,Dream (Live),317
+19,121,Fire (Reprise),155
+20,478,Ghost (Reprise),183
+21,1204,Heart (Reprise),140
+22,1497,Faith (Reprise),290
+23,270,Pulse (Reprise),156
+24,30,Dream,355
+25,689,Ghost,340
+26,1262,Pulse,187
+27,2000,Gold (Reprise),317
+28,32,Drive (Live),261
+29,69,Run (Live),105
+30,1337,Gold (Live),366
+31,539,Fever,370
+32,1136,Waves,201
+33,66,Night,187
+34,401,Light (Live),255
+35,34,Dream,200
+36,16,Heart,226
+37,15,Edge,158
+38,265,Smoke Pt. II,373
+39,1910,Rain (Reprise),95
+40,5,Ghost Pt. II,360
+41,869,Wire Pt. II,322
+42,482,Fire (Live),255
+43,735,Smoke Pt. II,356
+44,879,Home,117
+45,71,Ghost,248
+46,1834,Edge,377
+47,258,Home (Live),160
+48,357,Dust (Live),376
+49,292,Pulse Pt. II,178
+50,14,Gold (Reprise),225
+51,1768,Night (Reprise),168
+52,10,Glass,232
+53,1021,Heart,356
+54,353,Sky,173
+55,288,Ocean (Reprise),221
+56,32,Run Pt. II,151
+57,331,Night (Live),263
+58,264,Heart,265
+59,43,Faith Pt. II,210
+60,20,Pulse,208
+61,1226,Gold,158
+62,1061,Rain (Live),251
+63,19,River (Reprise),273
+64,1498,Waves (Live),377
+65,20,Pulse (Live),119
+66,1792,Rain Pt. II,294
+67,1300,Rain Pt. II,367
+68,1556,Glass (Live),301
+69,33,Fever (Live),99
+70,1018,Night (Live),159
+71,645,Fire (Reprise),231
+72,1002,Shadow Pt. II,222
+73,350,Night (Live),329
+74,1946,Rain (Reprise),334
+75,153,Smoke Pt. II,314
+76,187,Smoke,139
+77,1188,Drive (Reprise),141
+78,12,Heart,217
+79,662,Run,138
+80,615,Dust Pt. II,347
+81,1852,Wire,312
+82,1739,Night (Live),164
+83,531,Fever (Reprise),367
+84,329,Waves,192
+85,1021,Bloom,368
+86,120,Dust Pt. II,365
+87,4,Night (Live),324
+88,1634,Rain (Live),184
+89,1410,Run Pt. II,358
+90,358,Storm,289
+91,1881,Rain Pt. II,268
+92,1384,Night,155
+93,467,Drive Pt. II,230
+94,1090,Home,296
+95,1727,Home Pt. II,358
+96,1751,Bloom,344
+97,1,Shadow Pt. II,330
+98,251,Ocean Pt. II,97
+99,324,Storm,99
+100,485,Dream (Reprise),138
+101,1615,Smoke (Live),305
+102,1,Dream (Reprise),223
+103,313,Ghost (Reprise),248
+104,1593,Storm (Reprise),369
+105,24,Wire Pt. II,319
+106,53,Night (Reprise),276
+107,1,Dust (Reprise),196
+108,163,Dream,163
+109,1107,Gold (Reprise),111
+110,1799,Rain,231
+111,479,Dream (Reprise),348
+112,212,Wire,299
+113,35,Smoke (Reprise),150
+114,32,Wire,271
+115,1178,Smoke,216
+116,370,Shadow Pt. II,99
+117,168,Bones (Reprise),343
+118,123,Run (Reprise),173
+119,70,Dust (Live),238
+120,1494,Faith,221
+121,79,Night (Reprise),147
+122,747,Waves (Live),191
+123,792,Edge (Live),171
+124,36,Ghost,114
+125,1727,Pulse,313
+126,80,Light (Live),121
+127,552,Gold (Reprise),213
+128,364,Ghost Pt. II,126
+129,830,Smoke (Reprise),250
+130,265,Dream Pt. II,274
+131,122,Waves (Reprise),119
+132,1,Rain,259
+133,446,Home Pt. II,146
+134,128,Bones,346
+135,186,Storm Pt. II,144
+136,933,Night,161
+137,1100,Ocean Pt. II,280
+138,560,Dust (Live),285
+139,89,Ghost Pt. II,291
+140,35,Run,156
+141,1876,Shadow (Live),192
+142,1714,Home (Reprise),133
+143,236,Glass (Live),337
+144,570,Faith,173
+145,74,Shadow,376
+146,1590,Waves Pt. II,272
+147,794,Storm (Reprise),155
+148,467,Bones,363
+149,56,Smoke,235
+150,168,Waves,126
+151,1098,Wire,298
+152,1515,Fever (Live),133
+153,1128,Rain (Reprise),291
+154,322,Glass (Reprise),234
+155,1,Home,206
+156,1546,River,357
+157,1002,Static (Live),363
+158,1454,Pulse Pt. II,246
+159,610,Waves Pt. II,182
+160,570,Ghost,244
+161,1775,Shadow,237
+162,1526,Fire Pt. II,121
+163,1959,Heart,202
+164,1,Glass,272
+165,1891,Heart (Live),261
+166,140,Run (Live),163
+167,174,Bones (Live),124
+168,1358,Heart,207
+169,63,Dust Pt. II,103
+170,23,Glass (Live),290
+171,1514,Heart Pt. II,377
+172,98,Home (Reprise),232
+173,794,Home (Live),297
+174,108,Fire (Reprise),317
+175,1628,Storm,142
+176,423,Fever,185
+177,482,Home (Live),187
+178,1,Heart Pt. II,178
+179,945,Rain (Reprise),191
+180,11,Run,220
+181,21,Static (Reprise),364
+182,728,Fire,288
+183,25,Gold,101
+184,35,Faith,137
+185,1762,Pulse,101
+186,1835,Wire,149
+187,1455,Glass Pt. II,138
+188,462,Home,322
+189,189,Bloom,340
+190,7,Fire,231
+191,31,Heart (Live),117
+192,177,Dream (Live),356
+193,41,Bloom (Reprise),209
+194,365,Light,170
+195,103,Storm Pt. II,291
+196,484,Night,151
+197,1830,Ghost,239
+198,759,Storm,155
+199,1605,Storm,172
+200,563,Rain (Reprise),187
+201,46,Night (Reprise),249
+202,243,Sky Pt. II,148
+203,876,Pulse (Reprise),230
+204,1245,Wire,171
+205,206,Faith,294
+206,1328,Static (Reprise),152
+207,1842,River (Reprise),237
+208,209,Fire,160
+209,249,Rain (Reprise),348
+210,962,Bones (Reprise),306
+211,39,Sky Pt. II,220
+212,604,Gold (Reprise),370
+213,568,Glass (Reprise),212
+214,676,Gold,310
+215,1207,Smoke (Live),207
+216,111,Waves,96
+217,263,Home,337
+218,8,Fire,273
+219,174,Storm,168
+220,1889,Bloom (Live),310
+221,1371,Ghost,123
+222,28,Dust,168
+223,970,Gold,312
+224,984,Storm,132
+225,1516,Fever (Live),110
+226,40,Fire Pt. II,220
+227,648,Run,308
+228,442,Fire,166
+229,976,Dust (Live),248
+230,1045,Fever (Reprise),322
+231,165,Wire,174
+232,731,Shadow,183
+233,1,Smoke,311
+234,615,Night (Reprise),227
+235,188,River (Live),211
+236,148,Bones,142
+237,1913,Smoke (Reprise),159
+238,321,Dust,123
+239,68,Ghost (Reprise),134
+240,456,Bloom (Reprise),302
+241,55,Bloom (Reprise),285
+242,76,Heart (Reprise),150
+243,264,Dream,266
+244,160,Light,372
+245,90,Dream,100
+246,71,Faith Pt. II,198
+247,116,Heart,138
+248,5,River (Live),342
+249,198,Shadow,253
+250,1131,Light Pt. II,298
+251,198,Smoke,295
+252,1897,Dust Pt. II,144
+253,1608,Ocean (Reprise),352
+254,1305,Dream (Live),171
+255,1268,Light (Live),339
+256,169,River,172
+257,13,Night (Reprise),142
+258,1565,Waves,167
+259,1974,Faith,351
+260,849,Smoke (Live),269
+261,230,Static,279
+262,4,Sky (Reprise),293
+263,1989,Ghost,133
+264,789,Fire (Live),349
+265,41,Dream,253
+266,498,Glass,327
+267,1745,Ocean,177
+268,665,Run Pt. II,275
+269,65,Run,330
+270,1915,Pulse (Reprise),321
+271,1767,Heart,344
+272,1476,Shadow Pt. II,300
+273,1683,Bones (Live),161
+274,526,Static Pt. II,255
+275,931,Storm,354
+276,1540,Static Pt. II,116
+277,1099,Sky,220
+278,1,Waves (Live),148
+279,51,Drive (Reprise),299
+280,100,Edge,331
+281,244,Night,334
+282,1621,Heart (Live),333
+283,65,Dream,150
+284,80,Gold (Reprise),263
+285,235,Run Pt. II,343
+286,27,Home (Reprise),327
+287,49,Shadow (Live),335
+288,206,Fire,111
+289,8,Sky (Reprise),280
+290,1916,Wire (Reprise),204
+291,1507,Shadow,311
+292,809,Pulse Pt. II,137
+293,151,Fire,136
+294,1519,Drive (Reprise),363
+295,68,Home Pt. II,122
+296,234,Run (Reprise),247
+297,244,Rain,309
+298,574,Fever (Reprise),177
+299,252,Waves (Reprise),294
+300,630,Bloom,196
+301,761,Run (Live),260
+302,1,Night Pt. II,329
+303,1495,Fire (Reprise),153
+304,139,Wire (Reprise),96
+305,805,Static,144
+306,1113,Shadow,191
+307,1200,Bones (Live),288
+308,89,Home Pt. II,192
+309,1825,Night (Live),284
+310,1,Bloom Pt. II,252
+311,979,Smoke,328
+312,248,Bones (Reprise),372
+313,1898,Bones (Live),266
+314,422,Dream,286
+315,708,Rain (Live),372
+316,163,Bones (Reprise),318
+317,986,Heart Pt. II,145
+318,17,Run,103
+319,22,Sky (Reprise),373
+320,507,Dream (Reprise),111
+321,1451,Night Pt. II,203
+322,609,Ghost (Reprise),153
+323,1808,Home (Reprise),274
+324,342,Wire (Reprise),297
+325,1224,Light Pt. II,354
+326,1548,Drive Pt. II,230
+327,907,Drive (Reprise),97
+328,1,Bones,173
+329,1414,Wire Pt. II,360
+330,202,Bloom (Live),182
+331,117,River (Reprise),295
+332,831,Home (Live),121
+333,369,Wire (Live),294
+334,326,Dust,257
+335,383,Smoke,145
+336,509,Waves,295
+337,1403,Bloom Pt. II,176
+338,18,Ocean,108
+339,792,Bones,173
+340,1002,Light (Live),135
+341,2,River (Reprise),161
+342,70,Static Pt. II,208
+343,574,Drive,220
+344,1188,Dust (Reprise),121
+345,1749,Pulse,106
+346,1504,Heart (Live),151
+347,31,Static (Live),167
+348,1601,Drive Pt. II,142
+349,1427,Run (Reprise),201
+350,483,Gold,106
+351,474,Bones,134
+352,282,Home (Reprise),255
+353,1308,Heart (Reprise),187
+354,1634,Drive,111
+355,1976,Dream Pt. II,342
+356,598,Sky (Live),176
+357,1718,Smoke Pt. II,193
+358,575,Sky,360
+359,94,Smoke,281
+360,2,Dream,165
+361,1060,Ghost,159
+362,464,Pulse Pt. II,142
+363,851,Storm (Live),334
+364,381,Dust (Reprise),299
+365,60,Home Pt. II,238
+366,682,Gold,254
+367,1820,Rain,344
+368,360,Bones (Reprise),234
+369,777,Bloom Pt. II,291
+370,644,Bones,286
+371,404,Heart,112
+372,689,Smoke Pt. II,245
+373,249,Sky (Live),110
+374,1310,Dream,314
+375,256,Wire,132
+376,277,Home Pt. II,255
+377,203,Dream,100
+378,92,Waves Pt. II,259
+379,9,Ghost (Live),240
+380,557,Sky,147
+381,1027,Glass Pt. II,133
+382,931,River (Reprise),317
+383,79,Ocean Pt. II,120
+384,498,Wire (Reprise),235
+385,31,Bones,182
+386,699,Sky Pt. II,216
+387,163,River,97
+388,35,Static Pt. II,301
+389,1686,Shadow (Live),115
+390,10,Ocean,143
+391,1047,Bloom (Reprise),235
+392,321,Ocean Pt. II,379
+393,488,Faith Pt. II,119
+394,971,Gold Pt. II,327
+395,1422,Fever,147
+396,5,Light,100
+397,1975,Fire,318
+398,16,Ghost,283
+399,1959,Bloom (Live),121
+400,25,Pulse,250
+401,217,Run Pt. II,289
+402,1711,Pulse,330
+403,204,Dream,170
+404,1577,Faith (Live),306
+405,894,Heart (Reprise),362
+406,668,Smoke,345
+407,1194,Pulse Pt. II,342
+408,140,Ghost,246
+409,250,Waves,219
+410,966,Night,133
+411,91,Fever,205
+412,71,Static (Reprise),148
+413,1326,Ocean,365
+414,1157,Smoke Pt. II,254
+415,859,Waves (Reprise),353
+416,96,Dream,281
+417,1507,Gold (Reprise),357
+418,71,Home (Reprise),237
+419,942,Bones,147
+420,1536,Fire (Reprise),151
+421,1599,Ghost,190
+422,454,Pulse,366
+423,142,Static Pt. II,376
+424,373,Run Pt. II,172
+425,372,Gold (Live),265
+426,149,Shadow (Reprise),145
+427,1072,Shadow (Reprise),311
+428,72,Home Pt. II,185
+429,561,Sky Pt. II,347
+430,24,Smoke (Reprise),120
+431,1840,Heart,207
+432,1603,Dream,231
+433,567,Ghost,236
+434,979,Ghost (Live),302
+435,21,Gold (Reprise),232
+436,59,Fever,199
+437,997,Storm Pt. II,242
+438,18,Dust,352
+439,455,Waves (Live),251
+440,58,Edge,130
+441,221,Rain,328
+442,888,Fire,314
+443,64,Ocean,230
+444,923,Run,99
+445,1881,Sky Pt. II,95
+446,447,Fever,118
+447,644,Bloom,243
+448,552,Bloom,180
+449,1203,Faith,146
+450,410,Drive Pt. II,274
+451,881,Glass Pt. II,224
+452,1,Storm (Reprise),275
+453,1590,Drive Pt. II,342
+454,941,Dream Pt. II,105
+455,1467,Fire (Reprise),167
+456,2,Storm (Reprise),315
+457,1109,Storm,194
+458,1865,Gold,373
+459,62,Static (Live),273
+460,695,Ocean (Reprise),236
+461,4,Drive,361
+462,1392,Waves Pt. II,157
+463,643,Bones (Reprise),272
+464,1880,Drive,350
+465,435,Night,171
+466,779,Smoke Pt. II,178
+467,167,Drive (Reprise),245
+468,4,Light (Reprise),239
+469,31,Bloom (Live),345
+470,371,Drive,95
+471,38,Shadow Pt. II,240
+472,886,Wire (Live),174
+473,41,Run Pt. II,195
+474,1687,Bones (Live),243
+475,448,Ghost,276
+476,358,Ghost (Reprise),145
+477,713,Pulse Pt. II,183
+478,922,River (Reprise),260
+479,39,Wire (Live),197
+480,347,Pulse,197
+481,15,Drive Pt. II,331
+482,283,Glass,318
+483,555,Dream,255
+484,439,Smoke Pt. II,313
+485,1849,Static (Reprise),331
+486,2,Light (Live),310
+487,757,Run,249
+488,674,Wire,286
+489,591,Fire (Live),245
+490,32,Shadow (Reprise),98
+491,424,Static (Live),122
+492,146,Run,149
+493,19,Ocean (Live),243
+494,954,River (Reprise),126
+495,910,Dream (Live),122
+496,534,Waves,348
+497,1603,Fire,174
+498,1035,Drive Pt. II,98
+499,778,Wire (Reprise),197
+500,1,Dream,156
+501,123,Smoke,148
+502,1387,Fever,322
+503,1716,Gold,248
+504,1932,Gold (Reprise),215
+505,136,Bloom (Live),319
+506,31,Edge (Live),169
+507,69,Heart,218
+508,1101,Rain (Live),374
+509,462,Home (Reprise),243
+510,1840,Night,347
+511,307,Storm Pt. II,149
+512,1324,Static (Reprise),170
+513,418,Light Pt. II,294
+514,184,Light (Live),322
+515,1854,Shadow Pt. II,334
+516,154,Dust (Reprise),176
+517,1465,Storm (Live),352
+518,1630,Home Pt. II,363
+519,8,Gold (Live),172
+520,231,Storm (Live),166
+521,1706,Pulse Pt. II,129
+522,284,Bloom (Reprise),336
+523,664,Sky,354
+524,135,Faith (Live),260
+525,243,River (Live),301
+526,2,Run,176
+527,886,Ghost,350
+528,210,Night (Reprise),213
+529,23,Faith,184
+530,1143,Dust (Reprise),310
+531,749,Run,153
+532,390,Shadow,286
+533,1706,Sky,259
+534,286,Dream (Reprise),379
+535,128,Home,319
+536,102,Night Pt. II,177
+537,1308,Bones (Live),193
+538,2,Run (Live),144
+539,1313,Home,97
+540,646,Storm (Reprise),131
+541,932,Ocean,365
+542,1386,Fever,337
+543,255,Smoke Pt. II,165
+544,386,Wire,287
+545,648,Edge,160
+546,178,Wire (Live),155
+547,6,Fever,371
+548,101,Ocean,243
+549,305,Bloom Pt. II,278
+550,1875,Run,133
+551,117,Glass (Live),360
+552,195,Sky (Live),124
+553,680,Glass,229
+554,3,Heart,310
+555,224,Pulse,125
+556,599,Fire,263
+557,112,Faith,132
+558,1636,Wire (Live),113
+559,1805,Storm,136
+560,1793,Glass (Reprise),233
+561,22,Dust,349
+562,846,Smoke,315
+563,1222,Fever Pt. II,211
+564,2,Light,195
+565,1481,Glass (Live),104
+566,6,Glass (Reprise),288
+567,370,Waves,313
+568,27,Glass,155
+569,248,Sky Pt. II,270
+570,114,Bones,142
+571,104,River,369
+572,1964,River,102
+573,1321,Edge,134
+574,385,Shadow,239
+575,245,Shadow Pt. II,220
+576,735,Drive,340
+577,863,Night,134
+578,85,Pulse (Live),277
+579,394,Edge,249
+580,172,Storm (Live),220
+581,204,Smoke Pt. II,372
+582,6,Smoke,305
+583,473,Waves (Live),135
+584,1416,Home,361
+585,1101,Ghost Pt. II,202
+586,1051,Dream Pt. II,167
+587,976,Shadow,327
+588,498,Dream,112
+589,693,Pulse Pt. II,248
+590,8,Bloom,291
+591,1489,Fever,291
+592,101,Static,289
+593,568,Rain (Reprise),251
+594,1165,Shadow (Live),108
+595,1703,Sky Pt. II,229
+596,94,Wire (Live),109
+597,377,Ocean (Live),313
+598,1304,Wire,378
+599,1475,Gold Pt. II,368
+600,656,Static (Reprise),360
+601,1845,Pulse,334
+602,35,Dust,102
+603,15,Pulse Pt. II,222
+604,176,Faith (Live),297
+605,151,Shadow (Live),232
+606,1225,Night Pt. II,101
+607,647,Dream Pt. II,259
+608,1437,Bloom Pt. II,322
+609,388,Static,333
+610,462,Shadow Pt. II,379
+611,7,Home (Reprise),135
+612,609,Pulse (Live),127
+613,134,Static,236
+614,33,Pulse (Reprise),184
+615,861,Fire (Live),214
+616,68,Dream,354
+617,673,Edge (Reprise),116
+618,8,Glass,227
+619,921,Pulse,275
+620,722,Glass,274
+621,514,Dream,152
+622,113,Smoke,261
+623,1375,River Pt. II,307
+624,1535,Run (Reprise),168
+625,737,Light Pt. II,279
+626,1611,Ocean (Reprise),286
+627,774,Fever Pt. II,177
+628,170,Storm,171
+629,23,River,203
+630,522,Wire Pt. II,355
+631,1017,Wire (Live),205
+632,3,Gold (Live),171
+633,1825,Gold,209
+634,1992,River (Live),375
+635,581,Dust (Reprise),157
+636,1275,Edge (Live),336
+637,542,Night (Live),257
+638,1398,Pulse,245
+639,119,Ghost Pt. II,280
+640,199,Ghost (Reprise),154
+641,397,Waves,304
+642,248,Storm,353
+643,854,Run Pt. II,212
+644,106,Static (Reprise),159
+645,1206,Glass,303
+646,887,Night (Live),228
+647,234,Wire Pt. II,155
+648,355,Run (Reprise),170
+649,801,River (Reprise),196
+650,1,Rain (Reprise),156
+651,1173,Bones Pt. II,335
+652,32,Dust,112
+653,2,Bloom (Reprise),180
+654,531,Run,366
+655,252,Gold (Reprise),300
+656,117,Waves (Live),245
+657,1611,Dream Pt. II,267
+658,761,River (Live),118
+659,1805,Run Pt. II,304
+660,1098,Heart (Reprise),318
+661,981,Drive (Reprise),188
+662,1680,Dust (Live),355
+663,1605,Run,284
+664,288,Night (Reprise),319
+665,1045,Rain (Live),238
+666,108,Faith,347
+667,637,Ocean,363
+668,1425,River (Live),313
+669,296,Drive Pt. II,186
+670,1326,Fire,202
+671,155,Bones (Live),255
+672,163,Dream Pt. II,155
+673,474,Drive Pt. II,209
+674,1765,Rain Pt. II,227
+675,1710,Sky,237
+676,86,Fire,355
+677,2,Faith,115
+678,1277,Glass (Live),98
+679,274,Fever,239
+680,1072,River (Reprise),361
+681,174,Fire (Reprise),151
+682,395,Waves,316
+683,16,Fever Pt. II,165
+684,1876,Pulse,135
+685,1059,Dust,262
+686,225,Rain (Live),327
+687,904,Heart (Live),132
+688,1593,Waves Pt. II,114
+689,1739,Bones,361
+690,1417,Ocean,113
+691,121,Heart,287
+692,907,Edge,230
+693,470,Fever,190
+694,160,Dust (Reprise),196
+695,1809,Heart,204
+696,10,Light (Reprise),380
+697,1009,Sky,114
+698,753,Bones Pt. II,215
+699,469,Heart Pt. II,187
+700,1532,Drive,343
+701,715,Fever (Reprise),373
+702,19,Fever Pt. II,152
+703,353,Faith Pt. II,323
+704,878,Ocean,154
+705,1830,Rain (Reprise),153
+706,994,Storm (Reprise),342
+707,723,Bloom (Reprise),215
+708,144,Light Pt. II,205
+709,8,Edge (Reprise),260
+710,339,Pulse Pt. II,321
+711,136,Bones (Reprise),122
+712,1061,Pulse (Reprise),268
+713,191,Heart,304
+714,1534,Ghost (Live),369
+715,1797,Home,263
+716,583,Fire (Live),105
+717,17,Wire (Reprise),265
+718,9,Storm (Live),120
+719,263,Smoke,196
+720,313,Rain (Live),212
+721,1659,Drive,264
+722,612,Bones,222
+723,1430,Light,364
+724,317,Dream (Live),343
+725,161,Shadow,107
+726,3,Ghost,158
+727,859,Bloom (Reprise),162
+728,1487,Bloom Pt. II,134
+729,1043,Run (Live),307
+730,1104,Light,372
+731,19,Sky,295
+732,1477,Home (Live),260
+733,1106,Bones (Live),249
+734,83,Pulse (Reprise),230
+735,445,Heart (Live),244
+736,99,Bones,303
+737,468,Glass Pt. II,368
+738,293,Smoke,349
+739,1811,Dust (Reprise),374
+740,410,Waves,107
+741,400,Gold,339
+742,827,River,265
+743,19,Fire,181
+744,705,Home (Reprise),137
+745,761,Fire (Reprise),337
+746,1157,Smoke (Live),125
+747,128,Faith (Reprise),254
+748,1393,Dust Pt. II,113
+749,717,Ocean (Live),97
+750,1141,Pulse,345
+751,196,Glass (Reprise),215
+752,1005,Ocean (Reprise),358
+753,1698,Glass,312
+754,283,Waves,101
+755,1120,Rain (Live),180
+756,1513,Home (Reprise),153
+757,491,Shadow (Reprise),363
+758,1122,Fever,375
+759,1,Bones (Reprise),155
+760,1037,Bones Pt. II,233
+761,757,Smoke Pt. II,285
+762,41,River,362
+763,1290,Night,285
+764,127,Smoke (Live),331
+765,1719,Home Pt. II,164
+766,1023,Rain (Live),337
+767,347,Light Pt. II,171
+768,1974,Fever,97
+769,80,Drive,143
+770,220,Glass (Reprise),126
+771,707,Sky (Reprise),129
+772,1561,Storm (Live),271
+773,1722,Heart,235
+774,684,Drive (Reprise),251
+775,1177,Storm (Live),225
+776,824,Glass (Live),198
+777,47,Run (Live),205
+778,139,Pulse,147
+779,690,Fire (Live),291
+780,1192,Ocean (Live),236
+781,894,Wire (Live),337
+782,1,Home,213
+783,1729,Home,170
+784,453,Fire,95
+785,1606,Ocean,121
+786,1304,Fire (Live),312
+787,214,Night (Reprise),351
+788,116,Faith,296
+789,998,Gold (Reprise),276
+790,201,Drive (Live),135
+791,1826,Sky,237
+792,1411,Waves,321
+793,940,Fever Pt. II,380
+794,64,Bones Pt. II,282
+795,1189,Edge (Reprise),272
+796,92,Dust (Reprise),192
+797,65,Gold Pt. II,100
+798,261,Home (Reprise),194
+799,193,Light (Live),143
+800,506,Storm Pt. II,101
+801,3,Sky Pt. II,235
+802,318,Heart (Reprise),224
+803,1887,Pulse,110
+804,1989,Edge (Reprise),327
+805,449,Fever,374
+806,3,Wire,109
+807,996,Sky,185
+808,14,Edge,156
+809,813,Shadow (Reprise),126
+810,1472,Ocean,237
+811,859,Edge,103
+812,1612,Ocean Pt. II,181
+813,534,River Pt. II,301
+814,9,Bones,351
+815,15,Fire Pt. II,322
+816,741,Shadow Pt. II,353
+817,808,Bones,96
+818,629,Drive Pt. II,155
+819,646,Ocean (Reprise),139
+820,16,River (Reprise),141
+821,69,Rain,105
+822,1245,Faith,206
+823,424,Heart Pt. II,221
+824,1118,Drive,162
+825,288,Drive,241
+826,40,Rain Pt. II,256
+827,1396,Bones,234
+828,1918,Home,227
+829,140,Waves (Reprise),345
+830,265,Storm (Live),362
+831,3,Static,292
+832,647,Fire (Live),317
+833,87,Storm Pt. II,352
+834,17,Glass Pt. II,202
+835,438,Pulse,111
+836,867,Dream (Live),190
+837,437,Fever,260
+838,286,Storm (Live),112
+839,793,Ocean,99
+840,453,Rain (Reprise),267
+841,71,Heart,278
+842,436,Drive,190
+843,386,Faith,328
+844,965,River (Live),299
+845,128,Fever,286
+846,466,Sky Pt. II,300
+847,1885,Drive,214
+848,24,Faith (Live),313
+849,1821,Faith Pt. II,300
+850,54,River,180
+851,1864,Drive (Live),363
+852,1131,Home (Live),161
+853,1244,Night Pt. II,122
+854,1258,Run Pt. II,167
+855,421,Wire Pt. II,179
+856,868,Static,197
+857,190,Rain Pt. II,189
+858,382,Ghost,220
+859,1431,Fire (Live),286
+860,51,Light (Reprise),146
+861,944,Fever (Live),203
+862,1383,Fever (Reprise),219
+863,301,Faith,257
+864,320,Faith,262
+865,713,Drive (Reprise),368
+866,477,Run Pt. II,108
+867,64,Ghost (Live),215
+868,231,Storm Pt. II,95
+869,1131,Sky (Live),134
+870,39,Heart,191
+871,183,Shadow,142
+872,856,Ocean (Reprise),312
+873,194,Fire Pt. II,341
+874,1838,Shadow Pt. II,310
+875,318,Rain,359
+876,433,Bloom,137
+877,861,Storm,302
+878,52,Wire,160
+879,295,River (Live),327
+880,855,Light (Reprise),300
+881,184,Bones,227
+882,729,Dust,325
+883,1220,Smoke Pt. II,266
+884,1889,Edge (Live),152
+885,1924,Wire,367
+886,1515,Faith (Reprise),135
+887,228,Fire,227
+888,1322,Home (Live),327
+889,433,Bones,115
+890,424,Dream (Reprise),120
+891,128,Sky Pt. II,267
+892,1177,Night Pt. II,107
+893,64,Glass Pt. II,277
+894,400,Bones,247
+895,710,Heart,277
+896,565,Dust,297
+897,15,Ghost,143
+898,802,Fire,315
+899,1889,Pulse Pt. II,219
+900,648,Bloom (Live),115
+901,278,Run Pt. II,170
+902,292,Sky,135
+903,358,Ocean Pt. II,106
+904,1042,Rain Pt. II,135
+905,1864,Bloom (Reprise),193
+906,1980,River Pt. II,358
+907,964,Glass,120
+908,448,Storm (Live),318
+909,154,Pulse,118
+910,1656,Sky (Reprise),240
+911,332,Pulse,104
+912,864,Wire (Reprise),235
+913,718,Pulse (Reprise),257
+914,102,Dream,261
+915,748,Ghost,330
+916,806,River (Reprise),263
+917,453,Glass (Reprise),380
+918,233,Light Pt. II,272
+919,47,Bloom (Reprise),350
+920,974,Home (Live),294
+921,3,Pulse (Reprise),135
+922,631,Heart (Reprise),271
+923,1120,Run,366
+924,171,Storm Pt. II,256
+925,2,Static (Reprise),180
+926,639,Sky Pt. II,307
+927,1130,Faith,240
+928,1959,Glass (Reprise),287
+929,287,Glass,158
+930,96,Dream (Reprise),151
+931,64,River Pt. II,176
+932,606,Faith (Reprise),275
+933,350,Faith,237
+934,795,Ocean Pt. II,257
+935,568,Smoke (Live),210
+936,490,Edge (Reprise),332
+937,50,Drive (Reprise),185
+938,1,Gold Pt. II,266
+939,862,Faith (Reprise),145
+940,854,Gold (Live),309
+941,811,Bones,209
+942,769,Fire (Live),136
+943,1073,Sky (Live),106
+944,125,Ocean (Live),336
+945,1813,Night,106
+946,1562,Dust (Live),294
+947,1492,Glass (Live),177
+948,1046,Static Pt. II,217
+949,1757,Rain (Reprise),197
+950,172,Ocean,110
+951,426,Home (Live),220
+952,394,Night (Live),218
+953,1893,Wire,351
+954,1292,Heart,264
+955,120,Edge,130
+956,931,Light,303
+957,1983,Edge (Live),292
+958,1834,Run (Reprise),370
+959,838,Dream (Live),368
+960,385,Waves,125
+961,1373,Drive (Reprise),115
+962,1028,Storm (Reprise),356
+963,368,Heart (Reprise),158
+964,1436,Dream,152
+965,269,Dust,268
+966,1266,Fire,202
+967,218,Pulse,132
+968,1133,Static (Reprise),228
+969,950,Ocean Pt. II,264
+970,979,Wire (Reprise),235
+971,1160,Sky,170
+972,2,Smoke Pt. II,284
+973,1020,River Pt. II,252
+974,645,Waves,251
+975,907,Fever (Reprise),174
+976,43,Dust,244
+977,133,Edge (Reprise),211
+978,681,Light,170
+979,135,River,355
+980,330,Dust (Live),182
+981,690,Storm,351
+982,281,Ocean (Live),343
+983,1517,Heart,341
+984,1610,Rain (Reprise),102
+985,235,Night,253
+986,46,Home,156
+987,255,Heart,330
+988,1412,River,363
+989,265,Ghost,111
+990,1813,Gold,354
+991,613,Run Pt. II,368
+992,1523,Edge (Live),123
+993,547,Static (Live),220
+994,952,Pulse,220
+995,63,Ghost (Reprise),231
+996,17,Glass Pt. II,192
+997,1643,Dust,162
+998,8,Smoke Pt. II,211
+999,1161,Ghost (Live),339
+1000,577,Static,121
+1001,78,Ocean,154
+1002,454,Static,146
+1003,93,Glass (Live),344
+1004,1,Drive (Live),315
+1005,1037,Edge,321
+1006,694,Faith,328
+1007,1139,Light Pt. II,233
+1008,217,Fever,342
+1009,1811,Smoke Pt. II,248
+1010,125,Pulse (Live),235
+1011,507,Night (Live),320
+1012,476,Dream,258
+1013,492,Smoke (Reprise),186
+1014,906,Run (Reprise),143
+1015,235,Edge (Reprise),370
+1016,75,Bloom,150
+1017,91,Faith,351
+1018,1175,Drive Pt. II,336
+1019,1721,Dream Pt. II,202
+1020,210,River,193
+1021,1235,Faith (Reprise),175
+1022,213,Sky,359
+1023,1245,Fever (Live),232
+1024,446,Ghost Pt. II,250
+1025,188,Storm,276
+1026,405,Bloom Pt. II,312
+1027,1164,River (Reprise),97
+1028,7,Faith (Reprise),304
+1029,1902,Storm,235
+1030,88,Light,226
+1031,2,Drive Pt. II,313
+1032,213,Wire (Reprise),197
+1033,763,Wire,320
+1034,23,Edge Pt. II,219
+1035,1046,Rain Pt. II,335
+1036,947,Shadow (Reprise),344
+1037,1949,Ghost Pt. II,287
+1038,7,Shadow,270
+1039,273,Pulse (Live),240
+1040,37,Dream (Reprise),132
+1041,1359,Ocean (Reprise),172
+1042,660,River Pt. II,140
+1043,215,Static,374
+1044,620,Faith Pt. II,244
+1045,40,Waves,129
+1046,1833,Edge Pt. II,279
+1047,1117,Faith (Reprise),204
+1048,439,Rain Pt. II,330
+1049,80,Storm Pt. II,227
+1050,1118,Pulse (Live),106
+1051,825,Fire,313
+1052,1274,Gold (Reprise),365
+1053,279,Shadow (Live),318
+1054,1525,Shadow (Live),262
+1055,485,Wire (Live),265
+1056,1079,Heart,142
+1057,566,Glass,357
+1058,659,Edge,334
+1059,1131,Sky,315
+1060,434,Bloom Pt. II,172
+1061,11,Heart Pt. II,268
+1062,1221,Static (Live),316
+1063,661,Light (Reprise),98
+1064,1,Sky (Reprise),210
+1065,46,Ocean (Reprise),209
+1066,567,River Pt. II,197
+1067,1713,Faith (Live),173
+1068,85,Home,187
+1069,570,Dream,115
+1070,584,Faith,130
+1071,1725,Ocean Pt. II,201
+1072,54,Home Pt. II,233
+1073,1194,Ghost,108
+1074,31,Fire (Reprise),287
+1075,1506,Light (Reprise),201
+1076,400,Gold,299
+1077,1189,Home,158
+1078,514,Run,359
+1079,1145,Dream,156
+1080,257,Fever (Live),257
+1081,89,Bones,141
+1082,259,Wire (Live),225
+1083,1786,Smoke,103
+1084,1291,Light (Reprise),299
+1085,252,Edge,253
+1086,377,Bloom,248
+1087,847,Ghost,294
+1088,1810,Fever,235
+1089,5,Dust Pt. II,222
+1090,1,Rain (Live),360
+1091,967,Fire,114
+1092,1288,Shadow (Live),245
+1093,345,Storm (Live),175
+1094,61,Bones,360
+1095,267,Fire,151
+1096,2,Wire,199
+1097,783,Drive (Reprise),230
+1098,2,Sky Pt. II,108
+1099,1581,Ocean,112
+1100,1670,Dust,118
+1101,1163,Glass (Reprise),363
+1102,21,Rain,273
+1103,353,Ghost,128
+1104,432,Dream (Reprise),307
+1105,388,Edge (Live),95
+1106,441,Drive (Reprise),226
+1107,862,Fire Pt. II,282
+1108,457,Sky,195
+1109,530,Fire,168
+1110,1105,Ghost,301
+1111,23,Drive (Live),210
+1112,1066,Pulse,249
+1113,894,Ocean (Reprise),361
+1114,1951,Smoke (Live),231
+1115,216,Faith,286
+1116,672,Night,112
+1117,799,Dust (Reprise),196
+1118,41,Rain,112
+1119,53,Bloom,260
+1120,463,Light (Live),271
+1121,330,Home (Live),204
+1122,139,Static (Live),320
+1123,860,Dream Pt. II,358
+1124,1987,Ocean Pt. II,190
+1125,1303,Pulse Pt. II,344
+1126,417,Faith (Live),144
+1127,1166,Night Pt. II,229
+1128,364,Run Pt. II,108
+1129,18,Glass,329
+1130,29,Bloom,246
+1131,189,Fire Pt. II,318
+1132,1868,Glass,353
+1133,1345,Rain (Reprise),356
+1134,1412,Home,208
+1135,79,Faith,276
+1136,1217,Smoke (Live),366
+1137,1281,Smoke,280
+1138,963,Glass,366
+1139,51,Rain Pt. II,179
+1140,103,Heart (Live),172
+1141,360,Glass (Live),198
+1142,1840,Pulse,300
+1143,1624,Drive (Reprise),310
+1144,208,Fever (Reprise),248
+1145,127,Light,379
+1146,88,Night Pt. II,129
+1147,40,Shadow (Reprise),341
+1148,1170,Bloom,219
+1149,835,Gold,295
+1150,124,River,274
+1151,1857,Run,236
+1152,31,Fire (Reprise),172
+1153,41,Home (Reprise),236
+1154,1,Faith Pt. II,155
+1155,550,Smoke Pt. II,336
+1156,179,Ghost (Reprise),158
+1157,413,Glass (Live),131
+1158,1533,Faith Pt. II,115
+1159,26,Gold Pt. II,333
+1160,57,Bones (Live),344
+1161,101,Faith Pt. II,147
+1162,1843,Run (Live),280
+1163,1401,Ghost (Reprise),316
+1164,815,Bones,238
+1165,1638,Bloom Pt. II,355
+1166,890,Ocean (Reprise),223
+1167,1,Storm,343
+1168,491,Ghost (Live),317
+1169,22,Night Pt. II,344
+1170,1403,Glass (Live),287
+1171,1516,Sky (Live),290
+1172,24,Shadow (Live),145
+1173,28,River,217
+1174,905,Storm (Live),310
+1175,1032,Bloom (Reprise),115
+1176,1453,Storm (Reprise),362
+1177,1323,Shadow (Reprise),316
+1178,94,Night,187
+1179,20,Light Pt. II,306
+1180,1064,Wire,224
+1181,249,Storm Pt. II,222
+1182,1229,Pulse (Reprise),261
+1183,1182,Static Pt. II,177
+1184,1189,Home (Live),375
+1185,1098,Heart Pt. II,273
+1186,1428,Faith,140
+1187,760,Ocean Pt. II,211
+1188,21,Ocean Pt. II,141
+1189,196,Heart (Reprise),349
+1190,1145,Heart,198
+1191,246,Pulse (Reprise),319
+1192,1841,Storm,260
+1193,73,Light,253
+1194,176,Smoke (Live),370
+1195,766,Rain (Reprise),133
+1196,17,Home,302
+1197,43,Edge Pt. II,269
+1198,315,Glass Pt. II,292
+1199,753,Dream Pt. II,137
+1200,392,Ocean,115
+1201,49,Ghost (Live),235
+1202,101,Light (Reprise),207
+1203,388,Ghost,205
+1204,177,Fire,105
+1205,468,Edge (Live),319
+1206,608,Bones (Live),193
+1207,1438,Bones,299
+1208,1580,Heart (Live),293
+1209,999,Dust Pt. II,281
+1210,373,Wire Pt. II,281
+1211,584,Ghost Pt. II,134
+1212,207,Waves,221
+1213,671,Wire (Live),144
+1214,1004,Wire (Live),369
+1215,1304,Ocean,211
+1216,1030,Dust Pt. II,378
+1217,433,Bloom,122
+1218,384,Static (Live),318
+1219,1,Run,324
+1220,1606,Glass,339
+1221,9,Edge,276
+1222,650,Run Pt. II,109
+1223,482,Waves (Live),163
+1224,876,Gold,253
+1225,219,Glass Pt. II,355
+1226,1175,Bones,256
+1227,1886,Edge,122
+1228,691,Waves Pt. II,131
+1229,562,Sky,177
+1230,124,Dust,186
+1231,2,Bloom,348
+1232,221,Dust,143
+1233,983,Gold (Live),293
+1234,291,Wire (Reprise),337
+1235,67,Fire Pt. II,254
+1236,1001,Storm,224
+1237,69,Fever,300
+1238,247,Home,136
+1239,1131,Ocean (Reprise),363
+1240,1547,Pulse,126
+1241,933,Glass,143
+1242,1858,Rain,365
+1243,214,Light,251
+1244,635,Light (Live),130
+1245,811,Rain,350
+1246,96,Rain (Live),271
+1247,720,Dream,185
+1248,515,Static,322
+1249,4,Light (Live),370
+1250,1304,Wire,254
+1251,244,Drive,187
+1252,57,River (Live),146
+1253,729,Fever,267
+1254,1384,Static (Live),324
+1255,9,Dream (Live),221
+1256,115,Storm,346
+1257,4,Home (Reprise),125
+1258,20,Fever (Live),361
+1259,1664,Run Pt. II,367
+1260,1146,Smoke (Reprise),197
+1261,37,Drive Pt. II,196
+1262,327,Drive (Reprise),288
+1263,2,Run (Reprise),148
+1264,469,Ocean (Live),294
+1265,1970,Drive (Reprise),242
+1266,557,Faith,116
+1267,189,Home,372
+1268,1094,Rain Pt. II,368
+1269,1870,Light,292
+1270,1860,Home Pt. II,121
+1271,1091,Bloom (Reprise),363
+1272,518,Edge,117
+1273,419,Home,190
+1274,11,Ghost Pt. II,199
+1275,653,Fever,102
+1276,85,Shadow (Reprise),154
+1277,1636,Drive,264
+1278,1367,Rain (Reprise),285
+1279,5,Bloom (Reprise),167
+1280,774,Sky,227
+1281,1009,Bones (Live),253
+1282,335,Home Pt. II,100
+1283,285,Bones (Reprise),192
+1284,129,Bloom (Reprise),100
+1285,4,Heart (Reprise),324
+1286,10,Fire,153
+1287,1628,Dream,345
+1288,577,Run,180
+1289,1826,Dust Pt. II,298
+1290,165,Drive (Live),228
+1291,312,Dream,198
+1292,1433,Run (Live),197
+1293,1983,Fire (Live),335
+1294,25,Fever,114
+1295,69,Bloom (Reprise),129
+1296,758,Ghost (Reprise),319
+1297,391,Dust,116
+1298,1176,Night (Live),191
+1299,1051,Faith,117
+1300,1800,River,269
+1301,1700,Edge Pt. II,274
+1302,1626,Static,123
+1303,47,Gold (Reprise),244
+1304,102,Smoke,194
+1305,2,Ocean (Reprise),320
+1306,724,Run,242
+1307,42,Glass,257
+1308,938,Shadow,304
+1309,1,Smoke (Live),181
+1310,275,Dust Pt. II,168
+1311,1,Dream,96
+1312,1325,River,156
+1313,1162,Edge,113
+1314,11,River (Live),338
+1315,160,River (Reprise),293
+1316,933,Static,223
+1317,460,Storm (Reprise),173
+1318,1547,Static (Live),209
+1319,812,Fire Pt. II,184
+1320,1556,Gold Pt. II,283
+1321,373,Dust,248
+1322,424,Fire,372
+1323,1951,Edge,159
+1324,87,Bloom Pt. II,302
+1325,425,Bones (Reprise),326
+1326,430,Static (Reprise),267
+1327,36,Ocean (Reprise),366
+1328,95,Home,192
+1329,1798,River,281
+1330,1488,Static (Live),304
+1331,92,Storm Pt. II,167
+1332,590,Fever,326
+1333,340,Drive (Live),197
+1334,609,Home Pt. II,175
+1335,1757,Night (Reprise),316
+1336,2,Rain (Reprise),200
+1337,890,Gold (Live),234
+1338,1184,Dust (Live),300
+1339,46,River,257
+1340,1507,Static,161
+1341,200,Faith (Reprise),366
+1342,915,Dust,128
+1343,1,Run,122
+1344,197,Ocean,277
+1345,1836,Home,252
+1346,264,Bloom,256
+1347,452,River (Reprise),184
+1348,21,Drive Pt. II,176
+1349,345,Fire,367
+1350,51,Sky (Reprise),377
+1351,980,Heart (Reprise),238
+1352,1906,Waves,170
+1353,1143,Static,164
+1354,288,Gold (Reprise),182
+1355,688,Faith,280
+1356,655,Static (Live),324
+1357,1793,Light (Reprise),271
+1358,1572,Ocean,130
+1359,779,Rain,296
+1360,1972,Fire,195
+1361,171,Heart Pt. II,137
+1362,1935,Storm (Live),348
+1363,1588,Light (Live),308
+1364,1450,Rain Pt. II,193
+1365,1929,Smoke Pt. II,107
+1366,1642,Fever Pt. II,121
+1367,982,Heart,229
+1368,228,Static (Reprise),234
+1369,870,Dust (Reprise),265
+1370,35,Glass,100
+1371,1,Dust (Live),289
+1372,289,Home (Reprise),113
+1373,972,Waves Pt. II,266
+1374,1458,Storm (Live),312
+1375,36,Bones Pt. II,272
+1376,611,Dust Pt. II,345
+1377,14,Drive Pt. II,325
+1378,1298,Night,258
+1379,1605,Edge (Live),106
+1380,1301,Wire,149
+1381,63,Ghost,128
+1382,1285,Fire (Live),139
+1383,1,Edge,101
+1384,1515,Dust Pt. II,131
+1385,785,Fire (Live),330
+1386,1237,Heart Pt. II,149
+1387,7,Sky,166
+1388,69,Home,141
+1389,1254,Light (Reprise),214
+1390,1029,Home,293
+1391,75,Ocean (Live),196
+1392,734,Waves (Reprise),190
+1393,1071,Fever Pt. II,126
+1394,516,Static,135
+1395,139,Rain,372
+1396,980,River,133
+1397,1441,Home,211
+1398,808,Rain (Reprise),246
+1399,514,Sky (Reprise),241
+1400,126,Home (Reprise),271
+1401,563,Dust,223
+1402,9,Drive,127
+1403,1630,Fever Pt. II,125
+1404,13,Sky (Reprise),323
+1405,203,Light,280
+1406,920,Waves (Live),128
+1407,1058,River Pt. II,258
+1408,1102,Static Pt. II,340
+1409,181,Storm (Reprise),345
+1410,1997,Ocean (Live),192
+1411,59,Ghost (Live),275
+1412,1549,Bones (Reprise),261
+1413,430,Wire (Reprise),332
+1414,41,Static,292
+1415,1526,Bones,257
+1416,320,Gold,102
+1417,46,Bones,189
+1418,1,Home,336
+1419,228,Fire Pt. II,106
+1420,51,Fever (Reprise),376
+1421,73,Pulse,350
+1422,1795,Bones (Reprise),176
+1423,250,Fever,149
+1424,997,Run Pt. II,243
+1425,539,Fire,348
+1426,347,Wire,101
+1427,230,Drive,254
+1428,369,Night (Live),157
+1429,562,Sky,269
+1430,1303,Dust Pt. II,160
+1431,1884,Storm (Live),127
+1432,274,Light (Reprise),221
+1433,948,Home Pt. II,255
+1434,1239,Heart (Reprise),379
+1435,1261,Ocean (Live),194
+1436,1222,Fire Pt. II,212
+1437,743,Waves (Live),222
+1438,442,Fever (Live),104
+1439,1552,Ocean (Live),291
+1440,778,Faith,136
+1441,429,Smoke (Reprise),231
+1442,304,Run (Reprise),193
+1443,1014,Wire Pt. II,281
+1444,449,Edge,209
+1445,215,Heart,342
+1446,1229,Glass,258
+1447,732,Fever Pt. II,369
+1448,1835,Home,156
+1449,1082,Drive,194
+1450,160,Smoke (Live),287
+1451,178,Bones,199
+1452,2,Fire Pt. II,310
+1453,433,Run Pt. II,170
+1454,617,Static (Reprise),322
+1455,24,Faith Pt. II,235
+1456,79,Static Pt. II,327
+1457,688,Drive,260
+1458,6,Light,262
+1459,273,Glass (Reprise),256
+1460,606,Bloom (Reprise),317
+1461,313,Heart Pt. II,262
+1462,829,Sky,260
+1463,4,River (Live),356
+1464,494,Shadow,129
+1465,21,Fire,178
+1466,17,Waves,279
+1467,14,Storm Pt. II,270
+1468,486,Faith,374
+1469,347,Shadow (Live),297
+1470,601,Waves,140
+1471,403,Bloom,154
+1472,104,Faith Pt. II,123
+1473,2,Heart (Live),210
+1474,4,Fever,214
+1475,502,Fire,260
+1476,1,Gold (Reprise),243
+1477,897,Fever,307
+1478,4,Glass,113
+1479,680,Home,98
+1480,677,Storm,283
+1481,316,Smoke,172
+1482,1676,Glass,239
+1483,281,Pulse (Live),293
+1484,1138,Rain,226
+1485,214,Ocean,228
+1486,847,Gold,326
+1487,729,Light (Reprise),357
+1488,84,Faith (Reprise),152
+1489,1295,Shadow (Reprise),200
+1490,1083,Home (Live),247
+1491,1573,Bloom,250
+1492,6,Storm (Reprise),212
+1493,95,River Pt. II,107
+1494,94,Drive,187
+1495,86,Edge Pt. II,293
+1496,420,Dust Pt. II,295
+1497,1696,Sky,340
+1498,163,Glass (Live),222
+1499,24,Run (Live),95
+1500,768,Edge,100
+1501,185,Pulse,290
+1502,1848,Dust (Live),144
+1503,93,Shadow Pt. II,192
+1504,12,Bones Pt. II,308
+1505,177,Heart,112
+1506,41,Dream Pt. II,328
+1507,29,Wire,110
+1508,1,Fever,139
+1509,415,Dust,380
+1510,2,Pulse Pt. II,340
+1511,93,Run,298
+1512,2,Night (Reprise),349
+1513,341,Bones (Reprise),101
+1514,863,River,238
+1515,1034,Waves Pt. II,198
+1516,2,Wire Pt. II,234
+1517,111,Edge,324
+1518,1984,Wire,117
+1519,1396,Edge (Live),317
+1520,1255,Glass (Reprise),119
+1521,16,Drive Pt. II,283
+1522,594,Static (Reprise),286
+1523,1055,Night Pt. II,371
+1524,1082,Fire Pt. II,272
+1525,674,Bones,285
+1526,1178,Static Pt. II,170
+1527,914,Bloom (Reprise),303
+1528,15,Storm (Reprise),224
+1529,1711,Fire Pt. II,333
+1530,1486,Static (Live),179
+1531,513,Shadow Pt. II,169
+1532,584,Sky Pt. II,176
+1533,39,Edge (Live),200
+1534,14,Bloom (Reprise),309
+1535,592,Dream (Live),361
+1536,1,Dream (Live),376
+1537,1095,Night,266
+1538,212,Fever,286
+1539,548,Glass (Reprise),296
+1540,247,Ghost (Live),303
+1541,102,Waves,327
+1542,1026,Fire,353
+1543,491,Wire,131
+1544,117,Waves Pt. II,302
+1545,588,Drive,144
+1546,2,Bloom,110
+1547,86,Drive,131
+1548,410,Run Pt. II,155
+1549,876,Bones Pt. II,100
+1550,181,Waves (Live),293
+1551,185,Storm,339
+1552,705,Heart (Live),346
+1553,205,Shadow (Reprise),110
+1554,1484,Pulse (Reprise),291
+1555,1186,Faith (Live),311
+1556,770,Waves (Live),274
+1557,1979,Night (Reprise),289
+1558,1153,Shadow (Reprise),139
+1559,592,Fever Pt. II,137
+1560,414,Ghost,267
+1561,1937,Ghost (Live),112
+1562,611,Ocean Pt. II,326
+1563,338,Home (Live),100
+1564,705,Night,109
+1565,10,Smoke (Reprise),187
+1566,972,Static Pt. II,293
+1567,855,Wire (Live),119
+1568,28,Pulse (Live),359
+1569,1629,Fever,245
+1570,4,Edge,264
+1571,944,Bones,134
+1572,473,Home (Reprise),97
+1573,1194,Gold,117
+1574,100,Drive,347
+1575,1308,Ghost (Reprise),154
+1576,39,Dream,107
+1577,269,Static (Reprise),315
+1578,1612,Light (Live),283
+1579,23,Heart (Live),337
+1580,381,Shadow Pt. II,311
+1581,16,Run,278
+1582,515,Fever (Reprise),219
+1583,2,Fire,139
+1584,884,River,323
+1585,279,Night (Live),229
+1586,1886,Fever,189
+1587,27,River (Reprise),115
+1588,44,Ghost,163
+1589,1,Dust (Reprise),125
+1590,26,Smoke,231
+1591,1,River (Live),165
+1592,1482,Ocean,204
+1593,458,Home (Reprise),204
+1594,301,Dream,372
+1595,43,Edge,160
+1596,43,Edge (Live),129
+1597,1960,Fever (Live),132
+1598,123,River,306
+1599,1759,Bloom Pt. II,229
+1600,1133,Bones,116
+1601,1219,Edge Pt. II,109
+1602,306,Home Pt. II,210
+1603,460,Dust,355
+1604,117,Bones,361
+1605,1196,Drive (Reprise),316
+1606,349,Sky,138
+1607,1195,Waves,115
+1608,310,Storm Pt. II,332
+1609,185,Heart Pt. II,369
+1610,1691,Sky Pt. II,335
+1611,299,Smoke (Reprise),165
+1612,17,Fever Pt. II,345
+1613,535,Ocean (Live),127
+1614,1746,Pulse Pt. II,242
+1615,104,Sky (Live),260
+1616,74,Ghost (Live),251
+1617,536,Home Pt. II,305
+1618,715,Pulse Pt. II,191
+1619,1587,Faith (Live),166
+1620,73,Wire Pt. II,280
+1621,612,Waves (Live),199
+1622,677,Wire (Reprise),183
+1623,816,Dream Pt. II,200
+1624,68,Sky Pt. II,349
+1625,307,Storm,233
+1626,578,River (Reprise),169
+1627,11,Pulse (Live),158
+1628,1936,Gold (Live),96
+1629,1319,Run,225
+1630,1748,Fever (Reprise),376
+1631,523,River Pt. II,310
+1632,6,Home Pt. II,313
+1633,709,Heart (Reprise),338
+1634,197,Bones (Reprise),166
+1635,262,Rain,122
+1636,154,Shadow,375
+1637,33,Glass Pt. II,144
+1638,84,Dust (Reprise),125
+1639,228,Light,236
+1640,116,Drive (Reprise),207
+1641,652,Sky (Live),231
+1642,1414,Glass Pt. II,172
+1643,683,Light (Live),207
+1644,83,Rain (Reprise),103
+1645,653,Rain,233
+1646,32,Wire (Reprise),221
+1647,98,Edge (Reprise),330
+1648,1591,Sky,207
+1649,1,Pulse,252
+1650,1483,Bones (Live),292
+1651,108,Static,136
+1652,392,Bones (Reprise),291
+1653,1128,Edge (Live),106
+1654,85,Glass Pt. II,346
+1655,235,Bones (Live),105
+1656,759,Fever (Live),321
+1657,279,Sky,134
+1658,57,Sky (Reprise),301
+1659,198,Home,302
+1660,1023,Pulse,213
+1661,1541,Gold (Live),107
+1662,120,Night (Live),128
+1663,303,Static,271
+1664,1,Storm (Reprise),318
+1665,1654,Dust (Reprise),140
+1666,243,Bones Pt. II,232
+1667,458,Storm Pt. II,181
+1668,833,Ghost (Live),366
+1669,1432,Wire,290
+1670,1158,Storm,141
+1671,18,Waves,378
+1672,13,Shadow Pt. II,225
+1673,172,Static,318
+1674,105,Pulse,254
+1675,9,Rain (Live),142
+1676,656,Sky,185
+1677,443,Drive (Live),311
+1678,1,Rain,195
+1679,10,Sky,146
+1680,571,Pulse,331
+1681,1047,Glass Pt. II,173
+1682,121,Glass,99
+1683,1175,Ocean,357
+1684,502,Bloom,124
+1685,56,Gold,335
+1686,118,Fire,283
+1687,428,River Pt. II,327
+1688,1018,Rain,177
+1689,1139,Heart (Live),129
+1690,1,Gold,330
+1691,919,Smoke (Reprise),297
+1692,1055,Glass (Live),363
+1693,251,Static (Live),302
+1694,549,Faith Pt. II,303
+1695,1473,Rain (Live),159
+1696,86,Wire,283
+1697,27,Bloom Pt. II,306
+1698,180,Gold (Reprise),107
+1699,79,Ocean (Reprise),103
+1700,1202,Home (Reprise),170
+1701,1250,Static (Live),166
+1702,315,Heart Pt. II,167
+1703,1634,Light,224
+1704,435,Fever (Reprise),333
+1705,430,Storm,307
+1706,1797,Shadow,146
+1707,6,Drive Pt. II,333
+1708,13,Gold (Reprise),245
+1709,609,Storm (Live),115
+1710,10,Edge (Reprise),264
+1711,1701,Home Pt. II,179
+1712,43,Light,233
+1713,520,Shadow,361
+1714,403,Storm,266
+1715,424,Wire (Live),262
+1716,6,Drive Pt. II,359
+1717,1562,River,344
+1718,3,Bones (Live),375
+1719,512,Dust (Live),173
+1720,219,Bloom (Reprise),320
+1721,42,Dust Pt. II,195
+1722,295,Run (Live),296
+1723,4,Ghost,101
+1724,351,Fire,194
+1725,365,Bones,225
+1726,1965,Home,178
+1727,141,Edge,342
+1728,97,Wire,179
+1729,27,Night (Reprise),330
+1730,761,Wire Pt. II,285
+1731,1827,Edge (Reprise),227
+1732,601,River (Live),264
+1733,555,Heart Pt. II,361
+1734,1300,Night Pt. II,220
+1735,377,Ghost,234
+1736,181,Ocean (Live),302
+1737,181,Shadow (Live),226
+1738,617,Dream,207
+1739,1639,Ghost (Reprise),145
+1740,512,Waves (Live),306
+1741,352,Dust (Reprise),264
+1742,118,Drive,341
+1743,1202,Night,124
+1744,1329,Bones (Reprise),173
+1745,1915,Bones (Reprise),265
+1746,190,Storm,344
+1747,693,Fever (Reprise),302
+1748,165,Bones,179
+1749,716,Ocean,287
+1750,21,Edge,137
+1751,46,Wire,314
+1752,1747,Fever,172
+1753,445,Shadow,111
+1754,1936,Fire Pt. II,282
+1755,888,Night Pt. II,139
+1756,1595,Shadow,264
+1757,1986,Dream,137
+1758,1,Shadow (Live),193
+1759,1610,Wire,346
+1760,705,Dream Pt. II,364
+1761,162,Run (Live),128
+1762,1454,Static (Live),175
+1763,19,Heart (Live),209
+1764,3,Waves Pt. II,268
+1765,966,Night,326
+1766,188,Storm (Live),300
+1767,1262,Bones,253
+1768,89,Night Pt. II,331
+1769,3,Fire,125
+1770,44,River,324
+1771,1045,Fire,239
+1772,946,Faith Pt. II,217
+1773,380,Waves (Reprise),157
+1774,1064,Heart (Live),249
+1775,1605,Waves,112
+1776,306,Storm,271
+1777,2,Run,224
+1778,1321,Gold,332
+1779,1229,Night (Reprise),260
+1780,1331,Static,311
+1781,1836,Night Pt. II,189
+1782,1822,Light,307
+1783,1534,Run (Reprise),266
+1784,1564,Fire,217
+1785,491,Smoke (Live),237
+1786,350,Home,99
+1787,1013,Heart Pt. II,285
+1788,22,Ocean,351
+1789,44,Home,353
+1790,306,Pulse (Live),365
+1791,1718,River (Live),195
+1792,414,Bones,375
+1793,1988,Drive (Live),328
+1794,222,Shadow Pt. II,303
+1795,451,River,308
+1796,655,Static (Live),256
+1797,100,Bloom (Live),230
+1798,1335,Drive,225
+1799,1,Gold Pt. II,212
+1800,1813,Shadow,325
+1801,1,Ghost (Reprise),119
+1802,574,Run Pt. II,374
+1803,504,Bones,251
+1804,880,Faith (Live),349
+1805,571,River,377
+1806,1463,Drive,294
+1807,63,Glass Pt. II,197
+1808,13,Light (Reprise),220
+1809,20,Fever,227
+1810,903,Rain Pt. II,307
+1811,84,Rain (Reprise),178
+1812,1171,Storm,242
+1813,957,Drive (Live),130
+1814,1526,Run,96
+1815,1213,Ghost,233
+1816,1171,Rain,267
+1817,1174,Dream (Live),368
+1818,30,Static (Live),237
+1819,254,Wire,142
+1820,301,Storm,191
+1821,1053,Glass Pt. II,139
+1822,43,Run,177
+1823,76,Smoke (Live),274
+1824,1457,Light Pt. II,316
+1825,1204,Dream (Live),301
+1826,73,Home,342
+1827,1119,Faith (Live),129
+1828,1393,Dust,348
+1829,300,Glass (Reprise),283
+1830,3,Home,191
+1831,253,Light (Live),285
+1832,346,Heart Pt. II,98
+1833,15,Ocean (Reprise),144
+1834,631,Sky (Live),154
+1835,449,River,378
+1836,29,Glass Pt. II,111
+1837,122,Wire Pt. II,369
+1838,173,Bloom (Reprise),149
+1839,884,Shadow Pt. II,165
+1840,1331,Waves Pt. II,173
+1841,1445,Pulse Pt. II,133
+1842,12,Smoke Pt. II,252
+1843,332,Dust Pt. II,108
+1844,69,Drive Pt. II,142
+1845,1736,Edge,146
+1846,19,Storm,230
+1847,203,Faith Pt. II,158
+1848,91,Rain (Live),135
+1849,153,Ghost,376
+1850,1668,Faith (Live),135
+1851,1750,Wire (Live),374
+1852,866,Drive (Live),146
+1853,195,Gold,310
+1854,145,Run Pt. II,121
+1855,18,Fire,97
+1856,4,Dream (Reprise),279
+1857,23,Gold (Live),176
+1858,1603,River (Live),221
+1859,57,Run Pt. II,148
+1860,443,Heart,159
+1861,114,Rain (Live),303
+1862,1532,Light (Live),191
+1863,114,Fever (Live),315
+1864,890,Home (Live),193
+1865,172,Bloom (Live),164
+1866,339,Gold (Live),242
+1867,760,Pulse,158
+1868,131,Waves (Reprise),349
+1869,329,Light,192
+1870,956,Dust Pt. II,189
+1871,29,Bloom (Live),222
+1872,107,Fire,222
+1873,1070,Dust,297
+1874,153,Fire,152
+1875,850,River,151
+1876,342,Bloom,269
+1877,42,Home (Reprise),158
+1878,212,Edge Pt. II,305
+1879,926,Gold (Live),322
+1880,1472,Night,169
+1881,250,Home (Reprise),219
+1882,1802,Fever (Reprise),318
+1883,1,Shadow Pt. II,332
+1884,1222,Rain,125
+1885,550,Dust (Reprise),199
+1886,1554,Bones,167
+1887,63,Drive Pt. II,102
+1888,9,Fever (Live),327
+1889,831,Storm Pt. II,325
+1890,1410,Home Pt. II,294
+1891,462,Pulse,319
+1892,1220,Fire,343
+1893,1947,Gold,377
+1894,25,Smoke,284
+1895,952,Smoke Pt. II,234
+1896,1279,Edge (Live),301
+1897,644,Light,149
+1898,128,Ghost Pt. II,220
+1899,1465,Faith (Live),366
+1900,1911,Rain (Reprise),96
+1901,215,Fire,378
+1902,233,Bones (Live),341
+1903,24,Home,251
+1904,127,Dust (Reprise),234
+1905,791,River,277
+1906,446,Dream (Reprise),195
+1907,5,Ghost Pt. II,267
+1908,1152,Storm (Reprise),367
+1909,104,Ocean (Reprise),103
+1910,22,Waves,165
+1911,1502,Ghost (Reprise),199
+1912,573,Static (Reprise),132
+1913,390,Dream (Live),164
+1914,96,Ghost,144
+1915,1,Shadow Pt. II,304
+1916,827,Dream Pt. II,325
+1917,233,Home,216
+1918,18,Sky,223
+1919,577,Wire (Live),218
+1920,950,Shadow (Reprise),372
+1921,1716,Rain,345
+1922,1267,Bloom,264
+1923,508,Dream,212
+1924,1,River Pt. II,273
+1925,619,Storm (Reprise),179
+1926,1924,Light,105
+1927,75,Night Pt. II,175
+1928,1073,Ghost,195
+1929,79,Bloom,246
+1930,876,Static,210
+1931,2,Sky,199
+1932,1394,Storm Pt. II,316
+1933,1390,Fire,176
+1934,1,Fever (Reprise),286
+1935,62,Shadow (Live),310
+1936,1169,Dream,203
+1937,345,Run,317
+1938,142,Ghost,361
+1939,1563,Waves (Live),366
+1940,1939,River (Live),326
+1941,568,Rain (Live),205
+1942,60,Static (Reprise),322
+1943,136,Pulse Pt. II,204
+1944,78,Dust,246
+1945,433,Gold (Live),141
+1946,27,Edge (Live),159
+1947,1087,Shadow,368
+1948,628,Edge,297
+1949,1016,Heart (Live),164
+1950,65,Shadow (Live),213
+1951,116,Wire,120
+1952,592,Smoke (Live),132
+1953,611,Ghost (Live),268
+1954,18,Smoke (Live),228
+1955,38,Ocean (Live),186
+1956,482,Shadow (Reprise),200
+1957,977,Fire,140
+1958,781,Smoke,131
+1959,13,Bones (Live),259
+1960,929,Static,267
+1961,1172,Light,108
+1962,1490,Faith,110
+1963,55,Run Pt. II,136
+1964,463,Run,145
+1965,839,Static (Live),124
+1966,2,Wire (Live),171
+1967,288,Storm Pt. II,153
+1968,834,Wire (Live),244
+1969,15,Pulse,170
+1970,584,Sky (Live),242
+1971,1658,Fever (Live),134
+1972,1360,Fire,242
+1973,1243,Smoke (Live),255
+1974,4,Gold (Reprise),317
+1975,4,Static,120
+1976,1570,Light Pt. II,288
+1977,16,Storm Pt. II,359
+1978,45,Pulse (Live),288
+1979,112,River,171
+1980,524,Wire Pt. II,259
+1981,269,Storm,182
+1982,282,Wire (Live),116
+1983,782,Glass,122
+1984,116,Bones,380
+1985,253,Static (Live),103
+1986,1213,Faith (Live),364
+1987,9,Rain,232
+1988,1723,Wire,295
+1989,31,Pulse (Live),379
+1990,137,Smoke,227
+1991,600,Edge,337
+1992,532,Fever,288
+1993,559,Waves,127
+1994,118,Gold Pt. II,128
+1995,767,Fire (Reprise),246
+1996,545,Dust,252
+1997,51,Bones Pt. II,219
+1998,272,Bones,365
+1999,22,Bones,223
+2000,1526,Run (Reprise),294
+2001,50,Drive (Reprise),286
+2002,1501,Faith Pt. II,116
+2003,1244,Rain (Reprise),283
+2004,934,Ocean (Live),245
+2005,895,Home,335
+2006,339,Gold Pt. II,238
+2007,527,Edge Pt. II,366
+2008,1193,Smoke,150
+2009,619,Storm,351
+2010,1380,Smoke,236
+2011,434,Ocean,126
+2012,3,Night Pt. II,124
+2013,115,Edge Pt. II,205
+2014,76,Home Pt. II,364
+2015,199,Pulse (Live),157
+2016,1302,Gold,147
+2017,1012,Run,327
+2018,1041,Smoke (Reprise),158
+2019,736,Glass,196
+2020,17,Ghost (Live),196
+2021,37,Fever,260
+2022,1558,Ghost,112
+2023,1829,Dust,353
+2024,1966,Fever Pt. II,143
+2025,1474,Static (Live),377
+2026,1591,Dust (Live),100
+2027,1346,Rain,110
+2028,224,River,307
+2029,33,Dream (Live),363
+2030,948,Light,265
+2031,140,Fever (Reprise),240
+2032,29,Bloom (Live),307
+2033,926,Light (Live),295
+2034,1255,Storm (Live),163
+2035,194,Shadow,131
+2036,1517,Wire,241
+2037,171,Dream (Live),213
+2038,456,Gold (Live),108
+2039,1145,River,303
+2040,1329,Home,175
+2041,725,Home (Live),170
+2042,408,Run,266
+2043,12,Ocean (Reprise),225
+2044,34,Shadow Pt. II,369
+2045,1377,Bones,105
+2046,113,Faith Pt. II,297
+2047,1868,Bones (Reprise),118
+2048,28,Smoke,160
+2049,1763,Bones,193
+2050,542,Edge,199
+2051,317,Storm (Reprise),140
+2052,299,Bloom,328
+2053,1769,Run Pt. II,203
+2054,1179,Dream,225
+2055,6,Ocean Pt. II,315
+2056,68,Smoke (Live),150
+2057,361,Fever (Reprise),168
+2058,1937,Sky,230
+2059,27,Drive,250
+2060,1261,Glass,324
+2061,235,Faith,216
+2062,1086,Fever (Live),365
+2063,5,Fire (Reprise),214
+2064,756,Heart Pt. II,158
+2065,890,Shadow,326
+2066,734,Waves,119
+2067,1973,Smoke Pt. II,128
+2068,164,Wire Pt. II,188
+2069,1968,Light (Reprise),179
+2070,998,Gold (Live),310
+2071,657,Faith (Live),287
+2072,1379,Edge Pt. II,328
+2073,175,Run (Live),369
+2074,672,Wire Pt. II,222
+2075,640,Fire Pt. II,245
+2076,1575,Light (Live),194
+2077,24,Rain,209
+2078,1206,Drive,315
+2079,627,Gold (Live),123
+2080,980,Bones (Live),380
+2081,317,Fever,155
+2082,1891,Static (Reprise),110
+2083,61,Heart (Reprise),205
+2084,1779,Drive (Live),211
+2085,98,Smoke (Live),280
+2086,1615,Heart,361
+2087,1147,Fire (Live),240
+2088,1611,Bloom,303
+2089,1928,Night,317
+2090,604,Ocean,170
+2091,1165,Gold (Live),373
+2092,377,Night,231
+2093,293,Run (Live),288
+2094,795,Storm (Reprise),205
+2095,465,Light (Live),313
+2096,1176,Dream,365
+2097,227,Ocean (Live),156
+2098,1209,Pulse,299
+2099,116,Glass,254
+2100,148,Edge (Live),115
+2101,1387,Edge,179
+2102,1,Fever,358
+2103,306,Bones (Live),294
+2104,28,Run,293
+2105,12,Smoke,193
+2106,225,Bloom (Live),108
+2107,282,Shadow,123
+2108,13,Sky Pt. II,132
+2109,6,Edge Pt. II,303
+2110,1490,Faith,362
+2111,1803,Home (Live),305
+2112,6,Heart,283
+2113,146,Ghost Pt. II,348
+2114,718,Static (Reprise),295
+2115,1021,Rain,324
+2116,1165,Fire (Reprise),305
+2117,712,Night,271
+2118,1276,Light (Live),346
+2119,1704,Dust (Reprise),119
+2120,978,Rain (Live),129
+2121,2,Faith Pt. II,363
+2122,139,Night (Live),194
+2123,412,Home,140
+2124,257,Fire Pt. II,182
+2125,1678,Home Pt. II,300
+2126,594,Dream (Reprise),135
+2127,84,Static,179
+2128,13,Night,178
+2129,26,Light (Reprise),311
+2130,1920,Ghost (Live),257
+2131,492,Fire (Reprise),271
+2132,73,Gold,324
+2133,177,Run (Live),230
+2134,1055,River,181
+2135,209,Edge (Live),167
+2136,173,Edge (Reprise),117
+2137,372,Bloom,240
+2138,409,Shadow,223
+2139,318,Bloom,368
+2140,1639,Dream,350
+2141,59,Night (Live),190
+2142,1391,Run,142
+2143,576,Fever (Live),188
+2144,137,Dream,309
+2145,597,Rain (Live),346
+2146,384,Wire (Live),313
+2147,1531,Edge,371
+2148,1439,Ghost,185
+2149,334,Glass Pt. II,268
+2150,1126,Ghost (Live),106
+2151,594,Fever (Live),314
+2152,412,Gold,126
+2153,112,Gold (Reprise),302
+2154,1480,Smoke,102
+2155,283,Storm,168
+2156,66,Run,273
+2157,15,Ocean,296
+2158,1,Night Pt. II,266
+2159,1757,Glass (Reprise),230
+2160,46,Gold (Live),132
+2161,11,Smoke,166
+2162,317,Ocean (Live),328
+2163,1824,Faith (Live),380
+2164,1194,River (Live),232
+2165,778,Ghost (Reprise),372
+2166,1508,Drive (Live),176
+2167,1448,Fire,112
+2168,878,Sky,372
+2169,1028,Bones (Live),223
+2170,841,Smoke Pt. II,247
+2171,1432,Sky Pt. II,357
+2172,838,Glass,240
+2173,784,Storm (Reprise),354
+2174,967,Static,320
+2175,1707,Run Pt. II,215
+2176,401,Glass (Reprise),339
+2177,1184,Home (Live),190
+2178,409,Light (Live),289
+2179,1857,Faith,127
+2180,490,Dust (Reprise),367
+2181,588,Fever (Reprise),318
+2182,1033,Smoke (Reprise),173
+2183,205,Bloom,195
+2184,1250,Fever,367
+2185,1,Ocean (Live),190
+2186,272,Night,232
+2187,1142,Light Pt. II,294
+2188,221,Gold (Live),328
+2189,2,River,158
+2190,1620,Rain Pt. II,185
+2191,1454,Faith Pt. II,232
+2192,1746,Pulse,296
+2193,311,Static (Live),166
+2194,174,Storm (Live),221
+2195,935,Heart,232
+2196,1379,Wire (Reprise),208
+2197,597,Edge,147
+2198,55,Ocean (Reprise),135
+2199,70,Night Pt. II,267
+2200,64,Dust (Reprise),270
+2201,1877,Gold,182
+2202,99,Gold (Live),208
+2203,740,Ocean (Live),284
+2204,1481,Dream,353
+2205,1010,Dream (Live),284
+2206,1812,Storm,345
+2207,1829,Smoke Pt. II,261
+2208,206,Light (Live),344
+2209,1361,Faith Pt. II,209
+2210,189,Light,156
+2211,1360,Night (Live),133
+2212,1671,Bloom,342
+2213,80,Rain,265
+2214,145,River,114
+2215,89,Run Pt. II,252
+2216,173,Run Pt. II,150
+2217,82,Ocean Pt. II,205
+2218,269,Dust,204
+2219,453,Bloom (Reprise),363
+2220,1277,Dream,324
+2221,5,Edge Pt. II,231
+2222,972,Edge,150
+2223,3,Drive,276
+2224,294,Rain (Reprise),365
+2225,549,Dream (Live),125
+2226,1149,Sky,98
+2227,34,Pulse Pt. II,358
+2228,1468,Smoke (Live),273
+2229,1585,Gold,264
+2230,347,Glass (Reprise),261
+2231,513,Edge (Live),325
+2232,157,Glass (Reprise),180
+2233,998,Fire (Reprise),356
+2234,587,Ocean Pt. II,268
+2235,357,Dust (Live),281
+2236,1241,Wire Pt. II,242
+2237,34,Rain (Live),155
+2238,1942,Run (Reprise),108
+2239,1558,Fire,116
+2240,278,Fire Pt. II,212
+2241,11,River,216
+2242,1278,Fire,257
+2243,1,Run,269
+2244,545,Fever,312
+2245,931,Glass,240
+2246,1449,Drive Pt. II,363
+2247,298,Sky (Reprise),346
+2248,1856,Fire (Reprise),208
+2249,1616,Bones (Reprise),320
+2250,828,Dust Pt. II,171
+2251,34,Dust,358
+2252,1691,Dust,242
+2253,553,Home,183
+2254,1305,Waves (Live),149
+2255,73,Dust,127
+2256,736,Fire,98
+2257,779,Heart Pt. II,125
+2258,1569,Gold,361
+2259,138,Ghost (Reprise),176
+2260,430,Home (Live),107
+2261,1177,Glass,301
+2262,885,Smoke,185
+2263,1620,Wire,340
+2264,136,Static Pt. II,280
+2265,469,Glass Pt. II,289
+2266,1776,Fire (Live),261
+2267,17,Fire (Live),327
+2268,117,Gold (Live),147
+2269,604,Gold,188
+2270,1845,Waves (Reprise),335
+2271,419,Rain,205
+2272,1240,Home (Reprise),206
+2273,1869,River (Live),109
+2274,60,Ocean,204
+2275,1555,Dust (Reprise),146
+2276,1279,Dust (Reprise),133
+2277,112,Heart Pt. II,376
+2278,1609,Fire,261
+2279,987,Heart Pt. II,220
+2280,1465,Wire (Live),371
+2281,619,Home Pt. II,252
+2282,30,Pulse (Reprise),332
+2283,96,Dust (Reprise),296
+2284,1775,Drive,265
+2285,668,Pulse Pt. II,350
+2286,66,Sky,323
+2287,386,Sky (Live),190
+2288,388,River,177
+2289,122,Shadow Pt. II,334
+2290,1659,Faith (Live),152
+2291,1003,Home (Reprise),262
+2292,1810,Fire (Live),360
+2293,45,Ghost,145
+2294,316,Fire Pt. II,122
+2295,61,Glass,117
+2296,479,Pulse (Live),333
+2297,512,Smoke (Live),319
+2298,962,Storm,285
+2299,256,Night (Live),216
+2300,312,Heart (Live),126
+2301,82,Wire,237
+2302,1703,Drive,136
+2303,1463,Bloom (Live),259
+2304,9,Dream (Reprise),178
+2305,1615,Home (Live),142
+2306,827,Light,180
+2307,1123,Faith (Live),107
+2308,80,Run Pt. II,236
+2309,75,Heart (Live),195
+2310,346,Light (Live),335
+2311,944,Run,350
+2312,1872,Run (Live),169
+2313,803,Gold,172
+2314,50,Dream,330
+2315,1133,Bones (Reprise),166
+2316,735,Shadow,140
+2317,293,Dream,148
+2318,4,Fire,111
+2319,1046,Static,365
+2320,1739,Faith (Reprise),196
+2321,3,Sky,193
+2322,228,Bones (Reprise),369
+2323,415,Light,249
+2324,22,Faith (Live),239
+2325,17,Rain,106
+2326,934,Wire (Live),363
+2327,1479,Fire Pt. II,262
+2328,712,Fire,287
+2329,1412,Fire,194
+2330,1979,Waves Pt. II,274
+2331,1411,Dust (Reprise),128
+2332,1298,Wire,204
+2333,711,Waves (Live),160
+2334,494,Faith (Live),103
+2335,105,Faith,327
+2336,152,Dream,312
+2337,214,Storm (Live),282
+2338,1164,Gold Pt. II,161
+2339,135,Home,133
+2340,2,Dust,341
+2341,31,Shadow (Reprise),177
+2342,622,Fever,237
+2343,718,Shadow,126
+2344,372,Static,106
+2345,34,Bones,239
+2346,235,Smoke,228
+2347,1371,Edge,98
+2348,3,Ghost Pt. II,125
+2349,760,Dream,302
+2350,1672,Fever (Live),326
+2351,1596,Storm (Reprise),252
+2352,276,Sky,273
+2353,362,Storm Pt. II,183
+2354,460,Ghost Pt. II,149
+2355,427,Fire Pt. II,96
+2356,616,Dream,155
+2357,31,Wire (Live),201
+2358,614,Light (Reprise),146
+2359,153,Static (Reprise),141
+2360,360,Fever,116
+2361,535,Glass,282
+2362,44,Static,110
+2363,1899,Edge,126
+2364,77,Static,116
+2365,21,Bones (Reprise),122
+2366,221,Static,119
+2367,261,Bloom Pt. II,366
+2368,181,Pulse (Reprise),300
+2369,992,Rain,107
+2370,379,Light (Live),273
+2371,915,Glass (Live),323
+2372,711,Bones (Reprise),349
+2373,30,Light,97
+2374,2000,Ocean,197
+2375,50,Sky (Reprise),320
+2376,1583,Pulse (Reprise),318
+2377,13,Bloom,127
+2378,1381,Smoke,338
+2379,7,Light,231
+2380,363,Gold (Reprise),254
+2381,2,Ocean (Live),129
+2382,6,Wire,343
+2383,31,Night (Reprise),224
+2384,1123,Shadow,229
+2385,592,River,377
+2386,1147,Run (Live),233
+2387,199,River,128
+2388,4,Ocean,351
+2389,178,Shadow (Live),349
+2390,561,Gold (Live),347
+2391,840,Heart,196
+2392,386,Static (Live),156
+2393,293,Bloom (Reprise),379
+2394,21,Dust Pt. II,290
+2395,94,Dream,241
+2396,461,Shadow (Reprise),231
+2397,1381,Ghost,260
+2398,89,Bones,358
+2399,709,Night (Live),153
+2400,1303,Sky (Reprise),129
+2401,55,Waves Pt. II,315
+2402,2,Edge,334
+2403,425,Shadow (Live),371
+2404,23,Edge,305
+2405,874,Shadow,109
+2406,19,Heart Pt. II,374
+2407,111,Wire,357
+2408,1567,Sky (Live),324
+2409,14,Fire,322
+2410,508,Light (Live),243
+2411,2,Night (Live),131
+2412,1600,Glass (Reprise),250
+2413,52,Glass,156
+2414,545,Static Pt. II,214
+2415,1892,River (Reprise),286
+2416,582,Static,126
+2417,135,Wire,118
+2418,206,Bones (Reprise),142
+2419,1419,Bloom,289
+2420,180,River,301
+2421,1746,Run,356
+2422,147,Fever (Live),179
+2423,627,Sky (Reprise),353
+2424,1055,Fire (Reprise),295
+2425,884,River (Reprise),120
+2426,694,Pulse,212
+2427,134,Waves,140
+2428,359,Wire (Live),276
+2429,489,Bones,377
+2430,63,Heart,240
+2431,624,Night (Live),265
+2432,251,Dust (Reprise),330
+2433,67,River (Reprise),118
+2434,986,Sky (Reprise),239
+2435,284,Bloom (Live),374
+2436,1751,Ghost Pt. II,314
+2437,411,Light Pt. II,254
+2438,395,Fire,173
+2439,21,Glass Pt. II,167
+2440,673,Rain Pt. II,219
+2441,152,Bloom (Reprise),374
+2442,506,Fire,208
+2443,321,Pulse (Live),351
+2444,4,Ghost (Live),318
+2445,313,Fire Pt. II,172
+2446,397,Faith (Live),129
+2447,777,Bones,127
+2448,11,Run Pt. II,152
+2449,256,River,178
+2450,1022,Bloom,150
+2451,452,Ghost,303
+2452,70,Light Pt. II,222
+2453,207,Shadow Pt. II,356
+2454,222,Dream (Reprise),106
+2455,1644,Rain Pt. II,237
+2456,492,Faith Pt. II,229
+2457,19,Dream (Live),257
+2458,1525,Heart,243
+2459,1241,Pulse,308
+2460,442,Gold,342
+2461,1194,Dust,159
+2462,707,Waves Pt. II,374
+2463,598,Heart,96
+2464,427,Edge (Reprise),377
+2465,148,Fire,321
+2466,535,Pulse (Reprise),148
+2467,1411,Wire,189
+2468,1795,Gold (Reprise),374
+2469,880,Bones (Live),222
+2470,314,Waves (Live),376
+2471,1731,Static Pt. II,290
+2472,949,River Pt. II,141
+2473,693,Ocean Pt. II,255
+2474,25,Wire,164
+2475,924,Dust (Live),124
+2476,1979,Edge (Reprise),221
+2477,1582,Waves (Reprise),117
+2478,10,Storm,135
+2479,104,Bones,370
+2480,1305,Faith (Live),201
+2481,124,Bones Pt. II,159
+2482,672,Dream (Live),262
+2483,7,Storm (Live),343
+2484,2,Light,249
+2485,179,Wire,223
+2486,173,Rain,287
+2487,1235,Gold Pt. II,380
+2488,373,Sky (Reprise),305
+2489,1246,Shadow Pt. II,229
+2490,1346,Rain,254
+2491,1498,Ocean (Reprise),345
+2492,232,Faith (Reprise),109
+2493,1225,River (Reprise),252
+2494,1862,Faith Pt. II,193
+2495,1297,Wire (Live),109
+2496,118,Bones,284
+2497,1535,Pulse (Reprise),161
+2498,1188,Edge,267
+2499,6,Waves Pt. II,298
+2500,729,Heart Pt. II,272
+2501,1,Ghost,312
+2502,29,Rain,172
+2503,1856,Drive,326
+2504,964,Bones (Reprise),337
+2505,37,Drive (Reprise),256
+2506,305,Sky,148
+2507,158,Run,146
+2508,1659,Run Pt. II,352
+2509,570,Bloom Pt. II,359
+2510,1974,Heart (Reprise),98
+2511,1,Faith (Live),337
+2512,1929,River (Live),341
+2513,1967,Waves (Reprise),160
+2514,60,Home,278
+2515,1734,Static,234
+2516,1977,Static,304
+2517,1455,Wire Pt. II,312
+2518,1068,Run,179
+2519,560,Shadow,212
+2520,235,Dust (Reprise),315
+2521,1065,Storm (Live),367
+2522,615,Shadow (Reprise),181
+2523,1798,Storm Pt. II,184
+2524,31,Drive,380
+2525,507,Waves,224
+2526,5,Storm Pt. II,314
+2527,853,Pulse Pt. II,241
+2528,230,Heart (Reprise),169
+2529,1430,Edge,134
+2530,1785,Dream,173
+2531,163,Waves (Reprise),370
+2532,931,Sky (Reprise),138
+2533,1625,Static (Reprise),298
+2534,118,Faith,245
+2535,479,Heart,110
+2536,581,Home (Live),181
+2537,1612,Bloom,276
+2538,859,Waves,126
+2539,737,Wire,293
+2540,130,Ghost,194
+2541,742,Shadow (Reprise),212
+2542,507,Ocean (Live),169
+2543,1598,Pulse (Live),264
+2544,1553,Edge,101
+2545,530,Shadow,297
+2546,511,Static (Reprise),358
+2547,239,Run (Reprise),183
+2548,130,Pulse Pt. II,279
+2549,366,Pulse Pt. II,367
+2550,1546,Home (Live),128
+2551,768,Fever (Live),325
+2552,23,Waves (Live),259
+2553,31,Ghost (Live),369
+2554,526,Static (Live),225
+2555,1082,Edge (Live),312
+2556,530,River (Live),174
+2557,8,Faith (Live),256
+2558,989,Fever (Live),340
+2559,1411,Dream Pt. II,165
+2560,109,Pulse (Reprise),140
+2561,585,Edge (Live),290
+2562,62,Waves Pt. II,162
+2563,842,Home (Live),325
+2564,111,Rain (Live),147
+2565,1942,Fire,376
+2566,308,Fever,175
+2567,1935,River,359
+2568,1709,Edge (Live),380
+2569,43,Home,117
+2570,1,Bloom,212
+2571,1,Rain,362
+2572,377,Gold (Reprise),153
+2573,516,Shadow,380
+2574,1023,Wire (Reprise),157
+2575,14,Light (Live),246
+2576,295,Home Pt. II,142
+2577,1683,Drive,215
+2578,1725,Glass Pt. II,219
+2579,696,Heart,119
+2580,153,Wire (Reprise),376
+2581,77,Heart,253
+2582,201,Bones (Live),145
+2583,79,Shadow,103
+2584,1679,Static (Reprise),96
+2585,1781,Storm Pt. II,289
+2586,220,Static,118
+2587,1892,Bones (Reprise),294
+2588,17,Bones Pt. II,101
+2589,1679,Heart (Reprise),248
+2590,1006,Edge,210
+2591,1305,Drive,372
+2592,319,Ocean,232
+2593,441,Faith (Live),362
+2594,270,Sky,194
+2595,602,Bones (Reprise),245
+2596,286,Glass,302
+2597,737,Rain (Reprise),102
+2598,584,Smoke,380
+2599,1612,Glass (Live),155
+2600,1981,Fever (Live),343
+2601,11,Wire (Live),110
+2602,368,Storm (Live),280
+2603,649,Static,288
+2604,113,Light (Live),106
+2605,373,Run,278
+2606,667,Static (Live),190
+2607,184,Gold,135
+2608,1159,Glass,283
+2609,1230,Fire,279
+2610,198,Ocean (Live),155
+2611,418,Static (Reprise),141
+2612,477,Night,292
+2613,1230,Sky,144
+2614,42,Glass (Live),142
+2615,325,Sky (Live),165
+2616,63,Bones Pt. II,167
+2617,224,Sky (Reprise),133
+2618,1316,Static,230
+2619,142,Dust Pt. II,162
+2620,241,Dream (Live),245
+2621,1390,Storm (Reprise),118
+2622,1216,Ocean (Reprise),159
+2623,41,Light (Live),282
+2624,1010,Fever,104
+2625,9,Dust,299
+2626,337,Ghost Pt. II,122
+2627,90,Static,164
+2628,1968,Pulse (Reprise),352
+2629,747,Rain (Live),238
+2630,16,Light,361
+2631,67,Heart (Live),229
+2632,116,Waves (Reprise),164
+2633,304,Bones,372
+2634,1,Wire Pt. II,128
+2635,1779,Shadow Pt. II,125
+2636,660,Run,95
+2637,1425,Sky,150
+2638,199,Bloom,313
+2639,1107,Run,211
+2640,6,Bloom (Reprise),164
+2641,3,Home,131
+2642,705,Wire (Reprise),102
+2643,132,Light (Reprise),139
+2644,1234,Smoke (Live),262
+2645,104,Waves Pt. II,167
+2646,545,Wire (Live),306
+2647,657,River (Live),306
+2648,709,Storm,237
+2649,342,Fever,140
+2650,1714,Sky (Live),337
+2651,1316,Home Pt. II,137
+2652,3,Home,265
+2653,248,Shadow,301
+2654,10,Ghost,246
+2655,384,Home Pt. II,363
+2656,228,Faith,172
+2657,8,Bones (Live),234
+2658,4,Glass (Reprise),314
+2659,693,Static,207
+2660,1588,Waves Pt. II,372
+2661,599,Smoke,185
+2662,293,Ocean,247
+2663,584,Gold,264
+2664,397,Ocean,322
+2665,310,Pulse,324
+2666,249,Sky Pt. II,281
+2667,85,Gold,188
+2668,706,Dust,371
+2669,23,Ocean Pt. II,347
+2670,1068,Heart Pt. II,147
+2671,1809,Ghost,146
+2672,1773,Static (Live),143
+2673,41,Sky,246
+2674,931,Waves (Reprise),122
+2675,57,Night,107
+2676,276,Gold (Live),214
+2677,977,Ocean Pt. II,137
+2678,1993,Night,137
+2679,67,Night,255
+2680,256,Wire (Live),125
+2681,1479,Light,120
+2682,25,Run Pt. II,204
+2683,1644,Edge,272
+2684,135,Wire (Live),268
+2685,160,Shadow (Reprise),347
+2686,992,Dream (Reprise),161
+2687,607,Static (Live),276
+2688,909,Waves (Live),109
+2689,5,Ghost,296
+2690,94,Drive (Live),250
+2691,83,Faith,155
+2692,243,Light Pt. II,111
+2693,5,Home (Reprise),240
+2694,590,Run,143
+2695,1551,Ghost Pt. II,184
+2696,240,Glass Pt. II,219
+2697,232,Storm (Live),118
+2698,10,Storm (Reprise),125
+2699,649,Bones (Reprise),101
+2700,317,Heart,314
+2701,7,Bloom (Live),374
+2702,457,Gold (Reprise),117
+2703,1985,Faith,351
+2704,1028,Pulse,206
+2705,651,Night,242
+2706,977,Drive (Live),286
+2707,1,Edge,296
+2708,285,Fever (Reprise),175
+2709,1,Ocean Pt. II,177
+2710,1373,Heart Pt. II,132
+2711,1942,Fever,255
+2712,1616,Pulse,189
+2713,423,Drive,225
+2714,8,Rain (Live),190
+2715,987,Night (Live),171
+2716,190,Ghost,143
+2717,1088,Run,111
+2718,828,River,310
+2719,254,Bloom,97
+2720,618,Heart (Live),306
+2721,119,Smoke Pt. II,172
+2722,295,Dream,322
+2723,760,Ghost,98
+2724,1835,Drive Pt. II,328
+2725,620,Ocean (Live),373
+2726,1470,Static Pt. II,190
+2727,705,Run,311
+2728,313,Drive,213
+2729,352,Bloom,186
+2730,1566,Wire,167
+2731,251,Static Pt. II,190
+2732,427,Run Pt. II,332
+2733,32,Light (Live),322
+2734,1284,Dream,177
+2735,1,Ghost (Live),191
+2736,20,Bones,182
+2737,1645,Run Pt. II,363
+2738,546,Wire,345
+2739,943,Dust,143
+2740,1195,Bones,352
+2741,574,Bones,265
+2742,14,Glass (Live),255
+2743,953,River (Reprise),335
+2744,292,Rain,359
+2745,1127,Shadow,268
+2746,573,Ghost (Reprise),205
+2747,1918,Run (Live),174
+2748,461,Smoke (Live),183
+2749,153,Wire (Live),254
+2750,865,Edge,358
+2751,1044,Fire,339
+2752,6,Rain,377
+2753,174,Home (Live),160
+2754,37,Heart,174
+2755,16,Shadow Pt. II,237
+2756,858,Fever Pt. II,162
+2757,1119,Dust (Live),128
+2758,667,Bones Pt. II,195
+2759,907,Waves,101
+2760,805,Fire,120
+2761,96,Pulse,162
+2762,497,Fire (Reprise),160
+2763,119,Waves,194
+2764,507,Shadow,308
+2765,332,Ocean,297
+2766,931,Home,124
+2767,107,Storm (Live),320
+2768,254,Static (Reprise),144
+2769,101,Sky (Live),131
+2770,850,Night,140
+2771,442,Bones,288
+2772,4,Edge (Live),176
+2773,96,River (Live),109
+2774,1419,Pulse,372
+2775,9,Bloom Pt. II,293
+2776,46,Gold,136
+2777,1764,Wire,309
+2778,503,Fever,282
+2779,1566,Gold (Live),308
+2780,425,Bloom (Reprise),115
+2781,982,Gold,173
+2782,525,Run (Live),296
+2783,8,Storm Pt. II,241
+2784,181,Faith Pt. II,113
+2785,307,Static (Reprise),195
+2786,732,Night Pt. II,191
+2787,645,Waves,271
+2788,838,Light Pt. II,287
+2789,73,Rain (Reprise),181
+2790,377,Gold,155
+2791,1877,Run Pt. II,225
+2792,886,Home (Reprise),270
+2793,968,Heart (Live),231
+2794,21,Night,358
+2795,810,Edge (Live),115
+2796,1802,Glass (Reprise),145
+2797,1731,Dust (Live),170
+2798,1050,Heart,138
+2799,652,Night (Live),289
+2800,81,Pulse,268
+2801,1575,Wire,239
+2802,1581,Static,124
+2803,112,Storm (Live),220
+2804,1803,Pulse,112
+2805,13,Wire,282
+2806,500,Edge (Live),109
+2807,274,Storm Pt. II,334
+2808,1679,Faith (Reprise),232
+2809,1268,Fever Pt. II,300
+2810,1042,River Pt. II,266
+2811,1871,Home Pt. II,318
+2812,446,Storm (Live),233
+2813,1735,Gold (Reprise),352
+2814,372,Gold,238
+2815,63,Fire,241
+2816,574,Storm,99
+2817,1713,River Pt. II,251
+2818,1328,Smoke,189
+2819,711,Faith (Reprise),260
+2820,663,Wire Pt. II,298
+2821,67,Drive (Reprise),217
+2822,1515,Light (Reprise),236
+2823,271,Fire,155
+2824,297,Pulse,241
+2825,847,Shadow Pt. II,195
+2826,1771,Ghost,154
+2827,1571,Drive Pt. II,204
+2828,411,Waves,306
+2829,103,Ghost (Reprise),104
+2830,834,Light (Live),157
+2831,1352,Fever (Live),180
+2832,13,Fire,376
+2833,1679,Static,380
+2834,49,Pulse Pt. II,280
+2835,1093,Bloom Pt. II,185
+2836,1273,Bones (Live),227
+2837,5,Pulse (Reprise),349
+2838,1513,Home,107
+2839,338,Waves (Live),269
+2840,100,Dust,322
+2841,35,Static (Reprise),315
+2842,331,Gold Pt. II,194
+2843,25,Static,126
+2844,1712,Heart,277
+2845,1325,Bloom,369
+2846,1721,Run,283
+2847,867,Ocean (Live),118
+2848,1696,Shadow,342
+2849,1065,Edge,128
+2850,205,Drive,194
+2851,2,Dream (Reprise),249
+2852,959,Ghost (Live),158
+2853,1165,Faith,365
+2854,489,Wire,179
+2855,30,Shadow,288
+2856,247,Sky Pt. II,173
+2857,62,Smoke (Reprise),108
+2858,663,Sky,343
+2859,237,Wire,286
+2860,1369,Sky Pt. II,204
+2861,58,Ghost,321
+2862,73,Ghost (Live),362
+2863,61,Sky (Live),242
+2864,956,Storm (Reprise),208
+2865,102,Wire Pt. II,211
+2866,16,Bones (Reprise),274
+2867,316,Shadow (Reprise),120
+2868,5,Glass (Reprise),190
+2869,496,Gold (Live),156
+2870,1303,Faith (Live),197
+2871,20,Gold,346
+2872,315,Dream,276
+2873,99,Heart (Live),380
+2874,800,Night (Live),188
+2875,1858,Waves,347
+2876,1705,Night (Reprise),229
+2877,1215,Glass Pt. II,339
+2878,392,Home Pt. II,229
+2879,89,Fire,205
+2880,41,Waves,177
+2881,1,Waves (Live),149
+2882,171,Faith (Live),173
+2883,1962,Storm (Live),173
+2884,64,Waves,276
+2885,285,Gold,267
+2886,861,Home Pt. II,294
+2887,1495,Ghost (Reprise),220
+2888,566,Run,234
+2889,153,Gold (Reprise),215
+2890,896,Light (Reprise),212
+2891,1805,Edge (Live),157
+2892,210,Heart (Live),101
+2893,97,Night,292
+2894,875,Rain (Reprise),355
+2895,882,Wire Pt. II,212
+2896,863,River (Reprise),292
+2897,1068,Run Pt. II,338
+2898,203,Shadow Pt. II,132
+2899,1756,Wire,129
+2900,367,Storm,232
+2901,642,Run,270
+2902,148,Ocean (Reprise),141
+2903,702,River (Reprise),203
+2904,407,River Pt. II,349
+2905,8,Storm,95
+2906,1,Wire,181
+2907,889,Bones,131
+2908,19,Sky (Reprise),140
+2909,11,Fire Pt. II,198
+2910,1131,River,315
+2911,429,Sky (Reprise),327
+2912,642,Gold,362
+2913,12,Fever,313
+2914,108,Fever (Reprise),189
+2915,851,Fire (Reprise),109
+2916,968,Static Pt. II,366
+2917,452,Glass (Live),373
+2918,113,Bones Pt. II,201
+2919,1621,Heart (Live),253
+2920,727,Home,290
+2921,71,Ocean Pt. II,357
+2922,812,Night (Live),188
+2923,42,Ghost,176
+2924,10,Dream (Live),107
+2925,473,Faith Pt. II,288
+2926,635,Pulse Pt. II,328
+2927,461,Wire Pt. II,120
+2928,355,Light,332
+2929,192,Gold Pt. II,317
+2930,178,Fever (Reprise),324
+2931,1706,River (Reprise),140
+2932,298,Bones,272
+2933,133,Bones,264
+2934,331,Shadow,275
+2935,443,Ocean,114
+2936,1902,River (Reprise),313
+2937,1855,Sky,320
+2938,1559,Run,278
+2939,969,Fire (Live),209
+2940,5,Ocean,284
+2941,1034,River (Reprise),186
+2942,25,Storm Pt. II,365
+2943,343,Rain (Reprise),200
+2944,111,Bones Pt. II,135
+2945,755,Edge Pt. II,363
+2946,1413,Sky (Live),266
+2947,244,Sky (Reprise),239
+2948,124,Bones (Reprise),264
+2949,1531,Faith Pt. II,244
+2950,189,Dust,226
+2951,1254,Wire,251
+2952,313,Sky,220
+2953,118,Faith (Live),227
+2954,407,Pulse (Live),210
+2955,1539,River Pt. II,230
+2956,1153,Light (Live),182
+2957,5,Fire,263
+2958,33,Smoke (Reprise),339
+2959,1954,Dust,367
+2960,679,Heart (Live),233
+2961,50,Dream,99
+2962,398,Faith (Live),126
+2963,27,Waves,340
+2964,459,Faith,249
+2965,242,Edge (Live),241
+2966,275,Heart (Reprise),336
+2967,35,Wire (Live),159
+2968,1,Shadow,249
+2969,375,Pulse (Live),250
+2970,45,Gold,209
+2971,1355,River,167
+2972,23,Dust Pt. II,153
+2973,223,Home (Reprise),296
+2974,560,Edge Pt. II,295
+2975,679,Home Pt. II,336
+2976,1767,Light (Live),135
+2977,96,River (Live),130
+2978,611,Pulse Pt. II,191
+2979,315,Pulse Pt. II,208
+2980,100,Run,372
+2981,5,Glass Pt. II,199
+2982,73,Drive,303
+2983,3,Rain,222
+2984,419,Home Pt. II,188
+2985,87,Pulse (Reprise),150
+2986,108,Light Pt. II,325
+2987,346,Waves (Live),297
+2988,1382,Wire (Live),111
+2989,1011,Glass Pt. II,167
+2990,291,River Pt. II,120
+2991,837,Fire,344
+2992,9,Static Pt. II,229
+2993,183,Home,258
+2994,105,Shadow,282
+2995,53,Shadow,238
+2996,229,Bones (Reprise),324
+2997,1066,Faith Pt. II,176
+2998,36,Home,173
+2999,1,Sky,103
+3000,323,Fire Pt. II,150
+3001,1542,Home,212
+3002,78,Light,304
+3003,10,Static (Reprise),157
+3004,1228,Night (Reprise),281
+3005,383,Bloom,313
+3006,744,Fire (Reprise),272
+3007,125,Faith Pt. II,124
+3008,824,Rain Pt. II,202
+3009,1774,Shadow,183
+3010,619,Ghost (Live),227
+3011,59,Bloom (Reprise),109
+3012,1028,Home Pt. II,162
+3013,584,Shadow,329
+3014,1311,Run (Live),103
+3015,1031,Run (Reprise),178
+3016,172,Night,286
+3017,1327,Shadow (Reprise),306
+3018,873,Bloom Pt. II,374
+3019,1384,Static,338
+3020,207,Heart (Reprise),228
+3021,775,Bones,188
+3022,299,Pulse,372
+3023,1523,Ghost (Live),320
+3024,792,Fire (Reprise),268
+3025,65,Smoke,257
+3026,1289,Sky,270
+3027,1150,Gold (Reprise),239
+3028,1674,Waves Pt. II,170
+3029,125,Ghost (Reprise),191
+3030,1185,Static (Live),134
+3031,20,Wire,138
+3032,29,Run,329
+3033,112,Smoke,272
+3034,346,Waves (Live),120
+3035,413,Night,120
+3036,170,Edge (Reprise),113
+3037,716,Wire,275
+3038,1889,Dream (Live),223
+3039,64,Waves Pt. II,257
+3040,489,Dust,183
+3041,1640,Rain,293
+3042,125,Dust Pt. II,380
+3043,54,Static,279
+3044,45,Edge Pt. II,152
+3045,285,Gold,259
+3046,699,Night Pt. II,290
+3047,1652,Edge,95
+3048,1334,Waves (Live),198
+3049,183,Drive Pt. II,104
+3050,1414,Drive (Live),350
+3051,674,Smoke (Live),264
+3052,432,Light Pt. II,180
+3053,754,Light Pt. II,288
+3054,937,Faith (Live),131
+3055,72,Sky Pt. II,324
+3056,779,Fever Pt. II,188
+3057,806,Gold (Reprise),202
+3058,1099,Rain (Live),307
+3059,69,Ghost Pt. II,349
+3060,1264,Fever Pt. II,176
+3061,48,Storm (Live),309
+3062,245,Run (Reprise),137
+3063,36,Fire (Live),283
+3064,46,River,241
+3065,209,Dream,305
+3066,46,Home,257
+3067,324,Ocean (Live),318
+3068,894,Ghost (Reprise),173
+3069,60,Heart (Reprise),246
+3070,4,Night,288
+3071,880,Run Pt. II,358
+3072,231,Light (Live),194
+3073,100,Home,370
+3074,4,Faith,368
+3075,993,Edge,175
+3076,63,Run,172
+3077,1224,Dream,285
+3078,523,Dust Pt. II,152
+3079,580,Waves Pt. II,317
+3080,575,Glass (Reprise),300
+3081,22,Drive,151
+3082,138,Smoke Pt. II,370
+3083,192,Shadow (Reprise),251
+3084,1402,Faith,95
+3085,64,Shadow (Reprise),352
+3086,815,Fever (Reprise),340
+3087,543,Ghost Pt. II,293
+3088,159,Heart (Reprise),299
+3089,1202,Dust Pt. II,155
+3090,1049,Sky (Reprise),206
+3091,25,Drive,167
+3092,1308,Waves (Reprise),186
+3093,67,Run,251
+3094,5,Waves,178
+3095,566,Sky Pt. II,152
+3096,1759,Drive (Reprise),152
+3097,1489,Run (Reprise),323
+3098,692,Fire (Reprise),237
+3099,19,River (Live),177
+3100,25,Smoke,376
+3101,97,Light,316
+3102,1,Bones (Reprise),181
+3103,8,Waves,273
+3104,582,Home,194
+3105,72,Glass (Reprise),144
+3106,799,Light Pt. II,262
+3107,146,Wire,366
+3108,1008,Ghost (Live),276
+3109,1711,Glass,182
+3110,1178,Night (Live),126
+3111,317,Shadow (Reprise),316
+3112,1144,Rain (Reprise),219
+3113,63,Edge,379
+3114,743,Home (Live),292
+3115,93,Night,342
+3116,512,Bones,153
+3117,1668,Heart (Live),301
+3118,414,Rain (Reprise),221
+3119,186,Bones (Live),150
+3120,73,Light,353
+3121,81,Wire,210
+3122,47,Waves (Live),371
+3123,1069,Edge (Live),209
+3124,426,Storm,127
+3125,212,Smoke (Reprise),105
+3126,487,Gold (Reprise),143
+3127,357,Heart,284
+3128,56,Bloom (Live),370
+3129,1467,Smoke,231
+3130,772,Ghost,334
+3131,1830,Sky (Reprise),154
+3132,966,Static (Live),275
+3133,672,River (Reprise),368
+3134,586,Heart,248
+3135,64,Storm (Reprise),103
+3136,985,Waves,287
+3137,571,Storm (Reprise),182
+3138,661,Sky Pt. II,143
+3139,402,Fire Pt. II,252
+3140,704,Sky (Live),178
+3141,100,Ocean Pt. II,234
+3142,790,Night (Reprise),99
+3143,1090,Faith (Reprise),164
+3144,2,River (Live),232
+3145,41,Heart (Reprise),305
+3146,1955,Bones (Live),250
+3147,660,Run (Reprise),297
+3148,633,Fever,378
+3149,419,Wire (Live),349
+3150,248,Pulse (Live),240
+3151,12,Gold Pt. II,355
+3152,1287,Home (Live),249
+3153,427,Dream (Reprise),242
+3154,539,Bloom (Reprise),270
+3155,1075,Home (Reprise),369
+3156,23,Wire (Live),289
+3157,570,Drive (Live),230
+3158,1,Drive Pt. II,180
+3159,1300,Night (Live),100
+3160,28,Ocean,111
+3161,39,Rain (Reprise),329
+3162,321,Shadow (Reprise),378
+3163,1,Sky,373
+3164,572,Rain Pt. II,224
+3165,22,Storm (Live),208
+3166,1540,Light (Live),379
+3167,218,Home,251
+3168,608,Night (Live),337
+3169,613,Pulse,307
+3170,1,Edge,323
+3171,1676,Wire Pt. II,119
+3172,5,Light,271
+3173,1155,Dust (Reprise),301
+3174,1580,Dream (Live),277
+3175,1,Heart,278
+3176,19,Gold Pt. II,228
+3177,74,Faith (Live),319
+3178,374,Glass Pt. II,121
+3179,1671,Smoke (Reprise),104
+3180,564,Heart,177
+3181,2,Bones,199
+3182,1580,Bones Pt. II,157
+3183,148,Shadow,246
+3184,35,Drive Pt. II,117
+3185,151,Gold (Reprise),270
+3186,1629,Bones (Live),300
+3187,55,Bloom Pt. II,114
+3188,1240,Gold,159
+3189,1657,Dream Pt. II,318
+3190,38,Edge (Reprise),312
+3191,68,Faith,187
+3192,1,Dream (Live),215
+3193,387,Home Pt. II,110
+3194,189,Pulse (Reprise),294
+3195,167,Drive (Live),261
+3196,100,Storm (Live),318
+3197,19,Ocean,213
+3198,196,Glass,345
+3199,1880,Bloom,242
+3200,96,Ocean Pt. II,180
+3201,7,Waves (Live),222
+3202,868,Gold,141
+3203,1728,Edge,336
+3204,803,Ghost,332
+3205,363,Fever,233
+3206,1071,Glass (Live),272
+3207,1015,Glass Pt. II,259
+3208,59,Glass Pt. II,251
+3209,40,Rain Pt. II,255
+3210,27,Dream (Reprise),352
+3211,272,Ocean (Reprise),138
+3212,6,Static,121
+3213,264,Smoke,142
+3214,413,Pulse (Reprise),232
+3215,1170,Fever,204
+3216,178,Storm,365
+3217,26,Dust Pt. II,331
+3218,675,Dream Pt. II,330
+3219,168,Home Pt. II,199
+3220,108,Shadow Pt. II,356
+3221,99,Glass,158
+3222,355,Smoke,130
+3223,115,Waves,361
+3224,365,Sky,114
+3225,513,Smoke (Reprise),184
+3226,10,Wire (Live),184
+3227,452,Fever (Live),99
+3228,379,Drive (Live),256
+3229,197,Night,157
+3230,334,Static Pt. II,203
+3231,466,Ocean,357
+3232,525,Shadow,149
+3233,940,Storm (Reprise),191
+3234,1512,Drive Pt. II,349
+3235,392,Run (Reprise),288
+3236,1310,Rain (Live),128
+3237,89,Drive,297
+3238,732,Fire (Live),226
+3239,138,Gold (Reprise),269
+3240,691,Shadow (Live),109
+3241,26,Waves,367
+3242,232,Sky (Live),211
+3243,565,River,214
+3244,54,Bloom Pt. II,138
+3245,336,Glass (Live),362
+3246,58,Drive Pt. II,245
+3247,1084,Gold Pt. II,358
+3248,178,Faith (Live),329
+3249,384,River Pt. II,284
+3250,216,Bloom (Reprise),273
+3251,32,Faith (Live),360
+3252,1420,Dust,121
+3253,11,Rain,331
+3254,743,Dust (Live),132
+3255,180,Bloom,371
+3256,1647,Home (Live),326
+3257,1,Run (Reprise),263
+3258,560,Faith (Live),229
+3259,1248,Ocean,200
+3260,1157,Bones (Reprise),176
+3261,1929,Smoke (Reprise),148
+3262,1055,Run,110
+3263,506,Home (Live),317
+3264,27,Edge (Live),136
+3265,744,River,346
+3266,13,Bloom (Live),267
+3267,1576,River,106
+3268,863,Dust (Live),180
+3269,397,Bloom,119
+3270,44,Storm Pt. II,312
+3271,87,Bones (Live),286
+3272,1109,Run Pt. II,370
+3273,1139,Faith,332
+3274,1183,Dust,258
+3275,907,Home,105
+3276,30,Dust,218
+3277,13,Wire (Live),222
+3278,32,Edge (Live),337
+3279,836,Drive,256
+3280,119,Storm,313
+3281,7,Shadow (Live),366
+3282,1273,Ocean (Live),352
+3283,4,Waves,262
+3284,180,Shadow,331
+3285,10,Home (Reprise),270
+3286,493,Waves (Live),289
+3287,40,Faith (Reprise),320
+3288,953,Run,355
+3289,322,Dust (Live),220
+3290,118,Home Pt. II,125
+3291,786,Waves,373
+3292,17,Ocean (Reprise),244
+3293,15,Static,266
+3294,1347,Edge (Reprise),217
+3295,646,River (Reprise),277
+3296,21,Storm,243
+3297,1830,Ghost (Reprise),116
+3298,1406,Night,217
+3299,67,Fever (Reprise),109
+3300,594,Edge,310
+3301,336,Faith (Reprise),270
+3302,63,Ghost Pt. II,137
+3303,132,Gold Pt. II,306
+3304,1596,Run,331
+3305,225,Ocean,248
+3306,4,Bones Pt. II,286
+3307,72,Dream,374
+3308,482,Light,204
+3309,41,Light Pt. II,309
+3310,37,Home (Reprise),355
+3311,139,Edge,227
+3312,411,Night Pt. II,365
+3313,106,Faith (Live),257
+3314,1718,Wire,305
+3315,351,River,300
+3316,786,Pulse (Live),96
+3317,60,River,369
+3318,1762,Faith Pt. II,355
+3319,1518,Static Pt. II,274
+3320,1382,Dream,263
+3321,37,Glass (Reprise),346
+3322,142,Dream (Reprise),195
+3323,1300,Light (Reprise),156
+3324,1148,Wire,233
+3325,83,Faith,201
+3326,1156,River (Live),128
+3327,85,Smoke (Reprise),335
+3328,1851,Static Pt. II,208
+3329,92,Dust,240
+3330,405,Faith (Reprise),223
+3331,1030,Dream,101
+3332,1776,Sky,273
+3333,1365,Home (Live),309
+3334,594,Light,297
+3335,140,Fire Pt. II,180
+3336,10,Shadow Pt. II,182
+3337,1601,Edge,112
+3338,406,Dust Pt. II,163
+3339,1150,Light Pt. II,128
+3340,1001,Light,348
+3341,1408,Waves (Live),234
+3342,93,Dream (Live),233
+3343,1412,Storm,133
+3344,467,Shadow (Live),253
+3345,42,Dream,236
+3346,2,Glass (Reprise),380
+3347,1109,Fever,225
+3348,332,Edge (Live),188
+3349,13,Rain Pt. II,348
+3350,1260,Bloom Pt. II,189
+3351,141,Drive,204
+3352,20,Rain (Reprise),368
+3353,6,Bloom (Live),193
+3354,554,Drive (Reprise),145
+3355,93,Waves (Reprise),338
+3356,597,Light,324
+3357,7,Waves,172
+3358,3,Faith,266
+3359,306,Faith,307
+3360,10,Dust,279
+3361,1838,Home (Reprise),110
+3362,433,Light Pt. II,255
+3363,19,Light,219
+3364,1826,Fire Pt. II,101
+3365,94,Light (Reprise),331
+3366,1133,Run,112
+3367,59,Heart (Reprise),142
+3368,585,Dream,289
+3369,1105,River,336
+3370,492,Run (Reprise),190
+3371,1294,Dream,224
+3372,1106,Ocean Pt. II,152
+3373,649,Fever,375
+3374,450,Wire,98
+3375,188,Static Pt. II,303
+3376,1362,Shadow,249
+3377,68,Drive,168
+3378,1,Run (Reprise),270
+3379,1662,Rain,233
+3380,41,Faith,103
+3381,187,River Pt. II,323
+3382,1561,Wire (Reprise),287
+3383,87,Sky,188
+3384,200,Bones Pt. II,210
+3385,335,Fire (Reprise),333
+3386,1038,Sky Pt. II,107
+3387,147,Night,271
+3388,683,Bloom Pt. II,274
+3389,3,Dream (Reprise),149
+3390,891,Dream (Live),258
+3391,1701,Glass (Live),141
+3392,585,Rain (Reprise),302
+3393,1074,Faith Pt. II,369
+3394,459,Bones Pt. II,314
+3395,910,Wire (Live),159
+3396,288,Home (Reprise),125
+3397,553,Light (Live),254
+3398,2,Static Pt. II,213
+3399,1907,Static (Live),151
+3400,482,River,161
+3401,181,Run (Reprise),120
+3402,1087,Gold (Live),365
+3403,309,Bloom,160
+3404,1234,Bloom,212
+3405,145,Pulse (Live),318
+3406,1785,Pulse (Reprise),115
+3407,28,Smoke,365
+3408,151,Bones Pt. II,190
+3409,57,Fire,180
+3410,943,Home (Reprise),170
+3411,259,Edge,263
+3412,1160,Light,96
+3413,1,Shadow,360
+3414,1259,Gold,301
+3415,706,Static,97
+3416,544,Light (Live),141
+3417,29,Dream Pt. II,96
+3418,1824,Light (Live),142
+3419,1134,Gold (Live),172
+3420,39,Bloom,348
+3421,1102,Home (Reprise),367
+3422,1057,Faith (Live),117
+3423,588,Gold,267
+3424,1957,Drive (Live),137
+3425,362,Edge (Live),227
+3426,4,Gold,106
+3427,531,Sky (Live),207
+3428,29,Ghost (Reprise),144
+3429,1817,Dust,137
+3430,1558,Dream (Live),257
+3431,617,Run (Live),284
+3432,218,Waves Pt. II,167
+3433,1855,Faith (Live),253
+3434,72,Fire,228
+3435,10,Wire,199
+3436,155,Ocean,305
+3437,207,Light (Reprise),223
+3438,1587,Drive (Live),234
+3439,374,Edge (Reprise),170
+3440,19,Waves,376
+3441,1554,Fire Pt. II,103
+3442,998,Wire,371
+3443,47,Run (Live),165
+3444,528,Heart,242
+3445,1847,Light,295
+3446,564,Fire,351
+3447,138,Run (Reprise),261
+3448,104,Fire (Reprise),278
+3449,339,Heart,176
+3450,1984,Ghost Pt. II,103
+3451,16,Light Pt. II,143
+3452,1807,Faith (Live),377
+3453,23,Waves Pt. II,154
+3454,1761,Night (Reprise),185
+3455,240,Wire Pt. II,104
+3456,27,Drive (Reprise),111
+3457,724,Shadow (Reprise),207
+3458,364,Shadow Pt. II,107
+3459,33,Shadow,219
+3460,421,Smoke,110
+3461,81,Run,160
+3462,10,River (Reprise),140
+3463,858,Fire,230
+3464,1,Glass Pt. II,314
+3465,101,Bones Pt. II,227
+3466,1053,Drive (Reprise),251
+3467,1598,Heart,320
+3468,1453,Bones,248
+3469,23,Gold,140
+3470,1,Ocean,350
+3471,1859,Dust,253
+3472,135,Fever,274
+3473,14,Glass (Reprise),304
+3474,54,Glass,257
+3475,1124,Faith,159
+3476,893,Bloom (Reprise),188
+3477,1948,Gold (Reprise),355
+3478,991,Gold (Reprise),293
+3479,1816,Storm (Reprise),161
+3480,1830,Pulse,321
+3481,391,Bones (Live),233
+3482,173,Wire (Live),334
+3483,878,Bloom,125
+3484,262,Heart,113
+3485,1301,Bones,250
+3486,468,Smoke (Live),249
+3487,111,Fire,234
+3488,190,Wire,252
+3489,1545,Dust (Reprise),288
+3490,1796,Glass,172
+3491,1251,Run Pt. II,316
+3492,732,Bloom Pt. II,277
+3493,132,Rain Pt. II,183
+3494,872,Light (Reprise),236
+3495,827,Wire Pt. II,140
+3496,21,Faith,347
+3497,598,Faith,136
+3498,430,Smoke,96
+3499,110,Edge (Reprise),210
+3500,1245,Ocean (Live),351
+3501,1301,Edge (Live),128
+3502,154,Smoke (Live),309
+3503,1973,Glass,302
+3504,242,Pulse,145
+3505,1972,Bloom,188
+3506,1330,Run,284
+3507,863,Drive,237
+3508,123,Run,110
+3509,6,Dream (Reprise),365
+3510,1358,Bones,217
+3511,21,Fever,353
+3512,1951,Gold,198
+3513,1999,Rain,198
+3514,400,Dream (Live),120
+3515,1305,Run,111
+3516,178,Light,338
+3517,116,Bloom,349
+3518,696,Dust,333
+3519,345,Faith (Live),148
+3520,1564,Heart (Reprise),174
+3521,936,Faith Pt. II,121
+3522,134,Dust (Live),240
+3523,1350,Edge (Reprise),263
+3524,1698,Edge Pt. II,156
+3525,1837,Run,269
+3526,563,Ghost Pt. II,156
+3527,1703,Light (Reprise),380
+3528,547,Smoke (Reprise),96
+3529,1215,Fever,123
+3530,438,Waves,307
+3531,2,Dream (Reprise),357
+3532,442,Dream (Live),174
+3533,917,Fire,291
+3534,482,Pulse (Reprise),156
+3535,471,Glass,211
+3536,1543,Shadow (Reprise),149
+3537,1275,Light,375
+3538,269,Light (Live),275
+3539,2,Static (Live),181
+3540,896,Heart Pt. II,245
+3541,91,Home,297
+3542,1883,Rain,157
+3543,3,Gold (Live),291
+3544,609,Sky (Reprise),328
+3545,889,Pulse (Reprise),105
+3546,931,Gold (Reprise),277
+3547,769,Run (Reprise),155
+3548,1444,Ghost (Live),281
+3549,16,Waves,123
+3550,1407,Dust,247
+3551,302,Bloom,97
+3552,95,Fever,281
+3553,1177,Shadow (Live),175
+3554,988,Drive,152
+3555,1499,Sky (Live),165
+3556,1464,Drive (Live),352
+3557,2,Run,249
+3558,722,Dream (Reprise),133
+3559,201,Bloom,212
+3560,21,Shadow,131
+3561,1036,Gold (Reprise),376
+3562,327,Gold Pt. II,220
+3563,1488,Ghost (Live),214
+3564,17,Drive (Live),96
+3565,1346,Ocean,236
+3566,135,Fever (Reprise),174
+3567,1346,Fever (Live),312
+3568,205,Edge,221
+3569,207,Glass Pt. II,151
+3570,1188,Fire (Live),324
+3571,1304,Fever Pt. II,163
+3572,277,Ghost (Live),349
+3573,234,Smoke,227
+3574,1459,Fire (Reprise),118
+3575,427,Faith (Live),211
+3576,1,Dust (Reprise),246
+3577,379,Wire Pt. II,284
+3578,358,Faith Pt. II,331
+3579,3,Static,128
+3580,2,Static,199
+3581,431,Shadow (Live),280
+3582,1140,Gold Pt. II,341
+3583,464,Glass,126
+3584,474,Home,252
+3585,1,Ghost (Live),190
+3586,1350,Static Pt. II,249
+3587,996,Smoke Pt. II,187
+3588,53,Gold,183
+3589,1188,Ocean Pt. II,296
+3590,325,Night (Live),170
+3591,617,Static,248
+3592,348,Shadow (Reprise),223
+3593,397,Fire,288
+3594,42,Night,129
+3595,1779,Edge,201
+3596,1870,Dust (Live),300
+3597,957,Fever (Reprise),278
+3598,95,Sky,365
+3599,1398,Bones (Live),121
+3600,1272,Bones,359
+3601,700,Smoke (Reprise),214
+3602,964,Rain,284
+3603,135,Faith,272
+3604,945,Wire,169
+3605,668,Fever,137
+3606,1458,Ocean (Live),314
+3607,198,Pulse,259
+3608,7,Bones (Reprise),337
+3609,1556,Smoke (Live),350
+3610,238,Waves Pt. II,176
+3611,689,Bones,109
+3612,135,Ghost (Live),187
+3613,1481,Fever,161
+3614,65,Static,185
+3615,465,Rain,149
+3616,1398,Faith,284
+3617,363,Heart (Reprise),156
+3618,358,Fever,124
+3619,50,Faith Pt. II,373
+3620,167,Storm,377
+3621,613,Gold (Live),111
+3622,1768,Storm,312
+3623,86,River,186
+3624,1615,Rain,306
+3625,1,River (Live),231
+3626,145,Rain (Reprise),134
+3627,598,Shadow (Reprise),131
+3628,1562,Static (Reprise),104
+3629,321,Home,194
+3630,1578,Static,100
+3631,681,Shadow Pt. II,201
+3632,1395,Rain (Reprise),188
+3633,284,Pulse Pt. II,209
+3634,1490,Edge,320
+3635,156,Rain (Live),322
+3636,1678,Bones,97
+3637,1836,Glass,111
+3638,1144,Dust (Reprise),261
+3639,49,Pulse,274
+3640,1338,Sky (Live),376
+3641,977,Ocean,207
+3642,102,Dust (Live),331
+3643,1966,Waves,347
+3644,1484,Rain (Live),176
+3645,1353,River,208
+3646,179,Storm,314
+3647,1380,Shadow,309
+3648,835,Static (Reprise),182
+3649,612,Static,250
+3650,692,Storm,230
+3651,280,Sky (Live),326
+3652,512,Dust,374
+3653,1332,Bones Pt. II,309
+3654,1975,Dust (Reprise),306
+3655,58,Edge,374
+3656,639,Light,182
+3657,56,Sky,134
+3658,1557,Storm Pt. II,216
+3659,157,Sky,372
+3660,684,River,183
+3661,1833,Rain Pt. II,221
+3662,1,Home,180
+3663,10,Ghost Pt. II,173
+3664,1642,Wire Pt. II,264
+3665,26,Storm,210
+3666,216,Ocean Pt. II,112
+3667,675,Ghost (Reprise),378
+3668,163,Wire (Live),201
+3669,1141,Sky,220
+3670,174,Home,221
+3671,702,Gold,162
+3672,2,Light (Live),370
+3673,30,Heart,232
+3674,17,Faith Pt. II,124
+3675,1130,Static Pt. II,296
+3676,723,Ocean (Live),163
+3677,41,Shadow,349
+3678,12,Gold,330
+3679,277,Drive (Live),176
+3680,295,Run,232
+3681,642,Heart,324
+3682,1945,Ocean (Live),145
+3683,66,River,323
+3684,20,Run,285
+3685,33,Ghost (Reprise),311
+3686,449,Edge Pt. II,172
+3687,793,Night (Live),299
+3688,22,Pulse (Reprise),167
+3689,1586,Waves,312
+3690,1308,Dream (Reprise),212
+3691,653,Light,176
+3692,1629,Night (Live),256
+3693,147,Edge,192
+3694,8,Rain,212
+3695,252,Edge Pt. II,257
+3696,89,Dream Pt. II,166
+3697,819,Dream (Live),248
+3698,536,Ghost,321
+3699,426,Fever (Live),166
+3700,734,Pulse (Reprise),159
+3701,1480,Storm Pt. II,173
+3702,595,Run (Live),225
+3703,982,Heart Pt. II,371
+3704,698,Wire,98
+3705,467,Drive (Live),116
+3706,805,Bones (Reprise),196
+3707,1148,Home,380
+3708,19,Bones Pt. II,124
+3709,437,Rain Pt. II,372
+3710,1844,Night Pt. II,235
+3711,223,Shadow (Live),352
+3712,1082,Wire Pt. II,366
+3713,60,Home (Live),259
+3714,1010,Waves (Reprise),339
+3715,1244,Fire (Reprise),104
+3716,142,Dust (Live),341
+3717,1214,Fire (Live),280
+3718,1487,Drive,258
+3719,13,Dust Pt. II,295
+3720,51,Rain (Live),188
+3721,1,Edge Pt. II,149
+3722,249,Glass,302
+3723,401,Rain Pt. II,377
+3724,694,Bones,223
+3725,17,Rain,181
+3726,121,Wire,235
+3727,650,Run Pt. II,184
+3728,1243,Sky,308
+3729,1383,Gold,322
+3730,337,Shadow,95
+3731,1372,Pulse Pt. II,121
+3732,371,River Pt. II,189
+3733,1398,Run (Reprise),115
+3734,756,Light,120
+3735,662,Dust,220
+3736,581,Storm,185
+3737,178,Fire,332
+3738,1804,Run,208
+3739,966,Gold,309
+3740,42,Light (Live),343
+3741,206,Night,238
+3742,1706,Gold,309
+3743,450,Bloom,318
+3744,306,Edge,206
+3745,1018,Waves (Live),276
+3746,656,Light,211
+3747,80,Static,311
+3748,1366,Run (Reprise),170
+3749,907,Edge,200
+3750,1238,Edge,153
+3751,135,Light (Live),142
+3752,38,Bones Pt. II,197
+3753,303,Waves,236
+3754,28,Bloom Pt. II,195
+3755,431,Static,293
+3756,455,Smoke Pt. II,310
+3757,357,Faith,201
+3758,731,Wire Pt. II,187
+3759,1341,Sky,314
+3760,449,Wire,269
+3761,607,Dream (Live),105
+3762,769,Run (Reprise),191
+3763,973,Rain Pt. II,116
+3764,629,Rain Pt. II,322
+3765,1191,Drive Pt. II,134
+3766,57,Faith (Reprise),232
+3767,1220,Storm (Reprise),195
+3768,656,Smoke (Reprise),324
+3769,55,River,245
+3770,274,Faith (Live),210
+3771,350,Gold,116
+3772,60,Pulse (Reprise),359
+3773,8,Bones Pt. II,101
+3774,230,Light (Live),351
+3775,784,Edge Pt. II,255
+3776,61,Fever Pt. II,295
+3777,110,Dust Pt. II,103
+3778,677,Bloom,207
+3779,13,Fever (Live),313
+3780,478,Shadow Pt. II,305
+3781,173,Dust,328
+3782,138,Smoke (Live),203
+3783,314,Static,287
+3784,1133,Run (Live),274
+3785,1606,Bones Pt. II,334
+3786,1141,Fire (Reprise),301
+3787,271,Glass,247
+3788,540,Waves,359
+3789,653,Dust (Live),125
+3790,452,Fire (Reprise),180
+3791,1,River,359
+3792,4,Drive Pt. II,327
+3793,297,Heart (Live),243
+3794,340,Ghost Pt. II,314
+3795,1618,Shadow Pt. II,211
+3796,395,Waves,312
+3797,121,River (Live),108
+3798,832,Gold (Reprise),203
+3799,444,Light (Reprise),156
+3800,68,Glass,188
+3801,1577,Bones (Reprise),338
+3802,1205,River Pt. II,103
+3803,409,Faith (Live),354
+3804,96,Bones Pt. II,263
+3805,1307,Night (Live),118
+3806,1130,Gold (Reprise),307
+3807,925,Home Pt. II,181
+3808,963,Waves (Live),352
+3809,1950,Faith (Reprise),107
+3810,1277,Dust Pt. II,260
+3811,1425,Edge,249
+3812,39,River,155
+3813,7,Waves (Reprise),311
+3814,595,Faith,300
+3815,2,Night (Reprise),295
+3816,1408,Home,130
+3817,668,Gold,102
+3818,1781,Fever,185
+3819,1409,Faith (Live),136
+3820,1334,Night (Live),176
+3821,632,Fever,309
+3822,1866,Waves Pt. II,199
+3823,430,Faith,329
+3824,571,Dust,252
+3825,59,Sky Pt. II,244
+3826,86,Rain,369
+3827,1892,Night,139
+3828,1835,Night,249
+3829,959,Night (Live),152
+3830,1202,Drive Pt. II,309
+3831,1976,Static,186
+3832,232,Run (Live),370
+3833,1,Static,227
+3834,53,Sky (Live),234
+3835,1666,Ghost (Live),237
+3836,1318,Night,170
+3837,435,Wire,370
+3838,445,Dream (Reprise),97
+3839,1820,Gold (Reprise),233
+3840,919,Night,270
+3841,673,Heart (Live),121
+3842,847,Dream (Reprise),224
+3843,1697,Faith (Live),167
+3844,18,Edge (Live),95
+3845,1201,Home (Reprise),153
+3846,1756,Fever,174
+3847,4,Bones Pt. II,119
+3848,527,Home,371
+3849,821,Shadow (Live),128
+3850,324,Static,365
+3851,1790,Rain (Live),376
+3852,1388,Rain Pt. II,364
+3853,873,Ocean,104
+3854,534,Static,268
+3855,824,River,334
+3856,16,Heart Pt. II,309
+3857,358,Glass,152
+3858,1565,Dust (Live),292
+3859,59,Edge,336
+3860,36,Gold (Reprise),380
+3861,36,Shadow (Live),103
+3862,29,Ghost (Live),124
+3863,1978,Heart,310
+3864,158,Home Pt. II,206
+3865,292,Ocean (Live),189
+3866,224,Heart Pt. II,362
+3867,1620,Night (Reprise),136
+3868,1083,Rain,246
+3869,178,Wire,286
+3870,713,Home (Reprise),141
+3871,421,Fire,222
+3872,608,Light,231
+3873,329,River (Reprise),125
+3874,284,Ghost (Live),324
+3875,1687,Light,245
+3876,203,Ghost (Reprise),252
+3877,252,Shadow Pt. II,312
+3878,1137,Pulse (Live),367
+3879,1248,Bloom (Reprise),237
+3880,1886,Night,299
+3881,1413,Bloom Pt. II,356
+3882,29,Glass,326
+3883,537,Fever,236
+3884,339,Waves (Reprise),196
+3885,367,Fire,290
+3886,731,Gold (Reprise),365
+3887,686,Bones Pt. II,161
+3888,193,Storm (Live),343
+3889,37,Edge,120
+3890,732,Pulse,293
+3891,1848,Rain,160
+3892,348,Light (Reprise),132
+3893,681,Static (Live),185
+3894,285,Home Pt. II,174
+3895,1252,River (Live),375
+3896,206,Ghost,378
+3897,1498,Dust (Reprise),299
+3898,431,Glass (Live),348
+3899,71,Static (Live),317
+3900,30,Light Pt. II,225
+3901,5,Smoke,223
+3902,19,Sky,197
+3903,1114,Sky (Live),138
+3904,324,Fire,110
+3905,168,Light,120
+3906,1730,Heart (Reprise),170
+3907,1050,Bloom (Live),129
+3908,1099,Wire Pt. II,211
+3909,1517,Edge,131
+3910,28,Home Pt. II,199
+3911,492,Smoke (Live),172
+3912,442,Heart (Live),111
+3913,584,River (Live),262
+3914,177,Bloom (Reprise),164
+3915,218,Drive,172
+3916,67,Shadow (Live),267
+3917,2,Bloom,343
+3918,741,Bones (Reprise),147
+3919,625,Sky Pt. II,300
+3920,1768,Fire (Live),374
+3921,843,Bloom,284
+3922,35,Gold (Live),97
+3923,869,Run (Reprise),220
+3924,403,Heart,304
+3925,1754,Bones,315
+3926,1914,River Pt. II,173
+3927,1444,Faith Pt. II,98
+3928,1266,Drive,252
+3929,30,Fever Pt. II,178
+3930,1861,Ocean,194
+3931,200,Fever (Live),302
+3932,6,Dream,345
+3933,826,Fever,132
+3934,8,Fever Pt. II,309
+3935,1161,Run (Live),186
+3936,967,Shadow,131
+3937,532,River,194
+3938,4,Home (Reprise),247
+3939,1314,Dust,253
+3940,165,Pulse (Reprise),95
+3941,487,Faith Pt. II,108
+3942,347,Static (Live),160
+3943,199,Faith,128
+3944,343,Light (Reprise),134
+3945,11,Faith (Live),336
+3946,1911,Heart,380
+3947,17,Edge Pt. II,217
+3948,1493,Night,272
+3949,248,Run Pt. II,193
+3950,733,Pulse,132
+3951,518,Glass Pt. II,271
+3952,1102,Storm (Live),143
+3953,136,Ocean (Reprise),295
+3954,124,Night Pt. II,154
+3955,837,Gold,337
+3956,163,Light,220
+3957,1028,Bloom,258
+3958,583,Drive,104
+3959,731,Faith,374
+3960,14,Fire,371
+3961,693,Light,296
+3962,1178,Faith,115
+3963,277,Ghost (Live),373
+3964,938,Glass (Reprise),237
+3965,872,Heart,368
+3966,46,Glass,259
+3967,974,Rain (Live),141
+3968,958,Gold Pt. II,200
+3969,1044,Edge,270
+3970,35,Dust (Reprise),123
+3971,1943,Home (Live),248
+3972,507,Pulse,354
+3973,476,Shadow (Reprise),353
+3974,624,Dust (Live),116
+3975,4,Sky,155
+3976,18,Sky (Live),239
+3977,13,Edge,197
+3978,1315,Night,288
+3979,225,Dream,236
+3980,630,Glass Pt. II,270
+3981,117,Rain (Reprise),156
+3982,862,Dream (Live),111
+3983,1276,Drive (Reprise),176
+3984,197,Fire,335
+3985,454,Night,234
+3986,176,Storm Pt. II,124
+3987,922,Edge (Live),165
+3988,13,Heart,127
+3989,1113,Drive (Reprise),268
+3990,665,Dust,310
+3991,1293,Wire (Reprise),303
+3992,65,Fire (Reprise),262
+3993,283,Waves (Live),96
+3994,1907,Storm,165
+3995,11,Dust (Reprise),368
+3996,34,Drive,343
+3997,1647,Bloom (Live),98
+3998,535,Home (Reprise),119
+3999,310,Ocean,116
+4000,114,Gold (Reprise),99
+4001,34,Storm,366
+4002,838,Heart,314
+4003,779,Pulse,156
+4004,689,Light,155
+4005,1298,Rain,216
+4006,41,Heart,164
+4007,138,Light (Live),175
+4008,1178,Waves,330
+4009,647,Faith Pt. II,282
+4010,661,Ghost,190
+4011,5,Gold,368
+4012,36,Bones,332
+4013,1747,Storm (Reprise),259
+4014,1927,Pulse Pt. II,165
+4015,164,Shadow Pt. II,380
+4016,962,Sky Pt. II,263
+4017,17,Ghost (Live),380
+4018,30,Light (Live),375
+4019,243,Sky (Reprise),274
+4020,161,Smoke,239
+4021,318,Faith Pt. II,302
+4022,714,Rain,284
+4023,487,Fire,348
+4024,979,Shadow Pt. II,289
+4025,1880,Light,304
+4026,1413,Dream (Reprise),253
+4027,2,Glass (Reprise),100
+4028,1492,Drive (Reprise),173
+4029,1627,Faith (Reprise),302
+4030,78,Light,127
+4031,267,Storm (Live),131
+4032,928,Storm,129
+4033,924,Static,141
+4034,1309,Bones (Reprise),256
+4035,241,Bones,320
+4036,279,River,186
+4037,12,Pulse Pt. II,220
+4038,190,River Pt. II,230
+4039,1877,Shadow (Reprise),282
+4040,925,Home,258
+4041,682,Waves (Reprise),258
+4042,31,Dust (Reprise),135
+4043,813,Faith (Live),367
+4044,1861,Gold (Reprise),248
+4045,675,Edge (Reprise),314
+4046,1568,Ocean (Reprise),378
+4047,1553,Ghost,348
+4048,424,Pulse (Live),375
+4049,944,Light Pt. II,120
+4050,1885,Faith,339
+4051,1285,Edge (Reprise),140
+4052,120,Glass Pt. II,98
+4053,636,Wire,178
+4054,260,Light (Live),345
+4055,72,Ghost,168
+4056,977,Waves (Live),203
+4057,89,Wire,302
+4058,4,Drive Pt. II,163
+4059,1165,Ocean,297
+4060,283,Wire (Reprise),190
+4061,386,Pulse,216
+4062,101,Sky,368
+4063,850,Edge Pt. II,118
+4064,942,Fire,106
+4065,127,River,95
+4066,762,Run (Reprise),211
+4067,534,Faith,245
+4068,1850,Fire,348
+4069,732,Night,363
+4070,1,Fire (Live),342
+4071,1487,Ocean Pt. II,263
+4072,953,Bloom Pt. II,159
+4073,1674,Gold,321
+4074,647,Ocean (Reprise),130
+4075,1841,Home (Live),158
+4076,1028,Light,296
+4077,1940,Wire Pt. II,204
+4078,68,Night,316
+4079,1670,Heart,347
+4080,436,Static (Reprise),199
+4081,1573,Run (Reprise),354
+4082,1824,Waves,300
+4083,2,Drive (Reprise),321
+4084,624,Light,121
+4085,1273,Ghost (Reprise),266
+4086,58,Sky Pt. II,352
+4087,37,Wire Pt. II,242
+4088,821,Run,247
+4089,35,Dust,348
+4090,913,Pulse,317
+4091,513,Fever Pt. II,314
+4092,38,Static (Reprise),96
+4093,1380,Bloom (Reprise),102
+4094,121,Bloom,302
+4095,878,Home (Live),277
+4096,1560,Heart (Reprise),229
+4097,160,Bones,324
+4098,709,Pulse Pt. II,201
+4099,1713,Dream (Live),343
+4100,1407,Dust (Live),237
+4101,1247,Bloom (Live),226
+4102,366,Sky (Live),256
+4103,1,Bloom Pt. II,239
+4104,41,Sky,308
+4105,176,Faith (Reprise),160
+4106,1903,Fire,226
+4107,35,Gold,175
+4108,687,Waves (Live),368
+4109,873,Wire,148
+4110,167,Ocean (Live),268
+4111,1,Ghost Pt. II,132
+4112,382,Rain (Reprise),178
+4113,1334,Fire,366
+4114,1764,Waves Pt. II,248
+4115,233,Rain,331
+4116,970,Dust (Live),127
+4117,1200,Edge (Live),364
+4118,85,Fire,364
+4119,843,Heart (Live),124
+4120,1892,Ocean (Live),243
+4121,546,Run (Reprise),291
+4122,1951,Waves,197
+4123,663,Waves Pt. II,284
+4124,438,Gold Pt. II,369
+4125,307,Edge Pt. II,261
+4126,944,Smoke (Reprise),232
+4127,75,River (Reprise),372
+4128,1467,Ghost,322
+4129,313,Fire,156
+4130,8,Shadow (Live),167
+4131,296,Bones,162
+4132,351,Light,277
+4133,937,Ocean (Reprise),303
+4134,499,Pulse Pt. II,362
+4135,215,Gold Pt. II,278
+4136,20,Fever Pt. II,183
+4137,372,Pulse (Reprise),97
+4138,299,Light,323
+4139,1239,Ocean (Live),307
+4140,1465,Wire (Live),244
+4141,256,Night,307
+4142,131,Gold Pt. II,149
+4143,1591,Fire,249
+4144,1186,Pulse,336
+4145,42,Drive,198
+4146,331,Home (Live),368
+4147,526,Bones,214
+4148,1347,Bloom Pt. II,116
+4149,410,Dust,220
+4150,5,Bones,247
+4151,48,Wire Pt. II,203
+4152,8,Smoke (Reprise),118
+4153,1070,Wire Pt. II,371
+4154,100,Sky (Live),237
+4155,91,Dust,101
+4156,815,River (Reprise),338
+4157,1507,Sky (Reprise),344
+4158,227,Fire Pt. II,173
+4159,24,Glass Pt. II,280
+4160,147,Gold (Live),101
+4161,1673,Drive Pt. II,332
+4162,1136,Home Pt. II,288
+4163,179,Faith (Reprise),355
+4164,208,Light (Live),209
+4165,917,River Pt. II,267
+4166,5,River (Live),316
+4167,1029,Light,223
+4168,847,Pulse,117
+4169,1880,Wire,276
+4170,1902,Smoke (Live),166
+4171,158,Ocean (Live),103
+4172,1426,Static,173
+4173,19,Shadow,320
+4174,444,Night (Reprise),367
+4175,263,Bones (Reprise),282
+4176,9,Dream Pt. II,312
+4177,1974,Dust Pt. II,362
+4178,82,Dust,351
+4179,1409,Smoke,258
+4180,1528,Wire (Live),358
+4181,23,Wire Pt. II,310
+4182,837,Rain,207
+4183,2,Rain (Reprise),279
+4184,284,Dust (Live),238
+4185,353,Rain (Reprise),341
+4186,89,Drive (Live),322
+4187,295,Home,188
+4188,92,Bloom (Live),139
+4189,1928,Storm,366
+4190,440,Wire,351
+4191,1214,Fire Pt. II,290
+4192,1351,Bloom Pt. II,254
+4193,603,Bones (Live),106
+4194,111,Bones,330
+4195,97,Dust,337
+4196,781,Dream (Reprise),108
+4197,104,Fire,123
+4198,201,Shadow (Reprise),234
+4199,788,Edge (Live),324
+4200,158,Shadow (Live),333
+4201,209,Static (Live),227
+4202,355,Run (Reprise),255
+4203,705,Ocean,134
+4204,585,Bloom (Live),115
+4205,1122,Bloom (Reprise),331
+4206,249,Smoke,128
+4207,727,Ocean (Reprise),380
+4208,274,River Pt. II,294
+4209,1368,Rain (Reprise),202
+4210,607,Smoke Pt. II,321
+4211,552,Bones,174
+4212,318,Light (Reprise),172
+4213,319,Ghost (Live),150
+4214,1751,Rain,109
+4215,1090,Heart Pt. II,375
+4216,20,Wire (Live),371
+4217,1436,Smoke (Reprise),145
+4218,1331,Smoke,108
+4219,1,Heart (Reprise),300
+4220,3,Gold (Live),155
+4221,688,Shadow (Reprise),207
+4222,695,Fever,168
+4223,737,Gold (Live),213
+4224,1640,Ghost Pt. II,356
+4225,875,Night (Reprise),327
+4226,1020,Shadow,117
+4227,216,Bones (Reprise),356
+4228,1487,Sky (Reprise),210
+4229,252,Home Pt. II,323
+4230,392,Light (Reprise),146
+4231,1411,Faith,206
+4232,217,Dream Pt. II,116
+4233,388,Night Pt. II,111
+4234,829,Storm,363
+4235,729,Fever (Live),208
+4236,1011,Smoke Pt. II,238
+4237,194,Pulse,355
+4238,22,Glass,134
+4239,191,Drive,342
+4240,1133,Shadow,211
+4241,1448,Heart Pt. II,196
+4242,1963,Gold (Live),153
+4243,1342,Ocean (Reprise),368
+4244,1107,Sky,319
+4245,764,Edge (Reprise),370
+4246,108,Shadow,249
+4247,256,Wire Pt. II,357
+4248,340,Drive Pt. II,337
+4249,2,River Pt. II,213
+4250,1054,Bloom (Reprise),313
+4251,9,Drive,206
+4252,204,Fire (Live),206
+4253,513,Faith (Reprise),201
+4254,253,Edge,350
+4255,999,Storm (Reprise),177
+4256,878,Sky,214
+4257,310,Dream (Live),201
+4258,38,Waves,140
+4259,272,Ocean (Live),250
+4260,1984,Heart,211
+4261,181,Ghost,287
+4262,10,Edge Pt. II,272
+4263,578,Heart Pt. II,316
+4264,2,Wire (Reprise),333
+4265,171,Home Pt. II,291
+4266,1006,Edge (Reprise),294
+4267,239,Rain,277
+4268,846,Glass Pt. II,344
+4269,27,Pulse (Live),127
+4270,227,Static,177
+4271,528,Rain,143
+4272,609,Gold (Live),241
+4273,1242,Dream,248
+4274,892,Bloom Pt. II,292
+4275,995,Waves,225
+4276,83,Bloom (Live),344
+4277,166,Wire (Reprise),160
+4278,575,River,242
+4279,1887,Night,109
+4280,361,Wire,273
+4281,662,Dust,291
+4282,28,Waves,191
+4283,410,Bones (Reprise),158
+4284,1960,Sky (Reprise),306
+4285,1,Bones,255
+4286,1676,Dust (Reprise),237
+4287,37,Rain,160
+4288,145,Fire,373
+4289,1619,Shadow,201
+4290,1890,Dust (Reprise),378
+4291,477,Ghost (Reprise),103
+4292,1494,Dream (Reprise),131
+4293,809,Ocean,236
+4294,29,Bloom (Reprise),245
+4295,54,Light (Live),220
+4296,8,Faith Pt. II,250
+4297,1649,Edge (Reprise),317
+4298,1509,Drive,287
+4299,25,Bloom,291
+4300,1130,Ghost (Reprise),289
+4301,645,Home,277
+4302,1598,Dust (Reprise),266
+4303,1149,Storm (Live),188
+4304,283,Fever (Reprise),229
+4305,179,Wire,118
+4306,1720,Light,375
+4307,1893,Ocean,266
+4308,1062,Ocean,201
+4309,1216,Bloom Pt. II,225
+4310,463,Glass (Reprise),187
+4311,105,Glass (Live),95
+4312,1141,Drive (Reprise),214
+4313,1712,Run Pt. II,236
+4314,280,Gold,341
+4315,1377,Drive (Live),171
+4316,27,Storm,329
+4317,436,Smoke (Live),257
+4318,36,Home,99
+4319,681,Drive,241
+4320,492,Ghost (Reprise),317
+4321,529,Bones,121
+4322,1295,Waves (Live),352
+4323,20,Shadow,369
+4324,15,Fever,200
+4325,211,River,128
+4326,376,Pulse,368
+4327,798,Bones,102
+4328,13,Fever (Live),328
+4329,757,Dream,302
+4330,205,Heart (Live),249
+4331,1159,Fire Pt. II,122
+4332,850,Bones (Live),96
+4333,1352,Fire (Reprise),196
+4334,278,Ghost,229
+4335,1,Rain,112
+4336,77,Shadow,189
+4337,1529,Smoke (Reprise),266
+4338,913,Waves,165
+4339,1098,Rain Pt. II,144
+4340,2,Drive,304
+4341,22,Fever,133
+4342,1091,Pulse Pt. II,167
+4343,1933,Light,300
+4344,85,Bones,360
+4345,37,Fire,164
+4346,2,Pulse,258
+4347,35,Ghost (Live),185
+4348,286,Shadow Pt. II,109
+4349,1148,Dream (Live),133
+4350,132,Dream,252
+4351,664,Home,193
+4352,265,Ghost,359
+4353,1270,Gold,176
+4354,130,Ghost (Live),305
+4355,223,Night Pt. II,205
+4356,502,Drive,247
+4357,743,Faith Pt. II,314
+4358,61,Wire,357
+4359,75,Bones (Reprise),184
+4360,1065,Dust,277
+4361,1127,Ghost (Reprise),337
+4362,154,Heart,376
+4363,63,Heart Pt. II,336
+4364,254,Bloom,142
+4365,1990,Ocean,301
+4366,634,Storm Pt. II,128
+4367,1168,Pulse (Reprise),294
+4368,1241,Rain Pt. II,356
+4369,1679,Shadow (Live),308
+4370,143,Drive,284
+4371,327,Ghost,284
+4372,1543,Rain Pt. II,233
+4373,378,Faith (Reprise),257
+4374,229,Night,303
+4375,609,Fire (Live),268
+4376,48,Dust,198
+4377,488,Waves (Reprise),172
+4378,230,Drive,136
+4379,1491,Rain (Reprise),309
+4380,1735,Home (Live),260
+4381,1768,Pulse,241
+4382,216,Bones (Live),314
+4383,2,Ghost (Live),146
+4384,44,Gold (Live),335
+4385,759,River,374
+4386,345,Wire,276
+4387,909,Edge,351
+4388,310,Run,358
+4389,966,Heart,140
+4390,2,Light,201
+4391,289,Fever,336
+4392,1202,Waves,97
+4393,576,Dream Pt. II,311
+4394,1840,Bloom (Reprise),104
+4395,299,Glass,235
+4396,28,River,157
+4397,1229,Drive (Reprise),247
+4398,315,Wire (Reprise),260
+4399,1406,Heart Pt. II,179
+4400,238,Gold Pt. II,302
+4401,715,Home,330
+4402,1482,Fire (Live),248
+4403,313,Light,229
+4404,1974,Smoke,151
+4405,988,Rain (Reprise),291
+4406,644,Waves Pt. II,140
+4407,408,Sky (Reprise),108
+4408,101,Bones (Live),263
+4409,25,Ghost (Live),148
+4410,58,Gold,109
+4411,1205,Dream (Reprise),221
+4412,149,River (Live),112
+4413,76,Faith,213
+4414,93,Pulse Pt. II,309
+4415,863,Bloom (Reprise),200
+4416,570,Night Pt. II,146
+4417,1363,Drive,374
+4418,16,Wire Pt. II,126
+4419,488,Run (Reprise),205
+4420,1976,Shadow,373
+4421,321,Run,239
+4422,879,River (Live),137
+4423,5,Faith,254
+4424,1598,Heart,114
+4425,632,Fire (Live),308
+4426,1715,Edge (Reprise),301
+4427,1119,Glass,132
+4428,4,Sky (Live),244
+4429,1824,Fire,197
+4430,1604,Pulse (Live),263
+4431,137,Drive (Live),174
+4432,204,Shadow,133
+4433,968,Bones,144
+4434,20,Fever (Live),373
+4435,13,Gold,341
+4436,1251,Dream,154
+4437,1226,Home,145
+4438,1716,River Pt. II,103
+4439,1643,Fire Pt. II,97
+4440,618,Rain (Live),140
+4441,29,Drive,368
+4442,202,Static Pt. II,343
+4443,1194,Waves,204
+4444,1443,Bones (Reprise),283
+4445,174,Fever (Reprise),314
+4446,11,Home (Live),378
+4447,3,Wire,350
+4448,1885,Drive (Live),289
+4449,1996,Dream (Live),181
+4450,29,Ghost,240
+4451,1009,Shadow,137
+4452,220,Ocean,305
+4453,1866,Sky (Reprise),189
+4454,331,Gold,224
+4455,228,Bloom Pt. II,260
+4456,1094,Rain (Reprise),133
+4457,802,Light,239
+4458,1746,Fever,333
+4459,714,River (Live),236
+4460,1675,Smoke (Live),278
+4461,731,Bones (Reprise),354
+4462,98,River (Live),124
+4463,23,Light Pt. II,269
+4464,243,Bones (Reprise),300
+4465,266,Home Pt. II,353
+4466,1451,Drive,189
+4467,416,Static,294
+4468,1157,Gold,280
+4469,2,Gold Pt. II,290
+4470,454,Edge,116
+4471,1476,Run Pt. II,235
+4472,1,Dream,288
+4473,1484,Smoke (Reprise),228
+4474,397,Shadow (Live),147
+4475,1876,Light,305
+4476,719,Bones (Live),234
+4477,473,Wire,369
+4478,446,Fire,181
+4479,1038,Home (Live),157
+4480,40,Storm,168
+4481,66,Glass,379
+4482,1,Fire Pt. II,237
+4483,1502,Fever Pt. II,364
+4484,2000,Home Pt. II,247
+4485,149,Shadow,114
+4486,144,Dust (Live),154
+4487,1584,Ghost Pt. II,147
+4488,1753,Waves,272
+4489,1365,Night,255
+4490,1871,Home Pt. II,321
+4491,1174,Fire,366
+4492,1706,River,98
+4493,168,Wire (Reprise),279
+4494,1923,Fever (Live),332
+4495,2,Smoke,371
+4496,2,Light,248
+4497,166,Dream (Live),263
+4498,12,Ghost Pt. II,265
+4499,1238,Edge,356
+4500,1730,Faith,229
+4501,618,Drive (Reprise),327
+4502,607,Drive,184
+4503,909,Run (Live),209
+4504,99,Light (Reprise),271
+4505,826,Fever (Live),107
+4506,432,Night,154
+4507,19,Night,322
+4508,1352,Pulse,301
+4509,1,Sky (Live),264
+4510,1835,Glass Pt. II,347
+4511,702,Wire Pt. II,251
+4512,594,Waves,237
+4513,1602,Rain (Live),95
+4514,727,Bloom (Reprise),315
+4515,951,River,278
+4516,739,Fire (Live),373
+4517,285,Bones,119
+4518,354,Gold Pt. II,218
+4519,1144,Ghost (Reprise),285
+4520,14,Static,257
+4521,344,Fire (Reprise),209
+4522,10,Bones (Live),377
+4523,256,Shadow,105
+4524,76,Smoke Pt. II,299
+4525,52,Sky (Live),298
+4526,182,Drive Pt. II,350
+4527,209,Edge,99
+4528,913,Glass Pt. II,218
+4529,1624,Dust,184
+4530,525,Home Pt. II,111
+4531,413,Pulse,159
+4532,1038,Drive,270
+4533,721,Ghost (Reprise),262
+4534,199,Glass Pt. II,239
+4535,1723,Edge (Live),291
+4536,635,Rain (Reprise),288
+4537,155,Light,283
+4538,115,Static,204
+4539,771,Ghost,268
+4540,170,Night (Live),187
+4541,208,Ghost,370
+4542,553,Wire,210
+4543,1,Shadow Pt. II,166
+4544,308,Sky (Reprise),141
+4545,20,Static,246
+4546,39,Rain (Live),162
+4547,16,Light Pt. II,332
+4548,1639,Glass,278
+4549,698,Night,302
+4550,89,Gold (Live),97
+4551,1946,Gold,276
+4552,1887,Faith,157
+4553,688,Bloom,351
+4554,566,Shadow Pt. II,278
+4555,46,Light,309
+4556,5,Dream (Live),217
+4557,90,Heart,210
+4558,475,Fever (Live),126
+4559,835,Light,189
+4560,840,Waves (Live),315
+4561,43,Dream (Reprise),269
+4562,981,Gold Pt. II,127
+4563,251,Smoke Pt. II,253
+4564,672,Light (Reprise),168
+4565,164,Ghost,271
+4566,38,Dust,214
+4567,848,Run (Reprise),334
+4568,1181,Static (Live),240
+4569,168,Ocean (Reprise),242
+4570,395,Bloom,155
+4571,1786,Sky Pt. II,275
+4572,979,Home (Live),148
+4573,1898,Run (Reprise),314
+4574,232,Bones (Reprise),271
+4575,841,Rain (Reprise),309
+4576,2,Run,176
+4577,1350,Glass,259
+4578,7,Fever (Live),132
+4579,8,Wire (Live),162
+4580,912,Ghost,295
+4581,925,Fever (Live),321
+4582,792,Light (Reprise),339
+4583,84,Heart (Reprise),220
+4584,79,Fire,343
+4585,254,Dream (Live),174
+4586,287,Run,359
+4587,838,Dust Pt. II,283
+4588,1663,Bones,137
+4589,1431,Run Pt. II,254
+4590,4,Home,220
+4591,1195,Static Pt. II,220
+4592,638,River (Live),171
+4593,989,Edge,132
+4594,135,Home,271
+4595,1450,Sky (Live),289
+4596,33,Sky,340
+4597,1019,Faith (Live),147
+4598,82,Fever (Live),349
+4599,651,Bones Pt. II,269
+4600,39,Home (Live),143
+4601,891,Dream Pt. II,110
+4602,1293,Bloom (Reprise),178
+4603,309,Waves (Reprise),189
+4604,1500,Bones (Reprise),207
+4605,9,Edge Pt. II,168
+4606,1974,Fever,256
+4607,1852,Storm,222
+4608,905,Fever Pt. II,255
+4609,753,Faith (Reprise),305
+4610,390,Pulse (Live),245
+4611,52,River (Reprise),237
+4612,166,Bloom (Live),283
+4613,1,Bloom,303
+4614,199,Heart,306
+4615,1885,River,309
+4616,570,Ocean (Reprise),265
+4617,41,Edge,122
+4618,1174,Edge (Reprise),324
+4619,65,Bones (Reprise),213
+4620,987,Dust Pt. II,320
+4621,133,River,232
+4622,11,Edge,151
+4623,1510,Drive (Reprise),285
+4624,44,Light,195
+4625,426,Drive (Reprise),98
+4626,1892,Drive Pt. II,332
+4627,280,Edge,361
+4628,422,Drive,199
+4629,562,Ghost (Live),142
+4630,618,Drive (Reprise),168
+4631,75,Faith,174
+4632,1717,Waves,233
+4633,1031,Ocean,297
+4634,1174,Fever (Reprise),322
+4635,78,Light (Reprise),207
+4636,1441,Night,361
+4637,1,Bones,129
+4638,2,Fire,120
+4639,171,Dust (Live),232
+4640,1336,Fire (Reprise),373
+4641,1972,Home,203
+4642,914,Bones (Reprise),290
+4643,56,Light (Live),371
+4644,498,Sky (Reprise),138
+4645,291,Waves,266
+4646,736,Heart Pt. II,241
+4647,36,Bones (Live),284
+4648,646,Bones Pt. II,121
+4649,43,Dream,284
+4650,1650,Faith,205
+4651,1361,Storm,95
+4652,1617,Run,244
+4653,452,Gold,366
+4654,586,Waves,119
+4655,1077,Home (Live),113
+4656,815,Drive Pt. II,126
+4657,148,Drive,127
+4658,297,Storm (Reprise),355
+4659,945,Ocean,264
+4660,805,Home (Live),147
+4661,834,Pulse (Live),339
+4662,205,Drive (Reprise),353
+4663,4,Shadow,101
+4664,534,Dream (Reprise),257
+4665,401,Gold Pt. II,344
+4666,603,Bloom (Reprise),113
+4667,3,Run (Live),331
+4668,328,Wire,364
+4669,835,Waves (Live),199
+4670,381,Fever,149
+4671,1722,Storm (Live),312
+4672,1913,Wire (Live),152
+4673,653,Run (Live),292
+4674,671,Static Pt. II,361
+4675,52,Home,128
+4676,1036,Fever,109
+4677,87,Ocean (Live),192
+4678,829,Pulse Pt. II,129
+4679,357,River Pt. II,320
+4680,595,Waves,221
+4681,1950,Storm,355
+4682,51,Rain Pt. II,299
+4683,18,Night,341
+4684,4,Ocean (Live),264
+4685,1727,Glass Pt. II,314
+4686,732,Glass (Reprise),201
+4687,1,Light,358
+4688,50,Ocean,331
+4689,1137,Rain (Reprise),315
+4690,1316,River (Live),208
+4691,10,Pulse Pt. II,284
+4692,55,Wire,159
+4693,275,Edge (Live),248
+4694,1876,Bones,97
+4695,437,Wire (Live),192
+4696,1679,Light (Live),336
+4697,817,Fire,209
+4698,1806,Glass,338
+4699,1693,Fever (Reprise),154
+4700,172,Dream (Live),258
+4701,852,Fire (Reprise),294
+4702,1218,Home,126
+4703,1647,Light (Reprise),169
+4704,1369,Run,237
+4705,175,Fire,243
+4706,1579,Fever,121
+4707,1441,Storm (Reprise),323
+4708,1148,Fever,313
+4709,679,Dream (Live),338
+4710,267,Dream (Reprise),317
+4711,325,Storm (Reprise),328
+4712,4,Bones Pt. II,288
+4713,76,Smoke,231
+4714,757,Light,282
+4715,1753,Fire,239
+4716,931,Fire (Reprise),281
+4717,780,Home (Reprise),188
+4718,672,Fire,227
+4719,990,Ghost (Live),329
+4720,962,Light Pt. II,339
+4721,356,Night,153
+4722,1244,Ocean (Reprise),153
+4723,3,Run Pt. II,144
+4724,316,Shadow,172
+4725,2,Bones,111
+4726,244,Fire (Reprise),201
+4727,1428,Night Pt. II,267
+4728,1492,Sky (Reprise),199
+4729,168,Ghost Pt. II,351
+4730,257,Waves,140
+4731,24,Sky,301
+4732,17,Fever (Live),224
+4733,1883,Gold,353
+4734,1456,Bones (Reprise),217
+4735,2,Wire,201
+4736,960,Run (Reprise),303
+4737,43,Bones Pt. II,360
+4738,309,Fire Pt. II,265
+4739,1626,Pulse (Live),350
+4740,169,Night,115
+4741,951,Wire,167
+4742,306,Light (Live),120
+4743,889,Run Pt. II,288
+4744,205,Wire,107
+4745,157,Glass Pt. II,168
+4746,322,Fever,198
+4747,1546,Dust,196
+4748,1615,Ghost Pt. II,206
+4749,1017,Gold (Live),197
+4750,16,Wire,124
+4751,695,Shadow,364
+4752,694,Bloom (Live),128
+4753,543,Glass (Reprise),96
+4754,1458,Wire Pt. II,367
+4755,555,Shadow,213
+4756,9,Ocean Pt. II,373
+4757,782,Sky,120
+4758,5,Sky,229
+4759,803,Waves,308
+4760,118,Bones,308
+4761,570,Gold,107
+4762,40,Smoke,165
+4763,541,Night (Reprise),273
+4764,184,Edge (Live),329
+4765,1184,Waves Pt. II,96
+4766,1662,Edge Pt. II,207
+4767,3,Run,273
+4768,1794,Night (Live),220
+4769,375,Light (Live),198
+4770,766,Sky (Reprise),243
+4771,623,Fire,158
+4772,40,Dust Pt. II,311
+4773,451,Sky,303
+4774,839,Dust Pt. II,148
+4775,365,Gold (Reprise),145
+4776,459,Smoke (Reprise),159
+4777,590,Night (Live),205
+4778,375,Bones,364
+4779,2,Night Pt. II,298
+4780,423,Faith,300
+4781,51,Rain (Live),312
+4782,395,Bones (Reprise),358
+4783,978,Light (Live),194
+4784,15,Static (Reprise),297
+4785,58,Bloom Pt. II,376
+4786,914,Heart (Live),370
+4787,431,Sky,218
+4788,640,Wire Pt. II,149
+4789,234,Fire Pt. II,339
+4790,47,Fever (Reprise),260
+4791,290,Sky (Reprise),107
+4792,1664,Glass,284
+4793,2,Dust (Live),110
+4794,32,Run Pt. II,320
+4795,218,Dream (Reprise),377
+4796,654,River,166
+4797,1505,River Pt. II,274
+4798,572,Wire,320
+4799,1417,Run,252
+4800,4,Smoke (Reprise),279
+4801,1,Faith,189
+4802,707,Pulse Pt. II,187
+4803,630,Smoke (Reprise),346
+4804,1970,Storm (Reprise),214
+4805,1198,Heart,195
+4806,21,Light,171
+4807,9,Ocean,354
+4808,487,Gold,182
+4809,323,River,271
+4810,53,Fire,191
+4811,89,Bones (Live),155
+4812,1,Heart (Live),181
+4813,1225,Shadow,350
+4814,1,Heart,164
+4815,1235,Wire Pt. II,292
+4816,39,Heart (Reprise),326
+4817,441,Storm,242
+4818,490,Light Pt. II,142
+4819,187,Wire Pt. II,283
+4820,131,Bones (Reprise),289
+4821,1245,Glass (Reprise),280
+4822,129,Heart Pt. II,285
+4823,219,Ghost Pt. II,128
+4824,859,Pulse (Reprise),376
+4825,251,Glass (Reprise),358
+4826,514,Home Pt. II,246
+4827,875,Glass,275
+4828,1785,Heart (Live),176
+4829,1385,Edge (Reprise),205
+4830,1378,Bones (Reprise),360
+4831,48,Ocean,330
+4832,551,Fever Pt. II,97
+4833,170,Smoke (Live),176
+4834,1191,Faith (Reprise),206
+4835,181,Night Pt. II,315
+4836,1502,Sky Pt. II,111
+4837,1165,Storm,251
+4838,261,Ocean,111
+4839,567,Sky,300
+4840,1075,Static,99
+4841,78,Shadow (Reprise),183
+4842,1151,Faith (Live),118
+4843,400,Waves (Reprise),345
+4844,199,Fire (Live),271
+4845,117,Night,109
+4846,38,Run (Reprise),274
+4847,3,Dream Pt. II,162
+4848,180,Waves,270
+4849,1841,Light,143
+4850,236,Drive,128
+4851,712,Fire (Reprise),214
+4852,1127,Bloom,264
+4853,1272,Home,146
+4854,115,Dream,275
+4855,151,River,180
+4856,69,Gold Pt. II,330
+4857,45,Bloom Pt. II,317
+4858,1643,Bloom (Reprise),271
+4859,549,Dream,348
+4860,75,Ghost (Live),274
+4861,235,Storm Pt. II,136
+4862,1909,Pulse (Reprise),136
+4863,211,River,135
+4864,237,Fever Pt. II,278
+4865,949,Ocean,111
+4866,37,Faith (Reprise),190
+4867,346,Glass,197
+4868,126,Ghost (Reprise),143
+4869,1431,Bloom,257
+4870,281,Bloom (Reprise),311
+4871,1159,Dust,226
+4872,1135,Dream,109
+4873,553,Smoke Pt. II,356
+4874,308,Wire (Reprise),102
+4875,1741,River (Live),312
+4876,15,River,315
+4877,1249,Ghost,215
+4878,226,Sky (Live),132
+4879,1772,Bones (Reprise),254
+4880,1015,Ocean,371
+4881,1673,Fire,309
+4882,916,Static,146
+4883,158,Rain,212
+4884,1692,Bloom (Live),366
+4885,505,Shadow Pt. II,141
+4886,846,Night Pt. II,124
+4887,739,Fire Pt. II,219
+4888,269,Gold Pt. II,169
+4889,1234,Glass,216
+4890,131,Dream,336
+4891,390,Storm Pt. II,333
+4892,744,Rain (Live),151
+4893,172,Waves Pt. II,107
+4894,791,Dust Pt. II,194
+4895,1448,Run (Live),198
+4896,124,Heart Pt. II,285
+4897,1573,Ghost,175
+4898,469,Night (Live),155
+4899,206,Night,303
+4900,27,Fire (Live),334
+4901,304,Sky,268
+4902,1656,Wire,204
+4903,519,Edge,313
+4904,14,Fire (Live),122
+4905,479,Dust (Live),174
+4906,705,Rain,221
+4907,1620,Gold (Live),259
+4908,924,Static,317
+4909,26,Faith (Reprise),108
+4910,639,Storm,326
+4911,391,Fever,244
+4912,1097,Storm (Live),136
+4913,7,Storm,235
+4914,1,Ocean,185
+4915,1205,Light,288
+4916,120,Dust (Live),348
+4917,3,Glass (Live),204
+4918,814,Dust Pt. II,123
+4919,200,Rain (Live),299
+4920,5,Static (Reprise),119
+4921,732,Pulse,200
+4922,939,Pulse (Reprise),330
+4923,178,Night Pt. II,130
+4924,116,Glass,312
+4925,19,Glass (Live),133
+4926,885,Ghost (Live),323
+4927,5,Rain,255
+4928,120,Dream,287
+4929,596,Shadow,176
+4930,20,Fire,369
+4931,58,Night (Live),215
+4932,1189,Rain,195
+4933,1555,Night,293
+4934,1048,Smoke,305
+4935,1415,Ghost (Reprise),216
+4936,916,Glass (Live),139
+4937,1962,Heart (Reprise),289
+4938,435,Sky,356
+4939,840,River Pt. II,314
+4940,5,Fever,106
+4941,14,Storm,146
+4942,1869,Faith,99
+4943,377,Static,232
+4944,1519,Glass Pt. II,109
+4945,1405,Wire (Live),259
+4946,94,Dream,98
+4947,14,Smoke Pt. II,151
+4948,1136,Faith (Live),230
+4949,262,Wire Pt. II,281
+4950,447,Bones (Live),297
+4951,304,Storm Pt. II,153
+4952,412,Sky,350
+4953,386,Run,154
+4954,501,Waves (Live),167
+4955,116,Edge (Reprise),276
+4956,37,Gold,300
+4957,1707,Faith (Reprise),320
+4958,1768,Glass,285
+4959,87,Storm (Reprise),145
+4960,1432,Home (Live),363
+4961,1356,Fever Pt. II,118
+4962,95,Rain,242
+4963,1849,Night (Reprise),249
+4964,1570,Drive (Reprise),185
+4965,84,Fever (Reprise),206
+4966,1811,Light Pt. II,151
+4967,347,Run (Reprise),144
+4968,61,Night Pt. II,147
+4969,175,Storm,211
+4970,315,Dream (Live),367
+4971,86,Dust (Reprise),307
+4972,2,Pulse (Reprise),223
+4973,285,Gold Pt. II,293
+4974,1629,River (Live),106
+4975,608,Home (Reprise),213
+4976,155,Light,207
+4977,1695,Fever (Live),211
+4978,953,Gold,135
+4979,666,Faith Pt. II,187
+4980,1216,Dust,153
+4981,466,Night,124
+4982,716,Gold Pt. II,238
+4983,1649,Run,120
+4984,671,Gold,136
+4985,59,Glass (Reprise),357
+4986,461,Rain Pt. II,360
+4987,16,Home,153
+4988,1195,Static (Live),300
+4989,1439,Heart,340
+4990,553,Ocean (Reprise),361
+4991,1387,Heart Pt. II,339
+4992,755,Drive (Live),124
+4993,1730,Ocean,164
+4994,31,Dream (Reprise),237
+4995,1250,Glass (Reprise),308
+4996,1089,Storm (Live),378
+4997,879,Sky (Live),99
+4998,486,Bones,255
+4999,18,Bones,303
+5000,57,Home,331
+5001,403,Storm Pt. II,186
+5002,22,Dust (Reprise),251
+5003,95,Sky (Reprise),354
+5004,659,Run,203
+5005,841,Smoke (Live),122
+5006,1914,Gold (Live),180
+5007,26,Waves,201
+5008,500,Heart,313
+5009,72,Fever Pt. II,182
+5010,99,Dream (Reprise),194
+5011,1288,Bones,218
+5012,754,Run (Reprise),364
+5013,670,Ocean Pt. II,118
+5014,1394,Drive (Live),219
+5015,724,Fever,246
+5016,1206,Storm (Live),352
+5017,966,Ghost Pt. II,215
+5018,1683,Night (Live),375
+5019,47,Faith,237
+5020,730,Dust,173
+5021,1209,Fire Pt. II,270
+5022,1309,Dream (Reprise),130
+5023,982,Bloom (Live),189
+5024,1551,Ocean (Live),129
+5025,1385,Heart Pt. II,310
+5026,1342,Rain,188
+5027,330,Waves,114
+5028,313,Dream (Live),228
+5029,20,Storm Pt. II,201
+5030,127,Dust (Live),214
+5031,304,Dream Pt. II,121
+5032,1,Sky,335
+5033,544,Sky (Reprise),267
+5034,5,Faith (Live),314
+5035,263,Waves Pt. II,370
+5036,793,Static,111
+5037,733,Glass (Live),185
+5038,425,Waves,191
+5039,351,Ocean,355
+5040,1540,Run,205
+5041,74,Sky (Reprise),314
+5042,458,Static,164
+5043,863,Dream (Reprise),245
+5044,187,Light,182
+5045,1081,Heart,233
+5046,552,Dream (Live),212
+5047,340,Wire,220
+5048,377,Rain,252
+5049,1590,Light,146
+5050,169,Heart Pt. II,181
+5051,1523,Drive (Live),233
+5052,50,Fire,238
+5053,1,Ghost Pt. II,252
+5054,247,Static (Reprise),141
+5055,363,Dream (Live),128
+5056,1959,Ocean (Reprise),99
+5057,163,Sky (Live),253
+5058,75,Fever Pt. II,371
+5059,1611,Sky,334
+5060,194,Shadow Pt. II,163
+5061,1961,Drive Pt. II,123
+5062,298,Smoke,133
+5063,2,Night,197
+5064,205,Ocean (Reprise),231
+5065,705,Rain (Live),184
+5066,117,Shadow,290
+5067,375,Waves (Reprise),311
+5068,1203,Sky,272
+5069,578,Ghost,142
+5070,18,River Pt. II,128
+5071,1225,Heart (Live),193
+5072,1398,Sky,213
+5073,33,Wire Pt. II,171
+5074,287,Drive,185
+5075,146,Smoke,192
+5076,911,Home Pt. II,370
+5077,1814,Sky,226
+5078,276,Home (Reprise),364
+5079,1630,Gold (Reprise),225
+5080,516,Dust,280
+5081,62,Wire Pt. II,222
+5082,63,Dust (Live),163
+5083,237,Glass Pt. II,325
+5084,232,Pulse,106
+5085,54,River Pt. II,362
+5086,1956,Wire (Live),234
+5087,124,Fever,313
+5088,1527,Wire (Live),311
+5089,88,Drive Pt. II,144
+5090,328,Bloom (Reprise),117
+5091,32,Pulse (Reprise),376
+5092,1,Smoke,269
+5093,607,Pulse,328
+5094,1945,Home Pt. II,300
+5095,534,Night (Reprise),317
+5096,694,Bones (Reprise),227
+5097,334,Static,149
+5098,1522,Static,316
+5099,15,River,228
+5100,1650,Sky (Reprise),136
+5101,1275,Light,228
+5102,22,Wire (Reprise),295
+5103,351,Fever Pt. II,261
+5104,12,Light Pt. II,353
+5105,942,Bones,291
+5106,136,Fever Pt. II,187
+5107,965,Home Pt. II,283
+5108,663,Sky (Reprise),262
+5109,211,Light Pt. II,103
+5110,1222,Heart Pt. II,304
+5111,1252,Edge (Live),212
+5112,194,Fever Pt. II,164
+5113,1625,Bloom Pt. II,317
+5114,1383,Run (Reprise),369
+5115,1619,River,323
+5116,1840,Dream Pt. II,161
+5117,1923,Ocean,218
+5118,1519,Glass Pt. II,346
+5119,1142,Bones,249
+5120,792,Smoke,222
+5121,657,Smoke Pt. II,303
+5122,1508,Edge (Live),292
+5123,525,Home Pt. II,208
+5124,1,Light,135
+5125,386,Edge,288
+5126,15,Sky Pt. II,201
+5127,827,Light Pt. II,352
+5128,44,Edge Pt. II,345
+5129,550,Static Pt. II,338
+5130,300,Shadow,307
+5131,1788,Fire,311
+5132,185,Home Pt. II,239
+5133,134,Home (Live),355
+5134,286,Faith (Live),220
+5135,578,Ghost,172
+5136,275,Home,310
+5137,1020,Run (Reprise),119
+5138,1406,Static,323
+5139,1502,Drive Pt. II,331
+5140,60,Static (Reprise),306
+5141,121,Fire (Reprise),295
+5142,197,Static (Live),116
+5143,1627,Smoke (Live),378
+5144,1325,Sky (Reprise),230
+5145,1868,Wire (Reprise),286
+5146,937,Sky Pt. II,217
+5147,1017,Drive (Live),165
+5148,1440,River Pt. II,323
+5149,1240,Dust (Reprise),109
+5150,454,Faith,333
+5151,452,Bones (Live),107
+5152,2,Pulse,340
+5153,252,Bones (Reprise),252
+5154,247,Sky (Reprise),247
+5155,202,Run,336
+5156,850,Faith,201
+5157,693,Shadow (Live),111
+5158,653,Heart,237
+5159,1269,Dust,285
+5160,1055,Gold Pt. II,171
+5161,1044,Ghost Pt. II,270
+5162,1934,Ghost (Live),265
+5163,268,Heart (Reprise),270
+5164,1497,Rain,161
+5165,1936,Bones (Reprise),101
+5166,136,Edge,109
+5167,1086,Edge (Live),130
+5168,1329,Shadow,280
+5169,13,Bloom (Reprise),351
+5170,1083,River (Live),255
+5171,600,Run,257
+5172,1122,Smoke,324
+5173,323,Wire Pt. II,134
+5174,443,Drive Pt. II,312
+5175,827,Run (Live),304
+5176,895,Smoke (Reprise),238
+5177,1075,Dust (Reprise),305
+5178,600,Gold (Reprise),170
+5179,1,Waves (Live),285
+5180,273,Waves,270
+5181,282,Sky (Live),364
+5182,10,Heart (Live),179
+5183,957,Waves,96
+5184,660,Dust,190
+5185,1650,Fever (Reprise),103
+5186,1406,Ocean Pt. II,218
+5187,357,Sky (Live),174
+5188,7,Run Pt. II,129
+5189,566,Home,287
+5190,470,Shadow Pt. II,325
+5191,91,Edge,141
+5192,1076,Pulse (Reprise),351
+5193,137,Ocean,248
+5194,1370,Edge Pt. II,96
+5195,734,Home Pt. II,239
+5196,1730,Dream,180
+5197,1227,Dust,341
+5198,1406,Heart,137
+5199,343,Glass (Reprise),349
+5200,19,Fever Pt. II,141
+5201,12,Home Pt. II,191
+5202,253,Light,286
+5203,1623,Home Pt. II,309
+5204,572,Faith Pt. II,135
+5205,1809,Storm,364
+5206,266,Faith (Live),180
+5207,479,Waves,262
+5208,1302,Ocean (Live),124
+5209,547,Wire (Live),133
+5210,1918,Rain (Live),264
+5211,1410,Storm (Live),151
+5212,239,Gold (Reprise),186
+5213,85,Home (Live),144
+5214,194,River,141
+5215,1073,Glass,195
+5216,1342,Glass,292
+5217,33,Home Pt. II,183
+5218,22,Drive,284
+5219,1109,River (Reprise),218
+5220,1413,Faith,147
+5221,531,Rain,174
+5222,175,Fever,139
+5223,16,Drive (Reprise),222
+5224,1559,Run Pt. II,277
+5225,1442,Storm,127
+5226,4,Ocean,125
+5227,177,Wire Pt. II,325
+5228,16,Static (Live),146
+5229,2000,Shadow (Live),303
+5230,603,Storm (Live),255
+5231,331,Ocean (Reprise),316
+5232,212,Ghost Pt. II,250
+5233,1102,Dream (Live),189
+5234,20,Sky (Live),303
+5235,143,Sky (Live),173
+5236,189,Shadow (Reprise),137
+5237,2,Sky,148
+5238,1930,Waves (Reprise),289
+5239,18,Waves (Live),125
+5240,811,Faith (Live),176
+5241,36,Night Pt. II,158
+5242,40,Gold (Live),352
+5243,944,Fire,350
+5244,59,Storm (Reprise),290
+5245,647,Bloom (Live),290
+5246,560,Fire,233
+5247,1279,Fever (Live),139
+5248,1,Dust,212
+5249,485,Fire Pt. II,162
+5250,5,Glass (Reprise),198
+5251,2,Rain,332
+5252,625,Edge Pt. II,347
+5253,130,Dust,192
+5254,1765,Glass (Reprise),169
+5255,16,Sky Pt. II,266
+5256,220,Rain,357
+5257,999,Wire,170
+5258,320,Heart (Live),289
+5259,611,Shadow Pt. II,183
+5260,138,Wire,309
+5261,1436,Wire Pt. II,339
+5262,1823,Pulse (Reprise),299
+5263,1867,Waves (Live),116
+5264,2,Waves (Live),137
+5265,1890,Heart (Live),353
+5266,308,Ocean (Reprise),227
+5267,18,Home,294
+5268,373,Ocean Pt. II,163
+5269,625,Ghost (Live),366
+5270,393,Smoke (Live),290
+5271,973,Storm (Reprise),216
+5272,304,Run,121
+5273,1567,Bones,165
+5274,2,Bloom (Live),140
+5275,619,Dream,99
+5276,1381,Pulse (Reprise),236
+5277,1630,Night (Reprise),135
+5278,758,Faith (Live),204
+5279,86,Smoke,157
+5280,1469,Faith Pt. II,361
+5281,1066,River Pt. II,181
+5282,169,Waves (Live),132
+5283,135,River,119
+5284,190,Storm,160
+5285,693,Glass,142
+5286,450,Dust (Reprise),123
+5287,220,Bloom (Live),208
+5288,487,Fire (Reprise),379
+5289,1153,Pulse (Live),301
+5290,1120,Bloom (Live),306
+5291,289,Bloom Pt. II,171
+5292,271,River,368
+5293,1523,Night,176
+5294,1028,Smoke,95
+5295,556,Faith,173
+5296,88,Ghost Pt. II,318
+5297,236,Smoke (Live),369
+5298,929,Dust Pt. II,311
+5299,817,Fever (Reprise),352
+5300,1802,Light (Live),237
+5301,96,Ocean (Live),232
+5302,661,Dust Pt. II,338
+5303,13,Ocean,277
+5304,14,Heart,339
+5305,935,Ocean Pt. II,263
+5306,1707,Sky,345
+5307,1005,Pulse (Live),236
+5308,997,Run,244
+5309,936,Smoke (Reprise),175
+5310,209,Bones (Reprise),156
+5311,1248,Bloom,347
+5312,224,Bones Pt. II,232
+5313,253,Sky (Reprise),257
+5314,1213,Run Pt. II,318
+5315,748,Drive,320
+5316,365,Smoke (Live),99
+5317,641,Wire,200
+5318,1339,Storm (Live),126
+5319,314,Bloom,193
+5320,15,Bloom,262
+5321,851,River (Reprise),174
+5322,42,Rain Pt. II,363
+5323,1255,Pulse (Live),205
+5324,57,Drive (Live),290
+5325,5,Bones (Live),361
+5326,381,Faith Pt. II,120
+5327,1886,Run (Live),235
+5328,78,Light,248
+5329,11,Glass,265
+5330,385,Edge,218
+5331,319,Storm (Live),343
+5332,213,Dream Pt. II,234
+5333,239,Bones,173
+5334,757,Gold,318
+5335,1735,Fever Pt. II,301
+5336,492,Heart,119
+5337,1124,Heart Pt. II,297
+5338,779,Waves Pt. II,127
+5339,955,Dream (Live),366
+5340,335,Bloom Pt. II,173
+5341,266,Wire (Live),116
+5342,1547,Rain,277
+5343,621,Ocean,105
+5344,413,Night (Reprise),258
+5345,16,Glass,176
+5346,348,Gold,206
+5347,317,Sky Pt. II,357
+5348,1121,Pulse Pt. II,96
+5349,744,Static (Live),106
+5350,1379,Bloom (Reprise),137
+5351,972,Night (Live),146
+5352,9,Sky (Live),342
+5353,10,Storm Pt. II,236
+5354,1260,Drive,179
+5355,904,Ocean,314
+5356,587,Pulse (Live),361
+5357,536,Faith,267
+5358,453,Night (Live),320
+5359,246,Static (Reprise),258
+5360,464,River,280
+5361,1053,Ocean Pt. II,229
+5362,816,Heart,251
+5363,577,Ghost (Reprise),347
+5364,1479,Dream Pt. II,184
+5365,1379,Fire,231
+5366,1475,Faith (Live),122
+5367,1793,Fever (Reprise),218
+5368,240,Drive,279
+5369,436,River (Reprise),121
+5370,25,Night,265
+5371,428,Heart Pt. II,212
+5372,756,Faith Pt. II,229
+5373,1341,Ghost,229
+5374,469,Waves (Live),183
+5375,439,Storm Pt. II,351
+5376,130,Ocean (Reprise),209
+5377,841,Ocean Pt. II,344
+5378,310,Drive,263
+5379,438,Heart Pt. II,255
+5380,1482,Fire,369
+5381,245,Storm Pt. II,104
+5382,1235,Bloom (Live),271
+5383,182,Fever (Live),344
+5384,20,Storm (Live),304
+5385,49,Gold,366
+5386,789,Faith Pt. II,155
+5387,338,Faith,217
+5388,395,Home Pt. II,248
+5389,21,Light (Reprise),300
+5390,1989,Wire (Live),322
+5391,130,Heart,347
+5392,479,Night (Live),220
+5393,619,Drive,258
+5394,1979,River Pt. II,360
+5395,499,Waves,240
+5396,3,Storm (Reprise),331
+5397,741,Light,293
+5398,13,Dream,273
+5399,869,Sky,115
+5400,385,Faith,113
+5401,657,Gold (Reprise),233
+5402,479,River,316
+5403,64,Waves (Live),365
+5404,925,Ocean Pt. II,298
+5405,25,Waves,281
+5406,884,River,312
+5407,917,Static (Reprise),275
+5408,474,Home (Reprise),217
+5409,990,Storm Pt. II,303
+5410,7,Shadow (Reprise),160
+5411,580,Fire (Live),233
+5412,1871,Faith,213
+5413,1346,Wire Pt. II,194
+5414,12,Sky,192
+5415,439,Shadow (Live),253
+5416,808,Rain (Reprise),211
+5417,1449,Bones (Reprise),210
+5418,1015,Ocean (Reprise),306
+5419,1808,Static,232
+5420,77,Smoke,100
+5421,1672,Night,211
+5422,1199,Wire Pt. II,318
+5423,629,Bloom Pt. II,173
+5424,528,Gold,270
+5425,113,Rain (Reprise),336
+5426,1790,Wire (Live),129
+5427,1493,Fire (Live),362
+5428,1764,Gold (Reprise),148
+5429,904,Run,195
+5430,12,Wire,180
+5431,1297,Ocean,137
+5432,479,Dream (Live),374
+5433,1421,River,251
+5434,408,Gold Pt. II,230
+5435,286,Heart Pt. II,285
+5436,66,Waves,257
+5437,1710,Pulse Pt. II,151
+5438,1272,Smoke,367
+5439,15,Night Pt. II,290
+5440,523,Static,104
+5441,42,Night Pt. II,200
+5442,21,Glass (Live),205
+5443,527,Static (Reprise),146
+5444,1486,Glass Pt. II,136
+5445,900,Pulse (Reprise),179
+5446,137,Light,362
+5447,119,Ghost,231
+5448,25,Shadow,321
+5449,86,Rain (Live),294
+5450,1,Light,341
+5451,1694,Faith (Reprise),334
+5452,1073,Fever,100
+5453,380,Bones (Reprise),373
+5454,285,Ghost (Reprise),286
+5455,355,Light (Reprise),342
+5456,811,Waves,189
+5457,44,Dream (Reprise),239
+5458,1430,Glass (Live),297
+5459,863,Glass,147
+5460,1325,Smoke (Reprise),208
+5461,1571,Shadow,177
+5462,857,Gold Pt. II,300
+5463,369,Pulse (Live),247
+5464,752,Dream (Live),300
+5465,1031,Shadow Pt. II,213
+5466,300,Sky,223
+5467,3,Wire (Live),344
+5468,106,Heart,161
+5469,995,Ocean,325
+5470,31,Night,130
+5471,625,Dust Pt. II,146
+5472,1974,Home (Reprise),167
+5473,432,River (Reprise),100
+5474,62,Static Pt. II,265
+5475,717,Ghost,298
+5476,1220,Dust,269
+5477,1267,Rain (Reprise),166
+5478,359,Rain,107
+5479,415,Glass (Live),236
+5480,41,Smoke,213
+5481,595,Home Pt. II,352
+5482,74,Bloom Pt. II,137
+5483,263,Light (Reprise),217
+5484,1450,Wire Pt. II,340
+5485,1687,Drive Pt. II,288
+5486,1191,River,271
+5487,1536,Dream,136
+5488,1647,Drive,140
+5489,120,Fire (Live),139
+5490,271,River Pt. II,341
+5491,1,River (Live),207
+5492,412,Ocean (Live),347
+5493,1469,Fever,108
+5494,239,Home,351
+5495,1596,Static,250
+5496,129,Run,290
+5497,18,Light Pt. II,295
+5498,1310,Pulse (Live),379
+5499,88,River Pt. II,324
+5500,135,Gold (Live),380
+5501,419,Static (Reprise),318
+5502,1,Edge,238
+5503,211,Ghost Pt. II,327
+5504,1421,Night,336
+5505,4,Faith,210
+5506,674,Rain Pt. II,310
+5507,223,Dust (Reprise),350
+5508,28,Pulse Pt. II,95
+5509,158,Drive (Live),368
+5510,689,Edge,319
+5511,1424,Dust,372
+5512,300,Run Pt. II,269
+5513,53,Edge Pt. II,121
+5514,1216,Static (Live),279
+5515,1032,Bloom (Live),248
+5516,343,Wire (Reprise),155
+5517,6,Dream,337
+5518,1553,Gold Pt. II,280
+5519,350,Drive Pt. II,331
+5520,640,Fire (Live),328
+5521,301,Fire,202
+5522,229,Drive (Live),107
+5523,673,Faith,354
+5524,559,Pulse (Reprise),273
+5525,1,Dust (Reprise),317
+5526,1063,Gold (Live),188
+5527,10,Edge (Reprise),360
+5528,1223,Fire (Reprise),338
+5529,1179,Shadow (Live),321
+5530,386,Static (Reprise),286
+5531,1146,Static,200
+5532,1596,River (Live),303
+5533,100,Fire (Reprise),334
+5534,1547,River,322
+5535,7,Run,319
+5536,1954,Faith,158
+5537,713,Fire (Live),183
+5538,332,Rain,180
+5539,54,Drive,193
+5540,6,Night,168
+5541,695,Home (Live),212
+5542,288,Pulse Pt. II,300
+5543,1393,Bloom,288
+5544,1002,River Pt. II,96
+5545,237,Gold (Live),161
+5546,384,Home Pt. II,295
+5547,718,Ocean,141
+5548,237,Fire (Live),341
+5549,3,Waves,290
+5550,129,Edge Pt. II,379
+5551,566,Ocean Pt. II,269
+5552,28,Ghost,361
+5553,131,Wire,280
+5554,1637,Storm Pt. II,366
+5555,210,Wire,322
+5556,1885,Bones Pt. II,281
+5557,461,Ocean,312
+5558,813,Glass (Live),323
+5559,2,Glass (Reprise),187
+5560,1043,Shadow,161
+5561,125,Rain,133
+5562,1628,Fever,142
+5563,628,Sky Pt. II,307
+5564,1204,Home (Live),162
+5565,641,Glass (Reprise),342
+5566,495,Rain (Live),134
+5567,1298,Pulse,280
+5568,61,Wire (Reprise),152
+5569,308,Fever (Live),248
+5570,1,Dream (Reprise),194
+5571,588,Faith,354
+5572,1,Light (Reprise),260
+5573,64,Run,344
+5574,938,Drive Pt. II,171
+5575,928,Light,96
+5576,261,Run (Reprise),282
+5577,318,Pulse,366
+5578,38,Fever (Live),129
+5579,330,Shadow Pt. II,162
+5580,205,Edge (Reprise),104
+5581,253,Faith,302
+5582,401,Night (Live),236
+5583,106,Rain,298
+5584,572,Shadow (Reprise),269
+5585,1738,Drive (Live),191
+5586,657,Home,285
+5587,41,Smoke (Reprise),216
+5588,94,Waves (Live),368
+5589,364,Waves,140
+5590,226,Edge Pt. II,173
+5591,323,Ghost,133
+5592,235,Pulse (Live),146
+5593,1,Sky (Reprise),281
+5594,640,Shadow,349
+5595,896,Sky (Reprise),109
+5596,246,Sky,161
+5597,1440,Shadow,174
+5598,32,Glass Pt. II,211
+5599,1880,Waves,325
+5600,1383,Bloom,196
+5601,686,Faith (Reprise),353
+5602,1655,Rain (Live),270
+5603,1673,Glass Pt. II,158
+5604,1419,Run (Reprise),322
+5605,724,Run Pt. II,104
+5606,224,Wire (Reprise),330
+5607,1980,Drive,253
+5608,631,Rain Pt. II,334
+5609,680,Bloom,176
+5610,240,Gold,135
+5611,114,Smoke (Live),130
+5612,854,Rain Pt. II,335
+5613,112,Dust (Reprise),317
+5614,461,Waves (Reprise),227
+5615,808,Drive,196
+5616,1479,Heart Pt. II,331
+5617,55,Smoke (Reprise),287
+5618,25,Storm (Reprise),302
+5619,100,Faith Pt. II,360
+5620,1395,Edge,119
+5621,147,Faith,368
+5622,822,Heart,159
+5623,676,Drive (Reprise),309
+5624,1040,Shadow,241
+5625,9,Light (Live),276
+5626,457,Fever,160
+5627,329,Drive,165
+5628,137,Fire Pt. II,173
+5629,341,Shadow,213
+5630,1157,Shadow (Live),232
+5631,1665,Bloom,265
+5632,117,Fire (Reprise),153
+5633,68,Faith (Reprise),188
+5634,1662,Gold Pt. II,227
+5635,355,Fever Pt. II,101
+5636,545,Light,159
+5637,95,Sky,263
+5638,1941,Sky (Live),234
+5639,54,Static Pt. II,370
+5640,1392,Heart,260
+5641,937,Sky (Reprise),341
+5642,1272,Wire (Reprise),137
+5643,1490,Storm,105
+5644,56,Wire,178
+5645,433,Dust Pt. II,215
+5646,1,Gold Pt. II,198
+5647,634,Fire (Live),114
+5648,374,Waves,327
+5649,1496,Bones,254
+5650,408,Drive,345
+5651,203,Ghost Pt. II,121
+5652,62,Waves Pt. II,222
+5653,767,Dream (Reprise),168
+5654,1080,Dust,321
+5655,1791,Storm Pt. II,210
+5656,187,Sky,213
+5657,321,Night (Live),104
+5658,1458,Pulse Pt. II,188
+5659,61,Wire Pt. II,335
+5660,224,Glass,196
+5661,20,Ghost (Live),208
+5662,1746,Ghost,214
+5663,124,Pulse Pt. II,201
+5664,1944,Shadow,311
+5665,1429,Drive,173
+5666,1743,Drive (Reprise),106
+5667,581,Heart (Live),192
+5668,50,Waves (Reprise),218
+5669,5,Ghost Pt. II,132
+5670,32,Gold,162
+5671,1342,Ocean,344
+5672,268,Waves,277
+5673,1477,Ocean (Live),122
+5674,1828,Wire (Live),231
+5675,150,Heart,172
+5676,1791,Heart Pt. II,296
+5677,13,Drive,175
+5678,1465,Storm Pt. II,162
+5679,522,Ocean,113
+5680,12,Fever (Live),141
+5681,1353,Edge,271
+5682,1024,Light Pt. II,209
+5683,748,Dust Pt. II,225
+5684,761,Faith,335
+5685,958,Dream Pt. II,255
+5686,1803,Storm (Reprise),295
+5687,61,Bones,358
+5688,1924,Heart,304
+5689,1411,Ghost,315
+5690,36,Dream (Reprise),133
+5691,864,Night (Live),316
+5692,35,Ghost Pt. II,95
+5693,1766,Static (Reprise),255
+5694,48,Shadow Pt. II,255
+5695,870,Sky (Live),351
+5696,892,Wire Pt. II,310
+5697,425,Sky (Reprise),134
+5698,941,Drive,311
+5699,4,Light (Live),114
+5700,13,Dream,240
+5701,1074,Faith (Reprise),120
+5702,720,Dust,343
+5703,551,Bloom (Live),380
+5704,706,Dream (Live),114
+5705,862,Pulse (Reprise),292
+5706,548,Ghost (Live),303
+5707,1002,Smoke (Reprise),275
+5708,1336,Run (Live),275
+5709,5,Bones (Live),274
+5710,874,Heart,290
+5711,1152,Ocean (Reprise),369
+5712,290,Faith,185
+5713,1,Smoke,174
+5714,50,Waves (Reprise),95
+5715,26,Dust (Live),243
+5716,800,Static,329
+5717,353,Home Pt. II,104
+5718,100,Static (Live),109
+5719,5,Glass,299
+5720,1814,Sky (Reprise),361
+5721,683,Faith (Live),285
+5722,241,Dream Pt. II,240
+5723,84,Sky (Live),331
+5724,301,Run Pt. II,229
+5725,1782,River,289
+5726,1047,Smoke (Live),325
+5727,1509,Storm,267
+5728,1596,Faith (Reprise),138
+5729,252,Bones Pt. II,118
+5730,1266,Storm (Live),300
+5731,124,Home Pt. II,140
+5732,1679,Smoke,319
+5733,1738,Home (Live),103
+5734,37,Dust,365
+5735,368,Bloom Pt. II,204
+5736,990,Ghost (Reprise),341
+5737,1,Wire,197
+5738,491,Dream (Reprise),380
+5739,701,Fever,177
+5740,24,Bloom (Reprise),239
+5741,907,Glass (Reprise),101
+5742,42,Edge,124
+5743,1826,Fire Pt. II,243
+5744,2,Ocean Pt. II,124
+5745,696,Ocean Pt. II,111
+5746,887,Smoke,376
+5747,646,Bloom,348
+5748,113,Gold (Reprise),356
+5749,193,Fever,144
+5750,1,Gold,239
+5751,97,Ghost (Live),125
+5752,674,Light,244
+5753,50,Ghost Pt. II,252
+5754,1945,Sky,346
+5755,23,Waves Pt. II,306
+5756,342,Ocean Pt. II,293
+5757,767,Fire (Live),194
+5758,545,Storm,288
+5759,227,Rain,326
+5760,799,Faith Pt. II,123
+5761,33,Light,114
+5762,1608,Fire,241
+5763,293,Shadow Pt. II,334
+5764,69,Static,135
+5765,539,Night Pt. II,117
+5766,21,Bloom Pt. II,359
+5767,1193,Edge,354
+5768,10,Light Pt. II,301
+5769,1008,Bones,153
+5770,95,Edge,160
+5771,613,Fever (Live),236
+5772,3,Fever (Live),380
+5773,347,Gold,262
+5774,306,Fire (Reprise),260
+5775,1314,Bloom (Live),239
+5776,49,Drive Pt. II,169
+5777,964,Rain Pt. II,171
+5778,593,Pulse (Live),296
+5779,120,Home,331
+5780,12,Ghost (Reprise),282
+5781,1779,Shadow,151
+5782,968,Glass,289
+5783,798,Night (Reprise),157
+5784,731,Pulse,222
+5785,335,Night (Live),291
+5786,140,Run,142
+5787,645,Edge (Live),158
+5788,1328,Bloom,159
+5789,1435,Dust Pt. II,288
+5790,41,Night (Live),250
+5791,335,Dust (Reprise),377
+5792,168,Night,118
+5793,13,Ghost Pt. II,142
+5794,532,Home,151
+5795,803,Edge (Live),254
+5796,1699,Light Pt. II,213
+5797,810,Rain Pt. II,322
+5798,894,Edge (Live),253
+5799,3,Drive (Reprise),279
+5800,656,Bones,235
+5801,1302,Wire,292
+5802,176,Static,352
+5803,91,Static (Live),106
+5804,138,Home,276
+5805,148,Faith (Reprise),337
+5806,420,Fire,336
+5807,1250,Sky Pt. II,327
+5808,2,Dust Pt. II,204
+5809,142,Edge (Reprise),363
+5810,731,Static,212
+5811,23,Ghost (Live),212
+5812,167,Gold (Live),190
+5813,1857,Bloom (Reprise),131
+5814,1,Light (Reprise),180
+5815,246,Bones (Reprise),128
+5816,5,Waves (Live),345
+5817,16,Gold,113
+5818,1986,Run,302
+5819,175,Heart Pt. II,143
+5820,103,Rain Pt. II,114
+5821,1,Gold Pt. II,238
+5822,1808,Static Pt. II,299
+5823,181,Static (Live),288
+5824,1333,Faith (Live),234
+5825,535,Smoke Pt. II,334
+5826,329,Light,149
+5827,1698,Light,328
+5828,1,Wire (Reprise),131
+5829,1804,Static (Reprise),208
+5830,197,Heart (Reprise),253
+5831,1309,Sky,113
+5832,22,Static (Live),132
+5833,659,Static,311
+5834,1971,Bloom,237
+5835,58,Sky,142
+5836,173,Pulse Pt. II,277
+5837,358,Ocean (Live),238
+5838,109,Ghost,360
+5839,1068,Drive (Live),270
+5840,105,Storm,150
+5841,1341,Fever,214
+5842,1645,Storm,123
+5843,966,Drive (Live),187
+5844,1921,Gold (Reprise),204
+5845,1030,Dust (Reprise),339
+5846,111,Heart (Reprise),327
+5847,1511,Home (Live),313
+5848,150,Waves,348
+5849,1727,Waves,195
+5850,1354,Wire (Live),364
+5851,1881,Gold Pt. II,219
+5852,48,Bloom (Live),340
+5853,613,Night (Reprise),142
+5854,1965,Pulse,218
+5855,81,Pulse (Live),158
+5856,1684,Faith (Reprise),294
+5857,371,Static,282
+5858,822,Storm (Live),339
+5859,1361,Edge,331
+5860,29,Sky,157
+5861,230,Gold,296
+5862,622,Waves (Live),191
+5863,310,Storm Pt. II,300
+5864,573,Home (Live),324
+5865,1763,Light,262
+5866,1,Storm (Reprise),213
+5867,126,Sky,162
+5868,1050,Fever,297
+5869,1862,Gold (Live),280
+5870,731,Ocean,123
+5871,772,Ocean,183
+5872,1,Gold,136
+5873,891,Wire,123
+5874,360,Run Pt. II,307
+5875,423,Run (Live),227
+5876,1874,Wire Pt. II,358
+5877,1796,Run,213
+5878,905,Light,379
+5879,859,Smoke,193
+5880,888,Smoke Pt. II,287
+5881,780,Bloom (Live),302
+5882,78,Fever,206
+5883,140,Run,229
+5884,488,Smoke,333
+5885,790,Heart,306
+5886,1880,Edge Pt. II,309
+5887,39,Run (Live),131
+5888,599,Faith (Live),166
+5889,92,Light (Reprise),136
+5890,1352,Smoke (Reprise),157
+5891,8,Fever (Reprise),209
+5892,49,Bloom,306
+5893,953,Pulse,318
+5894,359,Sky,191
+5895,699,Ocean (Live),306
+5896,378,Edge (Reprise),102
+5897,44,Bloom,129
+5898,1079,Waves (Live),186
+5899,1244,Ocean,368
+5900,1297,Fire (Reprise),147
+5901,1578,Rain (Reprise),218
+5902,136,Static (Live),259
+5903,1754,Edge,255
+5904,344,Rain (Live),226
+5905,936,Pulse Pt. II,237
+5906,1285,Faith,314
+5907,379,Faith (Live),152
+5908,12,Edge,208
+5909,364,Ghost,107
+5910,2,Sky (Live),350
+5911,1415,Fever,257
+5912,706,Waves Pt. II,123
+5913,977,Faith (Reprise),180
+5914,564,Faith (Reprise),121
+5915,667,Rain Pt. II,172
+5916,1823,Light Pt. II,215
+5917,28,Static,186
+5918,313,Dust (Reprise),106
+5919,73,Home,355
+5920,573,Drive,98
+5921,205,Rain (Live),345
+5922,1042,Static,195
+5923,1909,Sky Pt. II,256
+5924,10,Faith Pt. II,169
+5925,146,Pulse (Reprise),138
+5926,460,Run,205
+5927,1,Gold (Reprise),365
+5928,1849,Bones,296
+5929,1490,Heart (Reprise),148
+5930,267,Dream,379
+5931,85,Drive,110
+5932,590,Wire,280
+5933,3,Gold,355
+5934,669,Waves,180
+5935,1977,Heart Pt. II,166
+5936,100,Smoke (Reprise),182
+5937,4,Wire,336
+5938,551,Night (Live),137
+5939,106,Rain (Reprise),313
+5940,594,Storm Pt. II,171
+5941,446,Rain,98
+5942,404,Run (Live),106
+5943,38,Glass Pt. II,335
+5944,382,Pulse,177
+5945,975,Fever (Live),202
+5946,213,Heart (Reprise),175
+5947,250,Sky Pt. II,141
+5948,1,Night,281
+5949,527,Run,250
+5950,1182,Waves (Live),160
+5951,1539,Fire (Reprise),201
+5952,1,Waves,309
+5953,37,Light (Reprise),218
+5954,48,Ocean,365
+5955,996,Ghost,192
+5956,933,Night Pt. II,235
+5957,219,Home (Reprise),199
+5958,1924,River,167
+5959,2,Edge (Live),152
+5960,1007,Edge (Reprise),208
+5961,1412,Dream (Reprise),313
+5962,1399,Sky (Reprise),336
+5963,1,Dust Pt. II,200
+5964,130,Edge,237
+5965,1778,Pulse,294
+5966,306,Dream (Reprise),332
+5967,941,Light,242
+5968,611,Drive Pt. II,146
+5969,480,Ocean,248
+5970,1788,Fire (Live),182
+5971,688,Smoke,246
+5972,258,Dream,257
+5973,856,Bloom,303
+5974,1914,Sky (Live),307
+5975,30,Dream,178
+5976,278,Waves Pt. II,220
+5977,36,Waves,377
+5978,507,Shadow Pt. II,375
+5979,840,Home (Reprise),250
+5980,1698,Ghost Pt. II,124
+5981,494,Waves Pt. II,302
+5982,1114,Rain Pt. II,196
+5983,5,Sky Pt. II,149
+5984,1674,Run,176
+5985,204,Bloom Pt. II,317
+5986,429,Bloom,373
+5987,63,Glass (Live),115
+5988,1934,Ghost,236
+5989,1,Glass (Live),216
+5990,1651,Light Pt. II,278
+5991,1588,Wire (Live),354
+5992,444,Light (Live),373
+5993,1278,Bones,253
+5994,64,Bloom,207
+5995,1842,Storm Pt. II,246
+5996,712,Night Pt. II,187
+5997,1085,Shadow Pt. II,275
+5998,393,River (Reprise),322
+5999,738,Fever (Live),140
+6000,1234,Dream,375
+6001,1005,Ghost,264
+6002,1888,Static (Reprise),321
+6003,212,Edge Pt. II,148
+6004,1,Run (Reprise),277
+6005,432,Smoke (Live),114
+6006,1543,Wire,180
+6007,1207,Rain,198
+6008,709,Gold (Live),287
+6009,1676,Shadow,195
+6010,375,Pulse (Reprise),131
+6011,809,Fire (Live),359
+6012,1042,River (Live),98
+6013,158,Night (Reprise),149
+6014,1119,Dust,340
+6015,33,River (Live),148
+6016,969,Heart Pt. II,119
+6017,90,Wire,343
+6018,1556,Dust (Live),275
+6019,528,Bloom,357
+6020,851,Gold (Live),374
+6021,1205,Faith Pt. II,334
+6022,6,Gold,99
+6023,443,Heart,349
+6024,758,River Pt. II,247
+6025,196,Wire Pt. II,224
+6026,154,Edge Pt. II,117
+6027,677,Static (Reprise),182
+6028,37,Dust (Reprise),270
+6029,178,Drive,326
+6030,1975,Bloom Pt. II,150
+6031,2,Waves (Reprise),227
+6032,673,Ghost Pt. II,358
+6033,532,Home (Live),122
+6034,992,Static (Live),314
+6035,1463,Storm (Live),325
+6036,1700,Smoke,349
+6037,888,Ocean (Reprise),377
+6038,455,Run (Reprise),253
+6039,1965,Bloom,114
+6040,7,Fever,321
+6041,1301,Heart,333
+6042,18,Static (Reprise),193
+6043,825,Ocean,96
+6044,572,Fever (Live),293
+6045,45,River,196
+6046,207,Waves (Live),101
+6047,335,Ghost,269
+6048,222,Fire (Live),117
+6049,101,Dust,165
+6050,199,Bloom (Reprise),176
+6051,197,Static,264
+6052,163,Wire,325
+6053,707,Fire Pt. II,122
+6054,1877,Home,220
+6055,475,Pulse (Reprise),244
+6056,218,Bones (Live),112
+6057,1010,River,255
+6058,966,Storm Pt. II,116
+6059,4,Fire,153
+6060,11,Fever Pt. II,309
+6061,1757,Drive Pt. II,279
+6062,1278,River Pt. II,295
+6063,24,Dream,222
+6064,18,Night (Live),170
+6065,1421,Fever,261
+6066,1081,Light (Reprise),147
+6067,1512,Fire,372
+6068,862,Heart,108
+6069,176,Storm (Reprise),309
+6070,124,Glass Pt. II,97
+6071,274,Pulse Pt. II,269
+6072,6,River Pt. II,303
+6073,368,Home Pt. II,350
+6074,1181,Fever (Reprise),254
+6075,108,Wire,165
+6076,1472,Fever (Reprise),193
+6077,8,River (Live),305
+6078,540,Shadow,220
+6079,285,Gold (Live),167
+6080,1,Bones (Live),189
+6081,637,Fire,286
+6082,321,Ocean,329
+6083,3,Faith (Live),331
+6084,1829,Light,150
+6085,7,Rain,201
+6086,749,Pulse Pt. II,329
+6087,453,Bones (Live),178
+6088,67,Dream (Reprise),132
+6089,941,Glass,213
+6090,1098,River,175
+6091,1227,River (Reprise),170
+6092,1446,Dream,209
+6093,15,Light (Reprise),183
+6094,1500,Bones,159
+6095,109,Fire (Live),332
+6096,67,Static Pt. II,122
+6097,770,Ocean Pt. II,260
+6098,574,Fever (Live),322
+6099,1587,Wire,169
+6100,75,Shadow (Reprise),176
+6101,1380,Waves (Live),108
+6102,356,Run,378
+6103,134,Shadow Pt. II,309
+6104,672,Storm (Live),165
+6105,483,Dust Pt. II,101
+6106,348,Edge (Live),104
+6107,1571,Heart (Reprise),230
+6108,966,Static,226
+6109,63,Bloom Pt. II,331
+6110,606,Home (Reprise),223
+6111,600,Fever (Reprise),369
+6112,390,Pulse,234
+6113,459,Bones Pt. II,329
+6114,1977,Faith,139
+6115,529,Fire (Live),327
+6116,188,Fire (Live),299
+6117,1266,Smoke,164
+6118,1597,Smoke,131
+6119,133,Waves (Reprise),319
+6120,234,Light,347
+6121,1773,Run (Live),112
+6122,1062,Ocean (Reprise),298
+6123,1,Glass (Live),198
+6124,286,Run (Reprise),336
+6125,1405,Edge (Live),127
+6126,679,Fire (Reprise),192
+6127,1159,Dream,229
+6128,938,Fire (Live),216
+6129,14,Storm Pt. II,299
+6130,15,Wire,138
+6131,928,Sky (Live),379
+6132,388,Light (Live),155
+6133,959,Fever,299
+6134,270,Fever,115
+6135,843,Fever (Reprise),123
+6136,7,Fever Pt. II,210
+6137,1902,Ghost (Reprise),285
+6138,714,Dust (Reprise),326
+6139,841,Waves,245
+6140,897,Bones,262
+6141,3,Run,95
+6142,6,Shadow (Reprise),149
+6143,1087,Fever (Live),109
+6144,1,Dust,119
+6145,885,Fire Pt. II,337
+6146,990,Rain,184
+6147,1,Shadow,183
+6148,266,Sky (Reprise),337
+6149,910,Pulse (Reprise),265
+6150,1508,Heart,311
+6151,1504,Ocean (Live),326
+6152,130,Dust Pt. II,180
+6153,295,Storm,227
+6154,7,Night,137
+6155,26,Gold Pt. II,203
+6156,4,Static Pt. II,282
+6157,114,Run,212
+6158,1247,Edge (Reprise),297
+6159,1191,Dust (Live),324
+6160,27,Gold (Live),287
+6161,1403,Faith,258
+6162,1177,Ocean (Reprise),329
+6163,865,Drive (Live),280
+6164,758,Smoke Pt. II,295
+6165,13,Smoke (Live),234
+6166,3,River (Live),124
+6167,507,Home Pt. II,182
+6168,909,Drive,322
+6169,219,Pulse Pt. II,380
+6170,67,Bones,286
+6171,202,Faith,320
+6172,24,Dust (Live),154
+6173,1661,Run,360
+6174,1852,Storm,223
+6175,1610,Bones (Reprise),378
+6176,712,Night Pt. II,179
+6177,255,Run,305
+6178,888,Dream (Live),121
+6179,1047,Bloom (Reprise),196
+6180,961,Heart Pt. II,367
+6181,1566,Light,170
+6182,141,Night (Reprise),272
+6183,879,Sky (Reprise),163
+6184,1451,Light Pt. II,246
+6185,1354,Glass,359
+6186,1698,Edge (Reprise),375
+6187,1032,Edge,167
+6188,443,Run Pt. II,225
+6189,157,Sky (Live),251
+6190,174,Gold,221
+6191,465,Static,375
+6192,1948,Pulse (Reprise),187
+6193,370,Run Pt. II,329
+6194,226,Rain (Reprise),119
+6195,237,Wire Pt. II,168
+6196,360,Sky,314
+6197,538,Sky (Live),327
+6198,551,River (Live),335
+6199,156,Ocean Pt. II,357
+6200,1151,Pulse (Reprise),130
+6201,1,Ghost Pt. II,164
+6202,1965,Dust (Live),204
+6203,956,Bones,317
+6204,222,Rain (Reprise),127
+6205,88,Waves (Live),287
+6206,727,Ghost (Live),151
+6207,1417,Fire Pt. II,365
+6208,458,Drive Pt. II,219
+6209,332,Bones Pt. II,130
+6210,615,Storm (Reprise),300
+6211,984,Fire,217
+6212,1867,Edge,333
+6213,225,Light (Reprise),224
+6214,1502,Smoke,213
+6215,3,Dream (Reprise),161
+6216,117,Static Pt. II,122
+6217,1845,Home (Reprise),185
+6218,10,Wire (Reprise),306
+6219,162,Heart,328
+6220,351,Edge Pt. II,127
+6221,34,Wire,134
+6222,976,Home (Live),346
+6223,622,Glass,344
+6224,1643,Glass,308
+6225,972,Run Pt. II,247
+6226,1486,Storm (Live),264
+6227,284,Smoke (Reprise),276
+6228,1005,Bones Pt. II,246
+6229,1731,Run (Live),179
+6230,927,Heart (Live),185
+6231,12,Ocean,182
+6232,994,Night (Live),290
+6233,4,Bones (Live),256
+6234,149,Bloom (Live),364
+6235,62,Faith Pt. II,351
+6236,1961,Rain (Live),324
+6237,48,Shadow Pt. II,219
+6238,1411,Run,180
+6239,585,Bloom (Live),330
+6240,88,Run,176
+6241,1505,Light,290
+6242,1922,Smoke (Reprise),159
+6243,1728,Wire (Reprise),341
+6244,38,Glass (Reprise),372
+6245,70,Waves Pt. II,168
+6246,1092,Smoke (Reprise),109
+6247,45,Dust,353
+6248,630,Fever (Reprise),232
+6249,1831,Static,98
+6250,887,Bones,211
+6251,142,Bloom,272
+6252,462,Bloom Pt. II,270
+6253,75,Bones,161
+6254,500,Edge (Reprise),113
+6255,219,Shadow Pt. II,268
+6256,997,Smoke Pt. II,335
+6257,1773,Home,331
+6258,58,Ghost,271
+6259,1704,Bloom (Reprise),106
+6260,1244,Drive,116
+6261,220,Faith,267
+6262,544,Drive (Reprise),209
+6263,1593,River (Reprise),329
+6264,172,Heart,148
+6265,1886,Bones (Reprise),370
+6266,259,Edge,310
+6267,320,Heart Pt. II,330
+6268,306,Ghost (Live),270
+6269,1,Gold (Live),237
+6270,1114,Smoke Pt. II,315
+6271,86,Fever,186
+6272,1862,Sky,178
+6273,726,Drive (Live),275
+6274,1686,Glass (Reprise),319
+6275,870,Light,311
+6276,918,Rain,229
+6277,1413,Ocean (Live),237
+6278,151,Rain (Reprise),344
+6279,810,Bones,260
+6280,15,Home,119
+6281,664,Ghost,109
+6282,117,Waves,353
+6283,1504,Fever,287
+6284,101,Fire (Live),277
+6285,781,Bones (Live),259
+6286,3,Glass,103
+6287,1341,Dream Pt. II,200
+6288,1404,Static Pt. II,196
+6289,421,Ocean (Reprise),161
+6290,483,Heart (Reprise),356
+6291,11,Faith (Reprise),258
+6292,740,Gold Pt. II,283
+6293,892,Static (Live),246
+6294,233,Storm (Reprise),270
+6295,276,Sky (Live),283
+6296,211,Light Pt. II,217
+6297,36,Waves (Reprise),137
+6298,181,Static,281
+6299,1612,Bloom Pt. II,209
+6300,1775,Sky Pt. II,255
+6301,42,Fire Pt. II,126
+6302,833,Static (Live),351
+6303,312,Rain,255
+6304,745,Dream,189
+6305,1386,Run Pt. II,286
+6306,1010,Fever Pt. II,258
+6307,1293,Fire,115
+6308,449,Wire,292
+6309,1555,Faith (Live),332
+6310,527,Home,375
+6311,1810,Fire Pt. II,191
+6312,934,Bloom Pt. II,218
+6313,1235,Rain,240
+6314,1086,Drive,183
+6315,1995,River,318
+6316,830,Ghost Pt. II,106
+6317,17,River Pt. II,140
+6318,1625,Bloom (Live),280
+6319,251,Waves,257
+6320,8,River (Live),108
+6321,739,Drive (Reprise),224
+6322,1282,Run,216
+6323,183,Fire Pt. II,99
+6324,1621,Run (Live),139
+6325,84,Wire,249
+6326,138,Dust,352
+6327,448,Waves Pt. II,198
+6328,1177,Home (Live),316
+6329,1594,Waves,313
+6330,16,Glass (Reprise),347
+6331,1343,Ghost Pt. II,154
+6332,46,Faith,179
+6333,1559,Sky,199
+6334,1976,Smoke,115
+6335,702,Run Pt. II,251
+6336,53,Glass,364
+6337,619,Sky,365
+6338,670,Waves,306
+6339,50,Drive Pt. II,154
+6340,24,Bloom (Live),113
+6341,10,Smoke,206
+6342,309,Home Pt. II,200
+6343,1840,Dream (Reprise),214
+6344,1553,Faith (Reprise),299
+6345,1967,Fever,130
+6346,1,Fever,206
+6347,1627,Waves (Live),142
+6348,1577,Sky,340
+6349,207,Drive,110
+6350,1044,Dream,176
+6351,149,Light,229
+6352,370,River Pt. II,347
+6353,1600,Run Pt. II,338
+6354,238,Faith (Reprise),348
+6355,1129,Static Pt. II,173
+6356,47,Storm (Reprise),133
+6357,1143,Bloom (Reprise),201
+6358,2,Dream (Reprise),195
+6359,1842,Night (Reprise),352
+6360,18,Dust,123
+6361,1908,Ocean (Reprise),110
+6362,750,Home (Live),200
+6363,319,Shadow (Reprise),331
+6364,239,Light,238
+6365,1489,Gold (Live),298
+6366,121,Gold (Live),165
+6367,96,Faith,331
+6368,487,Shadow,257
+6369,1222,Smoke,348
+6370,151,Edge,119
+6371,79,Glass (Reprise),188
+6372,93,Home Pt. II,110
+6373,229,Wire (Reprise),368
+6374,172,Faith (Reprise),372
+6375,610,Waves (Live),182
+6376,225,Ghost (Reprise),97
+6377,486,Bloom (Live),167
+6378,1669,Smoke Pt. II,167
+6379,606,Night Pt. II,267
+6380,254,Dust Pt. II,152
+6381,1184,Home (Live),310
+6382,1859,Wire,254
+6383,1212,Smoke,215
+6384,589,Bones (Reprise),200
+6385,77,Glass (Reprise),193
+6386,566,Fire,111
+6387,339,Pulse,319
+6388,194,Storm (Live),310
+6389,536,Wire Pt. II,340
+6390,20,Waves Pt. II,213
+6391,34,Fever,299
+6392,419,Ghost,271
+6393,392,Rain (Live),299
+6394,136,Shadow,357
+6395,527,Drive,151
+6396,129,Dust Pt. II,135
+6397,64,Storm (Reprise),152
+6398,1013,Waves Pt. II,289
+6399,343,Run,290
+6400,189,Dream,110
+6401,1540,Edge,133
+6402,739,Run (Live),299
+6403,1226,Dust,269
+6404,288,Ocean Pt. II,274
+6405,1100,Pulse,351
+6406,514,Ghost (Reprise),225
+6407,500,Edge,140
+6408,79,Pulse,234
+6409,158,Heart Pt. II,268
+6410,251,Edge (Live),305
+6411,2,Wire (Reprise),213
+6412,18,Light,306
+6413,47,Heart,171
+6414,284,Ghost (Live),336
+6415,954,Pulse,322
+6416,306,Dust,366
+6417,271,Ghost (Live),123
+6418,1404,River Pt. II,325
+6419,76,Light (Live),110
+6420,659,Faith (Live),303
+6421,3,Night Pt. II,153
+6422,340,Run,227
+6423,116,Edge,365
+6424,632,Heart Pt. II,191
+6425,1322,Edge (Reprise),112
+6426,60,Light (Reprise),344
+6427,1016,River Pt. II,266
+6428,186,Waves,187
+6429,131,Sky Pt. II,293
+6430,217,Bones (Live),165
+6431,1925,Bloom,338
+6432,1428,Bloom Pt. II,161
+6433,57,Fever Pt. II,98
+6434,345,Light,129
+6435,84,Heart (Reprise),251
+6436,878,Static (Live),240
+6437,685,Waves Pt. II,214
+6438,1333,Ocean,203
+6439,1356,Glass,311
+6440,735,Pulse (Live),141
+6441,6,Night,322
+6442,619,Light (Reprise),147
+6443,162,Fire (Live),267
+6444,1813,Static (Reprise),217
+6445,1528,Shadow Pt. II,249
+6446,17,Glass Pt. II,242
+6447,197,Rain,274
+6448,1240,Faith,372
+6449,468,Home,368
+6450,1017,Wire (Reprise),302
+6451,659,Night (Reprise),379
+6452,5,Dream,165
+6453,287,Bones Pt. II,328
+6454,19,Waves (Reprise),137
+6455,629,Ocean (Live),128
+6456,1498,Bloom (Live),334
+6457,1250,Shadow (Live),237
+6458,476,Run,156
+6459,29,Dream (Reprise),248
+6460,130,Gold Pt. II,136
+6461,1467,Dream (Live),218
+6462,419,Shadow (Live),250
+6463,1525,Rain Pt. II,345
+6464,1683,Home (Live),267
+6465,117,Waves,342
+6466,911,Drive (Live),348
+6467,7,Static,156
+6468,233,Heart,183
+6469,50,Ocean,379
+6470,607,Bloom,178
+6471,330,Faith,125
+6472,887,Sky (Reprise),305
+6473,45,Dust,315
+6474,604,Storm,205
+6475,837,Bloom (Live),279
+6476,336,Static,301
+6477,36,Faith (Live),150
+6478,1375,Faith,191
+6479,1,Night (Reprise),105
+6480,1315,Static,344
+6481,557,Smoke,357
+6482,1690,Faith (Reprise),317
+6483,102,Faith (Live),113
+6484,652,Fever,358
+6485,510,Ghost Pt. II,174
+6486,484,Night (Reprise),250
+6487,1498,Glass (Reprise),185
+6488,242,Sky (Reprise),338
+6489,907,Wire Pt. II,232
+6490,312,Wire Pt. II,321
+6491,444,Fire (Reprise),279
+6492,17,Night Pt. II,356
+6493,22,Rain (Live),233
+6494,667,Fever (Reprise),96
+6495,76,Edge,265
+6496,1140,Faith,126
+6497,1902,Rain (Reprise),298
+6498,7,Sky,159
+6499,880,Edge (Reprise),225
+6500,1817,Storm,285
+6501,117,Static,111
+6502,1203,Static Pt. II,115
+6503,104,Dust (Reprise),139
+6504,236,Bones (Live),171
+6505,320,Pulse (Reprise),340
+6506,32,Storm,380
+6507,1156,Home (Reprise),107
+6508,1414,Shadow Pt. II,202
+6509,722,Gold (Reprise),201
+6510,486,Home,213
+6511,34,Home Pt. II,367
+6512,51,Storm (Reprise),361
+6513,40,Ghost (Reprise),207
+6514,70,Fever,201
+6515,109,Dream,212
+6516,1360,Waves (Reprise),122
+6517,961,Light (Live),254
+6518,126,Fire,112
+6519,1,Home (Reprise),196
+6520,1574,Home,195
+6521,800,Night,370
+6522,89,Wire (Live),238
+6523,806,Storm (Reprise),137
+6524,834,Fire Pt. II,375
+6525,146,Heart,207
+6526,702,Static,285
+6527,457,Faith,310
+6528,584,River (Reprise),292
+6529,1426,Drive Pt. II,277
+6530,1060,Drive Pt. II,168
+6531,480,Dream Pt. II,371
+6532,430,Wire,175
+6533,2,Bones Pt. II,200
+6534,792,Waves,325
+6535,368,Home (Live),366
+6536,84,Storm (Live),162
+6537,92,Smoke (Live),114
+6538,418,Ghost (Live),334
+6539,1488,Night (Live),203
+6540,2,Run Pt. II,179
+6541,520,Dream (Live),310
+6542,1215,Storm Pt. II,110
+6543,1,Fire Pt. II,318
+6544,328,Bones (Live),113
+6545,100,Gold (Reprise),247
+6546,444,Fever (Reprise),247
+6547,666,Bloom (Live),367
+6548,41,Bones,278
+6549,16,Dust (Live),95
+6550,225,Ghost (Live),253
+6551,291,Fire (Reprise),173
+6552,249,Dream Pt. II,300
+6553,174,Ghost (Reprise),307
+6554,729,Ghost (Live),267
+6555,1,Sky Pt. II,379
+6556,206,River Pt. II,241
+6557,380,Bones Pt. II,283
+6558,442,Home,357
+6559,2,Fever,171
+6560,1,Dust,169
+6561,1768,Dust (Reprise),289
+6562,99,Night (Reprise),180
+6563,863,Storm (Reprise),331
+6564,58,Home,199
+6565,409,Drive (Live),204
+6566,364,Sky,295
+6567,674,Light,112
+6568,183,Sky,360
+6569,1037,Bones (Reprise),106
+6570,87,Dust (Reprise),173
+6571,186,Bones Pt. II,324
+6572,1573,Faith (Live),196
+6573,529,Night (Reprise),280
+6574,17,Heart Pt. II,315
+6575,1239,Wire,106
+6576,492,Sky,307
+6577,816,Drive Pt. II,150
+6578,246,Light Pt. II,346
+6579,1025,Bloom,309
+6580,1396,Bones (Live),225
+6581,949,Fever,214
+6582,1180,Glass (Reprise),124
+6583,35,Dust Pt. II,110
+6584,303,Night Pt. II,271
+6585,74,Run (Live),372
+6586,1096,Wire Pt. II,321
+6587,559,Run (Live),371
+6588,1908,Smoke,235
+6589,252,Ghost Pt. II,301
+6590,767,Smoke Pt. II,352
+6591,50,Shadow (Reprise),260
+6592,115,Shadow,356
+6593,832,Edge (Live),294
+6594,1288,Pulse (Reprise),179
+6595,178,Pulse,213
+6596,559,Storm Pt. II,263
+6597,70,Rain,147
+6598,303,Night Pt. II,215
+6599,9,Smoke (Reprise),361
+6600,88,Glass,253
+6601,170,Bones (Live),313
+6602,691,Light Pt. II,125
+6603,324,Home (Reprise),320
+6604,371,Pulse (Reprise),157
+6605,364,Night,190
+6606,1321,Rain,117
+6607,1058,Faith,302
+6608,1918,Waves Pt. II,377
+6609,1009,Wire (Reprise),130
+6610,1631,Heart (Live),117
+6611,31,Shadow Pt. II,361
+6612,93,Sky,285
+6613,347,Fire (Live),300
+6614,1329,Light,358
+6615,1123,Ocean Pt. II,108
+6616,230,Rain (Live),341
+6617,1,Home (Live),110
+6618,1464,Run,276
+6619,18,Edge (Reprise),372
+6620,625,Run Pt. II,292
+6621,715,Dust,154
+6622,783,Home (Reprise),286
+6623,226,Shadow Pt. II,143
+6624,100,Night (Live),305
+6625,14,Glass (Reprise),316
+6626,12,Wire (Reprise),98
+6627,825,Glass,170
+6628,1001,Sky,380
+6629,1,Waves Pt. II,146
+6630,15,Sky (Reprise),207
+6631,12,Home,194
+6632,250,Pulse (Live),164
+6633,1520,Shadow (Live),230
+6634,1782,Shadow,204
+6635,1751,Fever,336
+6636,546,Fever Pt. II,273
+6637,1027,Gold,225
+6638,303,Glass,149
+6639,1639,Run,162
+6640,845,Dust,125
+6641,1987,Gold (Live),284
+6642,203,Run (Reprise),142
+6643,28,Rain,315
+6644,588,Shadow,157
+6645,1492,Night,212
+6646,1424,Edge (Live),208
+6647,67,Home,277
+6648,1183,River (Live),164
+6649,1242,Shadow (Reprise),208
+6650,1332,Dream Pt. II,269
+6651,616,Sky (Reprise),353
+6652,1986,Waves (Live),148
+6653,1554,Edge,293
+6654,652,Heart,302
+6655,5,Edge (Live),242
+6656,237,Storm,140
+6657,1139,Run,206
+6658,1,Wire (Reprise),157
+6659,1205,Gold Pt. II,380
+6660,129,Faith,303
+6661,1537,Bloom,133
+6662,500,Waves (Live),147
+6663,1295,Pulse,377
+6664,150,Bloom,261
+6665,641,Pulse Pt. II,275
+6666,1,Light (Reprise),265
+6667,3,Bloom (Live),162
+6668,138,Waves (Reprise),298
+6669,622,Bones (Live),374
+6670,654,Bloom Pt. II,115
+6671,41,Fever Pt. II,235
+6672,41,Run Pt. II,103
+6673,258,Drive (Live),321
+6674,200,Bones,192
+6675,166,Night (Live),302
+6676,732,Faith (Reprise),271
+6677,19,Home,241
+6678,551,Fever,300
+6679,1958,Dream (Reprise),287
+6680,679,Smoke Pt. II,102
+6681,34,Fire (Reprise),323
+6682,30,Gold,294
+6683,1182,Gold,371
+6684,1,Gold (Reprise),192
+6685,546,Drive (Live),233
+6686,1536,Wire (Reprise),306
+6687,32,Fever,284
+6688,1409,Gold,346
+6689,5,Bloom Pt. II,127
+6690,1813,Storm (Reprise),200
+6691,208,Run,235
+6692,232,Rain,269
+6693,1382,Bloom (Reprise),95
+6694,1111,Smoke Pt. II,362
+6695,191,Bloom (Live),294
+6696,65,Run (Reprise),280
+6697,231,Edge,171
+6698,1650,Light Pt. II,211
+6699,1179,Ocean,191
+6700,531,Dust,285
+6701,217,Bones,212
+6702,118,Drive,159
+6703,1,Dust,138
+6704,147,Fire (Live),227
+6705,1053,Dust,236
+6706,158,Waves,110
+6707,1716,Wire (Live),343
+6708,141,Smoke,195
+6709,1535,Night (Reprise),341
+6710,46,River (Live),250
+6711,19,Shadow,153
+6712,44,Bones (Live),142
+6713,776,Home (Reprise),359
+6714,24,Run (Live),102
+6715,294,Shadow (Live),254
+6716,237,Rain (Reprise),332
+6717,1140,Smoke (Live),317
+6718,923,Wire,280
+6719,408,Smoke (Reprise),239
+6720,1503,Faith Pt. II,308
+6721,505,Home Pt. II,367
+6722,1122,Fire,347
+6723,198,Bloom,246
+6724,33,Dust,259
+6725,28,Home Pt. II,333
+6726,1147,Smoke (Live),378
+6727,5,Light Pt. II,222
+6728,268,Pulse Pt. II,378
+6729,70,Dust (Live),336
+6730,1949,Rain,320
+6731,379,Gold (Reprise),288
+6732,567,Waves,371
+6733,180,Glass (Reprise),351
+6734,1046,Static,161
+6735,197,Shadow (Reprise),131
+6736,1028,Night,294
+6737,731,Glass Pt. II,147
+6738,314,Storm,143
+6739,463,Night,246
+6740,133,Waves,229
+6741,808,Ghost,157
+6742,14,Light (Reprise),241
+6743,699,Storm,290
+6744,1003,Drive Pt. II,254
+6745,92,Pulse,340
+6746,935,Dream,280
+6747,1341,Ghost,236
+6748,1741,Wire (Live),179
+6749,1418,Sky (Reprise),334
+6750,2,Light,118
+6751,1254,Dust,249
+6752,182,Ghost Pt. II,349
+6753,983,Storm (Live),377
+6754,787,Waves (Reprise),366
+6755,18,Smoke (Live),338
+6756,6,Smoke (Reprise),161
+6757,656,Dream Pt. II,173
+6758,131,Fever (Live),328
+6759,531,Bones,346
+6760,1506,Drive (Live),202
+6761,52,Home,190
+6762,207,Ghost (Live),380
+6763,1,Shadow (Reprise),325
+6764,1923,Home,363
+6765,618,Home (Reprise),253
+6766,1046,Static (Reprise),349
+6767,422,Pulse,208
+6768,339,Gold (Reprise),275
+6769,1,Gold,325
+6770,53,Gold,376
+6771,29,Edge,187
+6772,33,Wire (Live),203
+6773,346,Edge (Live),370
+6774,618,Rain (Reprise),228
+6775,36,Faith (Reprise),228
+6776,717,Waves,196
+6777,1643,Edge,279
+6778,1994,Heart (Live),315
+6779,878,River,113
+6780,872,Gold (Reprise),298
+6781,590,Shadow Pt. II,213
+6782,82,Dream,230
+6783,543,Home Pt. II,236
+6784,17,River (Live),361
+6785,1927,Night Pt. II,316
+6786,48,Storm,228
+6787,2,Rain,294
+6788,438,Dust,140
+6789,189,Fever,210
+6790,128,Wire (Reprise),365
+6791,951,Dream,268
+6792,1714,River Pt. II,377
+6793,657,Wire Pt. II,227
+6794,776,Rain,350
+6795,1698,River,201
+6796,75,Faith (Reprise),296
+6797,494,Ocean (Live),345
+6798,366,Gold (Reprise),347
+6799,269,Fever (Reprise),202
+6800,362,Storm (Live),201
+6801,16,Bloom Pt. II,226
+6802,685,Sky,207
+6803,2,Faith (Live),375
+6804,1279,Heart (Live),186
+6805,1462,Bones (Reprise),193
+6806,737,Home (Live),345
+6807,27,Edge (Reprise),109
+6808,12,Shadow,209
+6809,224,Sky,364
+6810,161,Light Pt. II,196
+6811,499,Bones Pt. II,175
+6812,137,Faith,101
+6813,1494,Run,363
+6814,1281,Gold,291
+6815,1363,Faith Pt. II,104
+6816,652,Drive (Live),140
+6817,101,Ocean (Reprise),108
+6818,752,Gold (Reprise),290
+6819,300,Static,187
+6820,913,Shadow (Live),155
+6821,1161,Shadow,329
+6822,187,Rain (Reprise),183
+6823,518,Shadow Pt. II,293
+6824,386,River (Live),176
+6825,770,Pulse Pt. II,335
+6826,262,Dream Pt. II,322
+6827,50,Sky,345
+6828,29,Static,266
+6829,19,Drive (Live),333
+6830,85,Night (Reprise),188
+6831,1,Dust (Reprise),312
+6832,331,Smoke Pt. II,377
+6833,1506,Waves (Live),376
+6834,3,Bones,363
+6835,450,Ocean (Live),272
+6836,1946,Smoke (Reprise),340
+6837,173,Edge (Live),203
+6838,1972,Waves,305
+6839,1562,Pulse Pt. II,121
+6840,81,Rain (Reprise),345
+6841,866,Gold (Reprise),274
+6842,1308,Sky (Reprise),230
+6843,538,Dust Pt. II,293
+6844,135,Gold (Live),230
+6845,244,Static,217
+6846,1646,Pulse (Reprise),258
+6847,1028,Heart,161
+6848,1201,Pulse,218
+6849,58,Static (Reprise),97
+6850,923,Glass Pt. II,363
+6851,199,Sky (Reprise),211
+6852,134,Heart (Live),108
+6853,1296,Ghost (Reprise),273
+6854,1504,Pulse (Live),111
+6855,552,Faith (Reprise),286
+6856,94,Ghost (Live),368
+6857,674,Storm (Reprise),190
+6858,30,Dust (Live),303
+6859,184,Sky (Reprise),363
+6860,1317,Shadow Pt. II,109
+6861,421,Fever,123
+6862,16,Wire Pt. II,95
+6863,96,Dust (Reprise),226
+6864,198,Bloom,118
+6865,333,Wire,359
+6866,409,Ghost (Live),316
+6867,1588,Home,297
+6868,840,Static Pt. II,231
+6869,1493,Waves (Reprise),114
+6870,1448,Ghost,164
+6871,1353,Fever,337
+6872,226,Pulse,170
+6873,1005,Wire,240
+6874,6,Bloom,140
+6875,790,Light,318
+6876,1294,Shadow (Reprise),151
+6877,216,Night (Live),295
+6878,138,Drive (Live),331
+6879,804,Fever (Live),198
+6880,1984,Smoke,106
+6881,139,Bones,205
+6882,1487,Ocean (Reprise),285
+6883,558,Pulse (Reprise),202
+6884,2,Edge Pt. II,271
+6885,337,Night,190
+6886,2,Faith (Reprise),301
+6887,443,Edge (Live),316
+6888,8,Faith (Reprise),138
+6889,926,Heart (Live),156
+6890,67,Rain (Live),299
+6891,650,Dream,160
+6892,427,Home (Reprise),281
+6893,543,Sky (Live),247
+6894,980,Night,201
+6895,339,Ghost (Reprise),351
+6896,224,Static,353
+6897,479,Faith,128
+6898,789,Faith,302
+6899,29,Edge Pt. II,110
+6900,143,Bloom (Reprise),348
+6901,557,Shadow (Reprise),370
+6902,390,Night Pt. II,232
+6903,1298,Smoke,211
+6904,1416,Pulse (Live),274
+6905,375,Static,263
+6906,953,Night Pt. II,98
+6907,1541,Edge Pt. II,161
+6908,529,Fever,100
+6909,1503,Home,378
+6910,120,Edge (Live),294
+6911,121,Wire Pt. II,137
+6912,1108,Bones (Reprise),261
+6913,506,Dust (Live),231
+6914,1580,Pulse Pt. II,377
+6915,1624,Glass (Live),205
+6916,1984,Light,112
+6917,380,Static Pt. II,270
+6918,768,Fire (Reprise),122
+6919,51,Dream Pt. II,114
+6920,1796,Fire (Live),300
+6921,96,Gold,179
+6922,1444,Ghost Pt. II,299
+6923,1879,Storm Pt. II,220
+6924,714,Light (Reprise),155
+6925,152,Wire Pt. II,125
+6926,932,Wire,201
+6927,28,Rain,277
+6928,624,Home,262
+6929,171,Light,197
+6930,40,Run (Live),114
+6931,1743,Faith (Reprise),159
+6932,182,Wire,158
+6933,643,Wire,123
+6934,564,Storm Pt. II,324
+6935,258,Home (Live),343
+6936,1567,Sky (Reprise),364
+6937,147,Dust,263
+6938,113,Heart Pt. II,148
+6939,575,Storm,343
+6940,1170,Fire,165
+6941,1452,Bones Pt. II,276
+6942,509,Edge,189
+6943,267,Edge Pt. II,334
+6944,1199,Night (Reprise),364
+6945,227,Night,268
+6946,119,River,357
+6947,359,Dream (Live),263
+6948,138,Edge Pt. II,351
+6949,22,Static (Reprise),268
+6950,526,Light Pt. II,239
+6951,1566,River,261
+6952,522,Dust,164
+6953,167,Heart Pt. II,243
+6954,1684,Shadow,108
+6955,710,Static (Reprise),279
+6956,724,Storm Pt. II,202
+6957,517,Storm Pt. II,134
+6958,516,Edge,163
+6959,399,Night,263
+6960,1179,Drive (Reprise),326
+6961,1744,Heart (Reprise),234
+6962,1528,Storm (Live),284
+6963,32,Drive,358
+6964,1451,Static,222
+6965,442,Fever (Live),114
+6966,8,Light (Reprise),240
+6967,1594,Edge Pt. II,240
+6968,648,Glass Pt. II,308
+6969,1701,Static Pt. II,149
+6970,36,Bones (Reprise),269
+6971,869,Wire (Reprise),345
+6972,218,Dream,208
+6973,1731,Ocean,325
+6974,139,Bones (Reprise),105
+6975,31,Gold Pt. II,174
+6976,482,Faith,342
+6977,78,Gold Pt. II,127
+6978,1800,Drive Pt. II,198
+6979,493,Pulse,120
+6980,161,Shadow Pt. II,281
+6981,116,Ocean (Live),243
+6982,775,Storm Pt. II,267
+6983,1707,Bloom Pt. II,190
+6984,1969,Dream (Reprise),204
+6985,1262,Home Pt. II,342
+6986,345,Waves (Reprise),122
+6987,254,Glass (Live),98
+6988,17,Drive (Live),352
+6989,173,Bones,135
+6990,275,Fever,263
+6991,626,Night (Reprise),176
+6992,418,Run (Live),213
+6993,619,Ghost (Reprise),118
+6994,930,Faith (Live),219
+6995,894,Edge,310
+6996,663,Shadow (Live),360
+6997,246,Smoke (Live),107
+6998,272,Run,377
+6999,13,Home (Live),150
+7000,61,Storm,177
+7001,5,Gold Pt. II,192
+7002,1002,Night,316
+7003,691,Ghost (Reprise),189
+7004,591,Light,324
+7005,1781,Smoke,127
+7006,757,Glass (Live),365
+7007,1815,Drive Pt. II,325
+7008,1134,Smoke,306
+7009,374,Faith (Reprise),222
+7010,1552,Dust Pt. II,164
+7011,592,Dust,248
+7012,69,Smoke,190
+7013,379,Dust (Reprise),341
+7014,1060,Pulse,306
+7015,1439,Drive Pt. II,226
+7016,76,Static (Live),180
+7017,719,Faith (Reprise),317
+7018,392,Bones,262
+7019,934,Smoke,376
+7020,1361,Fever (Reprise),249
+7021,642,Pulse (Live),254
+7022,398,Gold (Live),140
+7023,295,Drive Pt. II,206
+7024,761,Wire (Live),266
+7025,1314,Ghost,264
+7026,326,Wire (Reprise),168
+7027,156,Home (Live),173
+7028,1256,Heart (Reprise),100
+7029,1763,Edge (Live),287
+7030,303,Pulse (Live),309
+7031,9,Night (Live),157
+7032,67,Night (Live),166
+7033,119,River,164
+7034,628,Pulse (Reprise),165
+7035,103,Rain,201
+7036,1000,Ghost (Reprise),233
+7037,913,Shadow (Reprise),127
+7038,343,Home (Live),249
+7039,1858,Waves (Live),348
+7040,6,Smoke,230
+7041,215,Wire Pt. II,292
+7042,914,Night Pt. II,325
+7043,850,Night (Reprise),285
+7044,505,Bloom (Reprise),96
+7045,228,Shadow Pt. II,162
+7046,850,Gold (Reprise),228
+7047,1770,Heart Pt. II,230
+7048,1677,Home (Reprise),179
+7049,271,Static,149
+7050,253,Pulse (Reprise),223
+7051,64,Wire Pt. II,126
+7052,16,Drive,356
+7053,126,Bones (Reprise),146
+7054,38,Edge Pt. II,222
+7055,798,Ocean,142
+7056,242,River (Live),106
+7057,335,Wire Pt. II,146
+7058,201,Ghost,375
+7059,591,Ocean,229
+7060,1388,Home,351
+7061,1617,Edge (Reprise),305
+7062,70,Waves,345
+7063,958,Night (Live),119
+7064,34,Faith Pt. II,199
+7065,1,Glass,115
+7066,758,Dust (Live),134
+7067,4,Dust (Reprise),281
+7068,728,Fire,365
+7069,422,Pulse Pt. II,246
+7070,262,River (Reprise),105
+7071,448,Ocean,187
+7072,770,Storm (Live),143
+7073,93,Dream Pt. II,352
+7074,5,Bloom,98
+7075,460,Heart (Reprise),282
+7076,4,Dream,134
+7077,1129,Light (Live),166
+7078,605,Dream (Reprise),328
+7079,1292,Drive Pt. II,197
+7080,25,Bloom (Reprise),323
+7081,4,Ghost,220
+7082,32,Run (Live),239
+7083,65,Ghost,312
+7084,318,Bones Pt. II,117
+7085,82,Rain,139
+7086,231,Bones Pt. II,106
+7087,126,Bones,261
+7088,45,Ocean Pt. II,328
+7089,910,Fire,302
+7090,1118,Heart (Reprise),168
+7091,26,Static Pt. II,98
+7092,605,Storm (Reprise),116
+7093,1,Bones (Live),331
+7094,1888,Run,137
+7095,17,Waves (Live),291
+7096,83,Static (Live),187
+7097,1279,Ghost Pt. II,191
+7098,1156,River,213
+7099,149,Light Pt. II,239
+7100,983,Dust (Live),136
+7101,219,Edge (Reprise),123
+7102,177,Static (Live),169
+7103,998,Edge,211
+7104,148,Shadow,297
+7105,340,Night Pt. II,365
+7106,789,Wire Pt. II,264
+7107,658,Dust,168
+7108,186,Dust,128
+7109,593,Ocean Pt. II,111
+7110,20,Faith Pt. II,208
+7111,307,Home Pt. II,281
+7112,101,Dust,308
+7113,1,Home,341
+7114,980,Waves Pt. II,194
+7115,1,Static,371
+7116,330,Drive,229
+7117,1727,Ghost (Reprise),111
+7118,19,Heart,331
+7119,389,Light Pt. II,151
+7120,233,Bloom,181
+7121,1489,Glass,335
+7122,825,Run (Reprise),371
+7123,561,Storm (Reprise),327
+7124,396,Gold (Live),113
+7125,18,Storm (Live),216
+7126,115,Waves (Live),130
+7127,1040,Shadow Pt. II,137
+7128,736,Faith (Reprise),375
+7129,1030,Home,132
+7130,90,Fever (Live),287
+7131,2,Drive (Reprise),226
+7132,4,Dust Pt. II,274
+7133,1723,Waves Pt. II,276
+7134,1918,Bloom,266
+7135,1735,River,283
+7136,882,Static,290
+7137,1,Edge Pt. II,228
+7138,1512,Gold,335
+7139,362,Glass Pt. II,188
+7140,676,Static,176
+7141,1156,Bones,291
+7142,30,Wire,318
+7143,1094,Smoke,108
+7144,381,Sky,96
+7145,696,River,96
+7146,10,Bloom (Live),334
+7147,1523,Shadow,164
+7148,890,Fever (Reprise),365
+7149,1727,Light Pt. II,363
+7150,1356,Static (Reprise),348
+7151,15,Wire,332
+7152,514,Fire (Reprise),146
+7153,226,Dream (Live),300
+7154,2,Drive (Reprise),346
+7155,809,Static,280
+7156,941,Gold (Live),180
+7157,251,Fire,156
+7158,323,Home Pt. II,330
+7159,1068,Wire Pt. II,184
+7160,5,Storm,277
+7161,437,Dream (Reprise),231
+7162,347,Wire (Live),337
+7163,587,Home Pt. II,377
+7164,481,Fire,349
+7165,404,Pulse (Live),239
+7166,738,Fever (Reprise),286
+7167,1725,Edge (Live),265
+7168,189,Heart (Live),369
+7169,299,Ghost Pt. II,335
+7170,63,Faith,169
+7171,1420,Faith,197
+7172,1592,Shadow (Reprise),313
+7173,31,Heart (Live),290
+7174,26,Wire (Reprise),140
+7175,1852,River (Reprise),191
+7176,115,Home Pt. II,114
+7177,121,Home,379
+7178,94,Fever (Live),259
+7179,563,Heart (Reprise),358
+7180,280,Wire (Reprise),215
+7181,64,Ocean Pt. II,182
+7182,716,Shadow,236
+7183,1829,Faith (Live),224
+7184,31,Fever (Live),190
+7185,326,Glass,195
+7186,30,Drive Pt. II,213
+7187,1283,River,165
+7188,14,River,330
+7189,226,Smoke (Reprise),99
+7190,645,Wire,236
+7191,280,Night (Reprise),123
+7192,1865,Ocean Pt. II,348
+7193,1220,Dust (Reprise),135
+7194,84,Static Pt. II,159
+7195,90,Night Pt. II,258
+7196,123,Home Pt. II,134
+7197,490,Run Pt. II,111
+7198,40,Edge (Live),330
+7199,767,Rain,358
+7200,290,Shadow,286
+7201,1968,Static Pt. II,190
+7202,78,Sky Pt. II,146
+7203,286,Bones (Live),330
+7204,577,Light (Live),261
+7205,656,Light (Reprise),234
+7206,828,Ghost (Live),234
+7207,8,Pulse,129
+7208,43,Light Pt. II,344
+7209,450,Faith (Live),193
+7210,1417,Storm Pt. II,171
+7211,23,Dream,363
+7212,510,Wire,307
+7213,824,Sky (Live),204
+7214,121,Fire (Live),324
+7215,559,Ocean,352
+7216,21,Heart,261
+7217,3,Waves (Reprise),191
+7218,273,Drive (Reprise),122
+7219,1517,Heart,305
+7220,296,Drive,249
+7221,1652,Bloom Pt. II,240
+7222,1,Bones,186
+7223,234,Dream,223
+7224,777,Wire (Reprise),181
+7225,649,Fire,97
+7226,1128,Fever,221
+7227,105,Night Pt. II,292
+7228,1687,Gold,269
+7229,447,Bloom Pt. II,120
+7230,348,Dust,222
+7231,1457,River (Live),134
+7232,669,Shadow (Reprise),278
+7233,73,Dream (Reprise),163
+7234,800,Run Pt. II,138
+7235,1,Dust,182
+7236,802,Rain Pt. II,344
+7237,10,Ocean (Reprise),358
+7238,228,Shadow (Live),224
+7239,560,Night,266
+7240,74,Pulse,195
+7241,259,Bones (Reprise),101
+7242,232,Fire (Live),129
+7243,971,Ocean (Reprise),258
+7244,386,Glass,145
+7245,1058,Night Pt. II,375
+7246,8,Rain (Live),263
+7247,703,Rain Pt. II,182
+7248,1489,Run (Live),147
+7249,52,Heart Pt. II,233
+7250,169,Smoke,240
+7251,94,Light,357
+7252,1625,Storm (Reprise),192
+7253,162,River,181
+7254,48,Bones Pt. II,156
+7255,1348,Bloom,110
+7256,183,Dream (Reprise),116
+7257,768,Fire,354
+7258,986,Heart Pt. II,318
+7259,528,Sky (Live),361
+7260,265,Gold (Reprise),247
+7261,956,Glass,170
+7262,1766,Static,158
+7263,418,Ghost (Reprise),262
+7264,1668,Sky,254
+7265,31,Pulse (Live),255
+7266,1035,Home,108
+7267,73,Dream,359
+7268,95,Ocean,278
+7269,1179,Gold (Live),215
+7270,591,Drive,101
+7271,44,Dust,223
+7272,1778,Gold,339
+7273,794,Bloom,175
+7274,197,Light,224
+7275,577,Rain,320
+7276,1324,Wire,337
+7277,194,Gold,163
+7278,850,Sky,369
+7279,1004,Fever (Reprise),335
+7280,1888,Drive,350
+7281,12,Fever,324
+7282,64,Heart Pt. II,244
+7283,1,Bloom,206
+7284,1558,Waves,284
+7285,1,Edge,347
+7286,1275,Fire Pt. II,165
+7287,67,Storm Pt. II,272
+7288,382,Drive,367
+7289,705,River,343
+7290,1133,Edge (Reprise),214
+7291,204,River (Live),189
+7292,865,Ghost (Live),377
+7293,665,Rain (Live),290
+7294,1883,Heart,180
+7295,604,Faith (Reprise),313
+7296,458,Smoke,115
+7297,847,Pulse,213
+7298,1196,Storm (Reprise),213
+7299,755,Run (Live),283
+7300,11,River,136
+7301,930,Dust (Reprise),190
+7302,848,Night,258
+7303,1001,Ghost Pt. II,124
+7304,1329,Storm,96
+7305,282,Fever (Reprise),380
+7306,642,Glass Pt. II,299
+7307,416,Home Pt. II,353
+7308,32,Bones (Reprise),131
+7309,1747,Ghost (Live),261
+7310,11,River Pt. II,226
+7311,1095,Glass Pt. II,237
+7312,54,Dust,284
+7313,227,River Pt. II,195
+7314,1003,Bloom,262
+7315,247,Sky,144
+7316,87,River (Reprise),276
+7317,2,Dream,305
+7318,235,Fever Pt. II,212
+7319,106,Edge (Reprise),277
+7320,1,Dust (Live),266
+7321,127,Dust,346
+7322,1560,Ghost (Reprise),167
+7323,137,Fire,309
+7324,1423,Edge (Reprise),333
+7325,1973,Edge,196
+7326,94,Bloom,374
+7327,533,Dream,320
+7328,1332,Run (Live),212
+7329,911,Storm Pt. II,258
+7330,10,Fire,177
+7331,1798,Static Pt. II,311
+7332,1589,Ghost (Reprise),206
+7333,188,Run,200
+7334,1612,Ghost,368
+7335,53,Smoke (Reprise),218
+7336,1072,Shadow (Reprise),266
+7337,1580,Wire (Live),108
+7338,1326,Light,367
+7339,1284,Dream (Live),219
+7340,178,Waves (Reprise),285
+7341,919,Waves,117
+7342,502,Fire,250
+7343,2,Run Pt. II,139
+7344,37,Static,229
+7345,361,Bones,376
+7346,398,Fever (Live),193
+7347,159,Rain,339
+7348,88,Edge,160
+7349,71,Light Pt. II,254
+7350,131,Night (Reprise),199
+7351,34,Drive Pt. II,117
+7352,9,Bones Pt. II,118
+7353,174,Wire,297
+7354,1,Light,244
+7355,30,Dream,267
+7356,1844,Storm Pt. II,328
+7357,36,River Pt. II,336
+7358,938,Faith,160
+7359,713,Night,277
+7360,35,Bones (Reprise),138
+7361,1264,Fever (Reprise),134
+7362,1283,Waves (Live),378
+7363,1643,Fever (Live),327
+7364,454,Fever (Reprise),319
+7365,95,Storm,340
+7366,34,Static,204
+7367,15,Sky (Live),209
+7368,828,Sky (Reprise),177
+7369,514,Shadow Pt. II,210
+7370,261,Shadow Pt. II,224
+7371,1094,Ocean Pt. II,304
+7372,833,Smoke,328
+7373,158,Bloom,370
+7374,498,Glass,301
+7375,1060,Faith Pt. II,115
+7376,242,Ghost,343
+7377,521,Wire Pt. II,193
+7378,1178,River,371
+7379,114,Heart Pt. II,295
+7380,3,Dust,237
+7381,723,Bloom Pt. II,215
+7382,402,River,256
+7383,1780,Pulse,211
+7384,1437,Smoke Pt. II,328
+7385,1910,Light,334
+7386,1179,Heart,195
+7387,863,Static (Live),190
+7388,258,Shadow Pt. II,273
+7389,1143,Dust Pt. II,258
+7390,1756,Pulse Pt. II,113
+7391,1004,Static (Live),306
+7392,976,Static (Reprise),352
+7393,579,Edge (Live),179
+7394,1902,Heart,149
+7395,1096,Faith,328
+7396,923,Faith,99
+7397,1183,Pulse,253
+7398,1949,Fever,183
+7399,23,Drive (Reprise),322
+7400,578,Storm (Reprise),102
+7401,1778,Pulse,106
+7402,610,Waves Pt. II,304
+7403,545,Fever,226
+7404,1843,Pulse,159
+7405,181,Faith Pt. II,349
+7406,634,Shadow Pt. II,307
+7407,27,Fever,103
+7408,430,Dream (Live),102
+7409,50,Ghost,332
+7410,961,Faith,245
+7411,430,Ghost,163
+7412,870,Drive (Reprise),366
+7413,1531,River (Live),226
+7414,1140,Sky,124
+7415,528,Pulse,146
+7416,392,Wire (Reprise),351
+7417,41,River (Live),301
+7418,52,Bloom (Live),334
+7419,1463,Light Pt. II,157
+7420,8,Dream,356
+7421,121,Bones Pt. II,221
+7422,1702,Run Pt. II,289
+7423,19,Bloom Pt. II,158
+7424,270,Rain (Reprise),136
+7425,7,Bloom (Reprise),220
+7426,1633,Pulse,330
+7427,1063,Pulse,174
+7428,1300,Storm (Reprise),335
+7429,1892,Drive,264
+7430,39,Home (Reprise),141
+7431,85,Heart,132
+7432,133,Bloom Pt. II,129
+7433,1398,Dream (Live),108
+7434,2,Heart,100
+7435,123,Fever,300
+7436,84,Heart (Live),111
+7437,63,Storm,253
+7438,837,Pulse,312
+7439,856,Wire (Reprise),220
+7440,1333,Dust Pt. II,230
+7441,200,Night,312
+7442,1387,Dream,150
+7443,893,Night Pt. II,254
+7444,342,Pulse,138
+7445,1449,Glass Pt. II,263
+7446,385,Ocean,257
+7447,323,Glass,160
+7448,272,Dust (Live),368
+7449,1451,Dream Pt. II,254
+7450,1278,Shadow,163
+7451,617,Home Pt. II,212
+7452,523,Bloom Pt. II,200
+7453,1535,Night Pt. II,182
+7454,2,Smoke (Live),109
+7455,200,Wire (Reprise),349
+7456,16,Waves (Live),325
+7457,261,Wire,245
+7458,66,Fire Pt. II,337
+7459,466,Fever (Reprise),241
+7460,640,Faith Pt. II,230
+7461,121,Wire (Live),251
+7462,1302,Bones Pt. II,119
+7463,299,Bones,367
+7464,1708,Edge (Live),294
+7465,378,Drive (Live),329
+7466,1288,Storm Pt. II,349
+7467,104,Static (Live),275
+7468,854,Heart Pt. II,289
+7469,21,Light (Live),157
+7470,2,Light Pt. II,175
+7471,129,Edge Pt. II,276
+7472,728,Dust,117
+7473,8,Run (Reprise),208
+7474,440,Fire Pt. II,320
+7475,316,River,164
+7476,999,Storm,246
+7477,941,Home,124
+7478,277,Home,213
+7479,177,Dust (Live),355
+7480,1797,Smoke Pt. II,174
+7481,658,Static (Live),174
+7482,366,Night,350
+7483,650,River Pt. II,229
+7484,731,Ocean Pt. II,276
+7485,251,Waves (Live),328
+7486,1535,Dust (Live),183
+7487,1054,Static,347
+7488,928,Waves Pt. II,168
+7489,560,Static,162
+7490,1737,Edge,238
+7491,91,Light,201
+7492,453,Gold,147
+7493,1686,Static (Reprise),233
+7494,1175,Waves,236
+7495,1062,Shadow Pt. II,294
+7496,20,Ocean Pt. II,178
+7497,108,Glass (Reprise),135
+7498,246,Dream,164
+7499,566,Waves,177
+7500,1202,Shadow (Reprise),244
+7501,691,Night Pt. II,181
+7502,1911,Wire (Live),164
+7503,481,Static (Reprise),234
+7504,782,Rain,257
+7505,95,Waves Pt. II,212
+7506,75,Bloom (Reprise),163
+7507,541,Waves (Reprise),205
+7508,1185,Sky (Reprise),190
+7509,29,Run Pt. II,101
+7510,1,Fire (Reprise),320
+7511,10,Faith,194
+7512,1820,Heart Pt. II,362
+7513,889,Gold (Live),290
+7514,94,Wire Pt. II,349
+7515,1630,Run Pt. II,338
+7516,1881,Ghost,277
+7517,628,Rain,194
+7518,411,Run (Live),110
+7519,1953,Night (Live),121
+7520,88,Fever (Live),214
+7521,1445,Static (Reprise),211
+7522,750,Dream,193
+7523,1102,Pulse,359
+7524,1598,Ocean,176
+7525,898,Night (Reprise),286
+7526,553,Sky,305
+7527,1,Glass,125
+7528,60,Fever,339
+7529,1782,Run,157
+7530,1429,Smoke (Live),237
+7531,121,Storm,260
+7532,1194,River (Reprise),162
+7533,12,Ghost,262
+7534,1646,Wire (Live),359
+7535,1791,Dust (Reprise),153
+7536,397,Static Pt. II,110
+7537,78,Home,377
+7538,7,Smoke (Live),317
+7539,1570,Edge,239
+7540,227,Run (Reprise),181
+7541,30,Wire Pt. II,208
+7542,394,Light,374
+7543,845,Bones (Reprise),359
+7544,211,Waves (Reprise),372
+7545,691,Ocean,144
+7546,4,Drive Pt. II,319
+7547,306,Rain,244
+7548,33,Night (Reprise),186
+7549,1826,Smoke (Reprise),148
+7550,166,Glass,163
+7551,1259,Shadow Pt. II,210
+7552,147,Heart (Live),260
+7553,1645,Shadow Pt. II,169
+7554,1538,Dream (Reprise),228
+7555,1727,Night,198
+7556,1636,Edge (Live),149
+7557,404,Bones (Reprise),112
+7558,1600,Static (Live),309
+7559,1083,River (Live),279
+7560,399,Glass Pt. II,133
+7561,6,Faith,318
+7562,1915,Static,243
+7563,401,Run (Live),215
+7564,406,Heart (Live),257
+7565,447,Home (Reprise),132
+7566,662,Rain Pt. II,151
+7567,255,Bones Pt. II,362
+7568,1930,Fire Pt. II,319
+7569,147,Glass,96
+7570,466,Drive,197
+7571,10,Gold Pt. II,355
+7572,279,Bloom (Reprise),186
+7573,39,Bones (Live),120
+7574,894,Bloom,176
+7575,1859,Fever,349
+7576,266,Dream,342
+7577,48,Rain,222
+7578,611,Light,269
+7579,1488,Static (Live),273
+7580,27,Wire (Live),214
+7581,66,Fire Pt. II,293
+7582,1,Gold,371
+7583,1533,Wire,265
+7584,91,Fever (Live),118
+7585,2,Waves,232
+7586,1351,Run,302
+7587,32,Ocean,358
+7588,1073,Ocean (Reprise),369
+7589,1585,Pulse (Live),322
+7590,1333,Edge (Reprise),109
+7591,1285,Dust (Reprise),313
+7592,498,Shadow,288
+7593,1240,Dream Pt. II,221
+7594,2,Edge (Reprise),121
+7595,1076,Wire Pt. II,135
+7596,1968,Dust (Reprise),240
+7597,627,Home (Reprise),137
+7598,114,Night (Reprise),329
+7599,1532,Bones,278
+7600,1280,Fever (Reprise),98
+7601,131,Dust Pt. II,286
+7602,383,Bloom (Live),157
+7603,169,Smoke,371
+7604,190,Dust (Reprise),235
+7605,512,Rain (Reprise),214
+7606,126,Heart,352
+7607,60,Smoke (Reprise),201
+7608,942,Waves Pt. II,183
+7609,38,Run,207
+7610,1393,River (Live),363
+7611,31,Bloom,107
+7612,977,Light (Reprise),157
+7613,877,Home,98
+7614,1798,Drive Pt. II,227
+7615,353,Faith Pt. II,342
+7616,1378,Run Pt. II,231
+7617,845,Dream (Reprise),289
+7618,177,Gold,308
+7619,1404,Glass (Live),138
+7620,941,Dream (Reprise),253
+7621,853,Storm (Reprise),346
+7622,1131,Wire (Reprise),299
+7623,1036,Storm (Reprise),292
+7624,463,Gold Pt. II,296
+7625,249,Shadow (Live),99
+7626,1445,Smoke Pt. II,166
+7627,194,River (Reprise),259
+7628,483,Rain,126
+7629,777,Drive (Live),360
+7630,37,Fever (Live),380
+7631,1985,Smoke (Reprise),334
+7632,1097,Storm Pt. II,167
+7633,372,Rain,378
+7634,344,Storm,182
+7635,437,Sky (Live),213
+7636,373,Heart (Live),236
+7637,289,Shadow,340
+7638,345,Fire Pt. II,316
+7639,3,Home (Live),178
+7640,133,Wire,123
+7641,592,Home,192
+7642,117,River,105
+7643,1700,Run,355
+7644,321,Pulse,223
+7645,210,Smoke (Live),362
+7646,277,Fever Pt. II,243
+7647,649,Storm,148
+7648,153,Ocean,305
+7649,1754,Sky (Reprise),272
+7650,90,Static (Live),132
+7651,1548,Static (Live),197
+7652,417,Heart (Live),140
+7653,216,Night,298
+7654,374,Bones (Live),221
+7655,1306,Night,372
+7656,253,Waves (Live),370
+7657,10,Bones Pt. II,368
+7658,1785,Fire Pt. II,293
+7659,721,Shadow,151
+7660,34,Faith (Reprise),312
+7661,804,Sky Pt. II,310
+7662,701,Waves,296
+7663,162,Wire (Live),315
+7664,1400,Smoke Pt. II,343
+7665,74,River (Reprise),341
+7666,1572,River (Live),119
+7667,35,Run,348
+7668,737,Bloom,124
+7669,196,Night (Live),160
+7670,71,Bloom,327
+7671,1675,Rain,158
+7672,812,Faith Pt. II,116
+7673,1617,Heart Pt. II,290
+7674,1331,Rain Pt. II,233
+7675,46,Bones,143
+7676,362,Gold Pt. II,206
+7677,724,Heart,275
+7678,49,Shadow (Live),191
+7679,294,Dust,260
+7680,17,Ghost (Live),236
+7681,6,Light,348
+7682,1784,Ocean Pt. II,364
+7683,9,Bloom Pt. II,235
+7684,40,Rain,239
+7685,72,Smoke Pt. II,272
+7686,157,Shadow (Reprise),102
+7687,91,Faith (Live),221
+7688,6,Rain (Live),333
+7689,141,Light,97
+7690,15,Drive,101
+7691,19,Static (Reprise),380
+7692,919,Rain,218
+7693,451,Fire (Reprise),207
+7694,252,Fever (Reprise),226
+7695,9,Static (Reprise),160
+7696,453,Static Pt. II,210
+7697,193,Ocean Pt. II,149
+7698,1759,Drive (Reprise),187
+7699,367,Gold (Reprise),268
+7700,674,Night,160
+7701,65,Sky Pt. II,121
+7702,1850,Bloom,272
+7703,87,Shadow,225
+7704,811,Bloom,120
+7705,447,Bones,371
+7706,509,Sky Pt. II,242
+7707,448,Wire (Reprise),205
+7708,10,Waves (Live),162
+7709,1495,Sky (Live),208
+7710,949,Static,151
+7711,241,Fire (Reprise),219
+7712,199,River Pt. II,139
+7713,15,Drive,140
+7714,1933,Bones,112
+7715,1467,Bloom (Reprise),261
+7716,5,Sky,236
+7717,72,Bloom Pt. II,223
+7718,143,Home (Reprise),223
+7719,1122,Home,309
+7720,128,River,175
+7721,798,Waves,332
+7722,55,Heart,321
+7723,115,Gold (Live),175
+7724,5,Static (Live),354
+7725,205,Static (Live),341
+7726,724,Dream,206
+7727,1127,Home (Live),206
+7728,4,Shadow,117
+7729,90,Shadow (Reprise),166
+7730,1069,Ocean (Live),312
+7731,1737,Heart (Reprise),264
+7732,274,Drive (Reprise),306
+7733,55,Dream (Reprise),253
+7734,117,Static,235
+7735,814,Wire (Reprise),207
+7736,1345,Rain Pt. II,276
+7737,1465,Heart (Reprise),365
+7738,224,Drive,305
+7739,222,Dust,333
+7740,84,Ocean (Reprise),129
+7741,269,Bloom (Live),350
+7742,911,Gold (Live),278
+7743,261,Waves (Live),304
+7744,1,Ocean (Reprise),212
+7745,401,Waves,256
+7746,649,Fire,297
+7747,533,Dust Pt. II,166
+7748,637,Run,189
+7749,18,Fire Pt. II,230
+7750,461,Ocean Pt. II,283
+7751,411,Bloom,161
+7752,315,Ghost (Reprise),118
+7753,163,Pulse,314
+7754,7,Drive,336
+7755,13,Shadow (Live),344
+7756,697,Fire,168
+7757,769,Dream,197
+7758,194,Storm,192
+7759,56,Sky,284
+7760,1027,Shadow,251
+7761,1612,River (Reprise),380
+7762,425,Pulse,316
+7763,1313,Night (Live),196
+7764,1698,Sky,334
+7765,870,Glass,245
+7766,325,Faith (Reprise),107
+7767,512,Shadow (Reprise),254
+7768,372,Drive (Reprise),295
+7769,191,Gold (Live),208
+7770,925,Bones,253
+7771,334,Home (Live),176
+7772,1640,Night Pt. II,103
+7773,225,Smoke Pt. II,187
+7774,55,Ocean (Reprise),339
+7775,285,Wire,169
+7776,215,Home,176
+7777,799,Fever,250
+7778,1700,Waves (Reprise),179
+7779,1059,Fever,233
+7780,75,Static,218
+7781,1533,Pulse Pt. II,315
+7782,23,Bones (Reprise),275
+7783,719,Dream Pt. II,292
+7784,5,Run (Live),288
+7785,314,Edge (Live),352
+7786,299,Bloom (Live),361
+7787,1827,Waves (Live),181
+7788,730,Pulse Pt. II,225
+7789,926,Light,279
+7790,1832,Run (Live),260
+7791,106,Bones,248
+7792,1446,Pulse,371
+7793,1510,Ghost,373
+7794,2,Ghost (Live),297
+7795,144,River,310
+7796,1295,River,199
+7797,726,Fever (Reprise),221
+7798,608,Heart (Live),96
+7799,52,Run,109
+7800,93,Run (Reprise),351
+7801,66,Faith Pt. II,98
+7802,116,Heart,145
+7803,94,Storm,194
+7804,812,Ghost (Reprise),206
+7805,170,Night,97
+7806,63,River (Live),180
+7807,68,Fever,157
+7808,1675,Glass (Live),342
+7809,1391,Rain,188
+7810,731,Sky Pt. II,220
+7811,473,Dream (Reprise),258
+7812,973,Gold (Live),102
+7813,953,Light,135
+7814,1510,Static (Reprise),203
+7815,1764,Bloom,253
+7816,133,Smoke,206
+7817,1656,Wire (Live),341
+7818,1668,Dream Pt. II,255
+7819,186,Drive (Reprise),154
+7820,1907,Dream (Reprise),124
+7821,409,Waves (Live),163
+7822,569,Fever,190
+7823,6,Shadow Pt. II,216
+7824,1,Night (Live),374
+7825,161,Dust,153
+7826,57,Rain,289
+7827,2,Night,204
+7828,975,Rain Pt. II,374
+7829,934,Ghost,274
+7830,296,Rain (Reprise),279
+7831,1564,Fire,140
+7832,20,Ghost,334
+7833,1053,River Pt. II,179
+7834,57,Smoke,292
+7835,21,Fever,137
+7836,512,Gold (Reprise),152
+7837,1950,Wire (Reprise),334
+7838,339,Wire (Live),164
+7839,65,Sky,144
+7840,515,Ocean,226
+7841,374,Faith,214
+7842,59,Faith,115
+7843,179,Sky (Live),342
+7844,88,Night Pt. II,106
+7845,261,Drive,196
+7846,545,Run (Live),133
+7847,2,Shadow Pt. II,260
+7848,1,Wire Pt. II,227
+7849,54,Smoke Pt. II,244
+7850,399,Bones (Reprise),214
+7851,509,Wire (Reprise),318
+7852,485,Static (Live),98
+7853,1985,Glass,325
+7854,871,Gold Pt. II,115
+7855,108,Ocean (Live),262
+7856,15,Waves,178
+7857,414,Static,321
+7858,602,Ghost,108
+7859,1649,Dream (Live),161
+7860,24,Light Pt. II,175
+7861,131,Run,313
+7862,571,Home (Reprise),132
+7863,4,Sky (Live),110
+7864,4,Rain Pt. II,256
+7865,910,Run,234
+7866,1287,Edge (Reprise),140
+7867,894,Static,234
+7868,1765,Glass Pt. II,320
+7869,1665,River (Reprise),379
+7870,796,Gold,140
+7871,1377,Rain Pt. II,324
+7872,2,Dust (Live),247
+7873,1768,Glass,372
+7874,30,Night (Live),126
+7875,1988,Dream,235
+7876,977,Bloom Pt. II,350
+7877,432,Wire (Reprise),308
+7878,1481,Run (Live),161
+7879,319,Pulse (Live),109
+7880,4,Dream (Reprise),173
+7881,405,Wire,251
+7882,1738,Ocean,342
+7883,1151,Edge (Reprise),115
+7884,886,Fire,379
+7885,992,Light Pt. II,274
+7886,409,Ghost Pt. II,178
+7887,864,Static (Reprise),260
+7888,1062,Edge,125
+7889,810,Sky Pt. II,188
+7890,550,Glass Pt. II,379
+7891,261,Fever,352
+7892,1915,Fever,182
+7893,1537,Sky (Live),192
+7894,982,Home Pt. II,103
+7895,2,Rain Pt. II,219
+7896,322,River (Live),311
+7897,1280,Home (Live),252
+7898,164,Faith (Reprise),241
+7899,918,Pulse,222
+7900,109,River (Live),296
+7901,35,Wire Pt. II,217
+7902,612,Sky,378
+7903,329,Bones (Reprise),174
+7904,223,Fever,210
+7905,1469,Bloom,96
+7906,7,Gold,148
+7907,76,Bones (Reprise),233
+7908,28,Faith,163
+7909,318,Run Pt. II,195
+7910,63,Pulse Pt. II,307
+7911,59,Home (Reprise),365
+7912,67,Glass (Reprise),206
+7913,423,Home Pt. II,240
+7914,265,Pulse Pt. II,155
+7915,83,Dust Pt. II,243
+7916,13,Fire,334
+7917,1583,Ocean Pt. II,230
+7918,222,Drive (Live),242
+7919,799,Rain,367
+7920,65,Waves Pt. II,248
+7921,512,Gold,282
+7922,779,Run,157
+7923,1133,Bones Pt. II,183
+7924,167,Pulse (Reprise),351
+7925,129,Static,199
+7926,850,Ocean,365
+7927,1170,Fever Pt. II,155
+7928,1459,Storm,126
+7929,1311,Static Pt. II,228
+7930,1271,Storm,207
+7931,462,Edge Pt. II,185
+7932,5,Night,333
+7933,59,Bloom (Live),261
+7934,1991,Dust,108
+7935,17,Dust (Live),223
+7936,1635,Gold Pt. II,217
+7937,573,Dust (Reprise),291
+7938,85,Rain Pt. II,119
+7939,1697,Bloom,307
+7940,355,Light (Reprise),294
+7941,286,Dream,306
+7942,1668,Ghost (Reprise),147
+7943,1277,Wire,127
+7944,715,Smoke (Reprise),113
+7945,1,Gold Pt. II,134
+7946,384,Edge Pt. II,274
+7947,21,River,179
+7948,39,Ocean,192
+7949,4,Run (Reprise),225
+7950,71,Faith,341
+7951,1724,Rain (Live),372
+7952,1851,Bones (Live),163
+7953,8,Dream,295
+7954,1118,Run Pt. II,375
+7955,277,Drive,331
+7956,1164,Sky (Reprise),326
+7957,54,Smoke Pt. II,126
+7958,164,Heart,237
+7959,38,Bloom Pt. II,295
+7960,100,Light (Reprise),345
+7961,996,Rain,368
+7962,1033,Bones,276
+7963,58,River Pt. II,259
+7964,1005,Dust (Live),234
+7965,871,Static Pt. II,318
+7966,987,Home (Reprise),352
+7967,106,Rain (Live),269
+7968,457,Ocean (Reprise),335
+7969,823,Night (Live),201
+7970,378,Gold (Reprise),335
+7971,4,Drive,206
+7972,1066,Sky Pt. II,369
+7973,1,Dream Pt. II,238
+7974,650,Bloom,216
+7975,1102,Ocean (Reprise),163
+7976,1179,Smoke Pt. II,304
+7977,363,Sky (Reprise),102
+7978,352,Edge (Live),277
+7979,1647,Drive (Reprise),296
+7980,214,Light (Reprise),136
+7981,16,Wire,140
+7982,34,Smoke Pt. II,179
+7983,289,Night,241
+7984,2,Dream (Live),161
+7985,239,Edge Pt. II,245
+7986,244,Shadow (Live),214
+7987,280,Ocean (Reprise),267
+7988,822,Rain Pt. II,335
+7989,1167,Faith (Reprise),264
+7990,1045,Shadow (Reprise),308
+7991,1197,Night Pt. II,260
+7992,473,Static,224
+7993,1059,Glass Pt. II,174
+7994,59,Ocean,264
+7995,1376,Bloom (Live),309
+7996,1431,Static (Live),121
+7997,1298,Run (Reprise),181
+7998,1452,Edge,184
+7999,634,Sky Pt. II,314
+8000,88,Ocean,298
